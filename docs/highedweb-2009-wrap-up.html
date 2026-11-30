@@ -1,103 +1,226 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<title>HighEdWeb 2009 Wrap Up - teamsiems</title>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=" crossorigin="anonymous" />
-		<link rel="stylesheet" href="./theme/css/style.css" />
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<header>
-						<h1><a href=".">teamsiems</a></h1>
-						<p>A team of Siems observing life on the web.</p>
-					</header>
-				</div>
-			</div>
-		</div>
+		<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>teamsiems</title>
+		<meta name="description" content="" />
+		<meta name="author" content="c" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<!-- HTML5 shim, for IE6-8 support of HTML elements -->
+		<!--[if lt IE 9]>
+			<script src="./theme/html5.js"></script>
+		<![endif]-->
 
+		<!-- Styles -->
 		<!--
-		<div class="container">
-			<div class="row">
-				<div class="col-10">
-					<nav>
-						<a href=".">Home</a>
-					</nav>
+		<link href="./theme/bootstrap.min.css" rel="stylesheet" />
+		<link href="./theme/local.css" rel="stylesheet" />
+		<link href="./theme/pygments.css" rel="stylesheet" />
+		-->
+
+		<!-- Feeds -->
+		<!--
+     		--></head>
+	<body>
+		<header class="sticky-top bg-dark text-light d-print-none ts-header">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="tsm-nav">
+							<a class="navbar-brand" href="./">teamsiems</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+  									<li class="nav-item"><a class="nav-link" href="./pages/portfolio.html">Portfolio</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/profile.html">Profile</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
+ 
+									<!--
+										<li ><a href="./category/economics.html">Economics</a></li>
+										<li ><a href="./category/economics-education-politics.html">Economics, Education, Politics</a></li>
+										<li ><a href="./category/economics-environment.html">Economics, Environment</a></li>
+										<li ><a href="./category/economics-history.html">Economics, History</a></li>
+										<li ><a href="./category/economics-personal.html">Economics, Personal</a></li>
+										<li ><a href="./category/economics-personal-politics-technology.html">Economics, Personal, Politics, Technology</a></li>
+										<li ><a href="./category/economics-politics.html">Economics, Politics</a></li>
+										<li ><a href="./category/economics-politics-technology.html">Economics, Politics, Technology</a></li>
+										<li ><a href="./category/economics-social-media.html">Economics, Social Media</a></li>
+										<li ><a href="./category/economics-technology.html">Economics, Technology</a></li>
+										<li class="active"><a href="./category/education.html">Education</a></li>
+										<li ><a href="./category/education-personal.html">Education, Personal</a></li>
+										<li ><a href="./category/education-personal-social-media.html">Education, Personal, Social Media</a></li>
+										<li ><a href="./category/education-politics.html">Education, Politics</a></li>
+										<li ><a href="./category/education-social-media.html">Education, Social Media</a></li>
+										<li ><a href="./category/education-technology.html">Education, Technology</a></li>
+										<li ><a href="./category/environment.html">Environment</a></li>
+										<li ><a href="./category/environment-odd.html">Environment, Odd</a></li>
+										<li ><a href="./category/environment-personal.html">Environment, Personal</a></li>
+										<li ><a href="./category/europe.html">Europe</a></li>
+										<li ><a href="./category/europe-history-politics.html">Europe, History, Politics</a></li>
+										<li ><a href="./category/food.html">Food</a></li>
+										<li ><a href="./category/food-personal.html">Food, Personal</a></li>
+										<li ><a href="./category/health.html">Health</a></li>
+										<li ><a href="./category/health-personal.html">Health, Personal</a></li>
+										<li ><a href="./category/health-politics.html">Health, Politics</a></li>
+										<li ><a href="./category/history-politics.html">History, Politics</a></li>
+										<li ><a href="./category/misc.html">misc</a></li>
+										<li ><a href="./category/odd.html">Odd</a></li>
+										<li ><a href="./category/odd-personal-technology.html">Odd, Personal, Technology</a></li>
+										<li ><a href="./category/odd-politics.html">Odd, Politics</a></li>
+										<li ><a href="./category/odd-religion.html">Odd, Religion</a></li>
+										<li ><a href="./category/odd-social-media.html">Odd, Social Media</a></li>
+										<li ><a href="./category/odd-technology.html">Odd, Technology</a></li>
+										<li ><a href="./category/oit.html">OIT</a></li>
+										<li ><a href="./category/oit-personal.html">OIT, Personal</a></li>
+										<li ><a href="./category/oit-politics.html">OIT, Politics</a></li>
+										<li ><a href="./category/personal.html">Personal</a></li>
+										<li ><a href="./category/personal-politics.html">Personal, Politics</a></li>
+										<li ><a href="./category/personal-religion.html">Personal, Religion</a></li>
+										<li ><a href="./category/personal-social-media.html">Personal, Social Media</a></li>
+										<li ><a href="./category/personal-social-media-technology.html">Personal, Social Media, Technology</a></li>
+										<li ><a href="./category/personal-technology.html">Personal, Technology</a></li>
+										<li ><a href="./category/politics.html">Politics</a></li>
+										<li ><a href="./category/politics-religion.html">Politics, Religion</a></li>
+										<li ><a href="./category/politics-social-media.html">Politics, Social Media</a></li>
+										<li ><a href="./category/politics-technology.html">Politics, Technology</a></li>
+										<li ><a href="./category/religion-technology.html">Religion, Technology</a></li>
+										<li ><a href="./category/science-technology.html">Science, Technology</a></li>
+										<li ><a href="./category/social-media.html">Social Media</a></li>
+										<li ><a href="./category/social-media-technology.html">Social Media, Technology</a></li>
+										<li ><a href="./category/technology.html">Technology</a></li>
+									-->
+
+									<!--
+											<span>Found 3 pages:</span>
+											<ul>
+													<li>Portfolio</li>
+													<li>Profile</li>
+													<li>Projects</li>
+											</ul>
+			
+									-->
+									<li class="nav-item"><a class="nav-link" href="./archives.html">archives</a></li>
+									<li class="nav-item"><a class="nav-link" href="./tags.html">tags</a></li>
+								</ul>
+							</div>
+						</nav>
+					</div>
 				</div>
 			</div>
-		</div>
-	  -->
+		</header>
+		<main>
+			<div class="container">
+				<div class="row">
+					<div class="col-md">
+						<!--
+						<div class="sidebar">
+							<div class="well">
+								<h3>Blogroll</h3>
+								<ul>
+									<li><a href="https://getpelican.com/">Pelican</a></li>
+									<li><a href="https://www.python.org/">Python.org</a></li>
+									<li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+									<li><a href="#">You can modify those links in your config file</a></li>
+								</ul>
+								<div class="social">
+									<h3>Social</h3>
+									<ul>
+										<li><a href="#">You can add links in your config file</a></li>
+										<li><a href="#">Another social link</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						-->
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<main><article>
-	<h2>HighEdWeb 2009 Wrap Up</h2>
-	<p><small>By chris on 2009-10-09</small></p>
-	<p>**UPDATE**:
-Links from the conference
--
--
--
--
-After conference links
-- <a href="http://doteduguru.com/id3712-the-great-keynote-meltdown-of-2009.html">The Great Keynote Meltdown</a>
-- <a href="http://www.web-strategist.com/blog/2009/10/09/how-speakers-should-integrate-social-into-presentations/">How Speakers Should Integrate Social Into Their Presentation</a>
-- <a href="http://thebloglife.com/archives/valuable-web-content">Valuable Web Content</a>
-- <a href="http://www.daveswhiteboard.com/archives/2858">Presentation: from receive through react to interact</a>
-- <a href="http://futureendeavour.blogspot.com/2009/10/takeaways-from-great-keynote-revolt-of.html">Takeaways from the Great Keynote Revolt of 2009</a>
-- <a href="http://sillybean.net/2009/10/keynote-ruckus-at-highedweb/">Keynote ruckus at HighEdWeb</a>
-- <a href="http://www.shelleykeith.com/geekd/2009/heweb09/">There and Back Again, a geek girls tale of #heweb09</a>
-- <a href="http://www.dontgetcaught.biz/webdocs/blog/2009/10/speakers-learn-from-twitter-hecklers.html">speakers: learn from twitter hecklers</a>
-- <a href="http://wcs.wayne.edu/blog/2009/10/09/highedweb-2009-wrap-up/">HighEdWeb 2009 Wrap Up</a>
-- <a href="http://www.siliconbeachtraining.co.uk/blog/twitter-heckled-know-your-audience/">Twitter-heckled Key Note Speaker - Know your Audience!</a></p>
-<p><a href="http://www.flickr.com/photos/highedweb/3983294037/"><img alt="The first-timers raise their hands at orientation." class="img-fluid" src="http://teamsiems.com/wp-content/uploads/2009/10/flickr-heweb09-150x150.jpg" title="HighEdWeb 2009 Orientation"></a></p>
-<p>The first-timers raise their hands at orientation.</p>
-<p>If you read the posts in this blog tagged with <a href="http://teamsiems.com/tag/heweb09/">heweb09</a> you'll see my notes from sessions I attended. Several were good, a few were not-so-good. Going from memory of my evaluations, I would say my average score of sessions was 5.5 out of 7 (78%).
-Was it worth approximately \$2000 to attend? When I was in school 78% was a "C". It was passing, but you couldn't get into graduate school with a C average, and you couldn't get a good paying job with a C average. Now, you should know that I grade rather conservatively. No one got a 7 on my evaluations; no one got a 1. If I like it and I thought I learned something they got 6. The first keynote, with <a href="http://2009.highedweb.org/jaredspool.aspx">Jared Spool</a>, would have received a 7, the best of track winners I attended would have received a 7, but these were not graded. So overall, I will come back if it is in the budget, but I wont fight for it if it is not. (It cost me a lot of money that cannot/wont be reported on the expense report.)
-I met a lot of people, and followed several tweeple. I learned a few things and was entertained. Those were <a href="http://teamsiems.com/2009/10/better-or-worse-getting-to-highedweb-2009/">part of my goals</a> so I can say that part was met. I don't have H1N1 and I don't think I gained 10 lbs and I got some swag, so check on those goals too. However, I was a little surprised at the skim-the-surface approach of the sessions. I know there is a lot of material for the board to choose from and they did a good job of touching on major aspects of higher education web. I felt like I was back in college: class for 90 minutes then 15 minutes to get across campus, and a lack of detailed information about lecturers' materials before getting to the session. (Kudos to Daniel Frommelt for putting his session, "<a href="http://www.uwplatt.edu/web/presentations/">Augmented Reality</a>", online before coming to the conference.)</p>
-<p><a href="http://www.cafepress.ca/TwitterDisaster.410935477"><img alt="heweb09shirt" class="img-fluid" src="http://teamsiems.com/wp-content/uploads/2009/10/heweb09shirt-300x300.jpg" title="Twitter Disaster"></a></p>
-<p>The back channel t-shirt.</p>
-<p>Unfortunately for the conference I learned something else - what happens in the backchannel doesn't always stay in the backchannel. This shirt ("<a href="http://www.cafepress.ca/TwitterDisaster.410935477">I Survived The #heweb09 Keynote</a>") is an example of what came out of the backchannel after Tuesday's (October 6) keynote with <a href="http://2009.highedweb.org/davidgalper.aspx">David Galper</a>. My netbook battery was low so I did not get to read it while it happened. You can read the <a href="http://teamsiems.com/wp-content/uploads/2009/10/twitter-transcript-heweb09-100609.pdf">transcript of the backchannel during keynote #2</a>.
-After the conference a few us wrote analyses that reflected the words of Michael Fienen:
-"I think that it's important to admit that several of us might have overstepped a professional line, but I think the event itself was not uncalled for and is an important example that audiences are no longer passive." Source: <a href="http://doteduguru.com/id3712-the-great-keynote-meltdown-of-2009.html">The Great Keynote Meltdown of 2009 | .eduGuru</a>.
-After I read the article <a href="http://twitter.com/teamsiems/status/4735685448">my tweet comment</a> was "@fienen Good observations 1) material not relevent to an educated crowd 2) reflects poorly on "us" 3) pressure for next year."
-We have something to think about for next year. In this age of transparency you must "know thyself" and be an expert in your area - experience and ignorance shine equally through the window of our minds. We are people in higher education with limited budgets that come together to live, laugh, learn, and we express ourselves using the technology we help to create - the web.
-**Post Script**
-Conference committee for HighEdWeb 2010 remember three little words, "<a href="http://twitter.com/mherzber/status/4659476615">hella drop shadow</a>"</p>
-</article>
+						<div class="content">
+ 	<div class='article'>
+		<div class="page-header"><h1>HighEdWeb 2009 Wrap Up</h1></div>
+		<p class="well small">Permalink: <a class="more" href="./highedweb-2009-wrap-up.html">2009-10-09 11:24:00-05:00</a>
+by <a class="url fn" href="./author/chris.html">chris </a>
+ in <a href="./category/education.html">Education</a>
+tags: <a href="./tag/heweb09.html">heweb09</a> </p>
+		<div><p><strong>UPDATE</strong>:<br>
+Links from the conference</p>
+<ul>
+<li><a href="http://www.flickr.com/photos/highedweb/">http://www.flickr.com/photos/highedweb/</a></li>
+<li><a href="http://highedweb2009.ning.com/">http://highedweb2009.ning.com/</a></li>
+<li><a href="http://2009.highedweb.org/">http://2009.highedweb.org/</a></li>
+<li><a href="http://twitter.com/HighEdWeb">http://twitter.com/HighEdWeb</a></li>
+</ul>
+<p>After conference links</p>
+<ul>
+<li><a href="http://doteduguru.com/id3712-the-great-keynote-meltdown-of-2009.html">The Great Keynote Meltdown</a></li>
+<li><a href="http://www.web-strategist.com/blog/2009/10/09/how-speakers-should-integrate-social-into-presentations/">How Speakers Should Integrate Social Into Their Presentation</a></li>
+<li><a href="http://thebloglife.com/archives/valuable-web-content">Valuable Web Content</a></li>
+<li><a href="http://www.daveswhiteboard.com/archives/2858">Presentation: from receive through react to interact</a></li>
+<li><a href="http://futureendeavour.blogspot.com/2009/10/takeaways-from-great-keynote-revolt-of.html">Takeaways from the Great Keynote Revolt of 2009</a></li>
+<li><a href="http://sillybean.net/2009/10/keynote-ruckus-at-highedweb/">Keynote ruckus at HighEdWeb</a></li>
+<li><a href="http://www.shelleykeith.com/geekd/2009/heweb09/">There and Back Again, a geek girls tale of #heweb09</a></li>
+<li><a href="http://www.dontgetcaught.biz/webdocs/blog/2009/10/speakers-learn-from-twitter-hecklers.html">speakers: learn from twitter hecklers</a></li>
+<li><a href="http://wcs.wayne.edu/blog/2009/10/09/highedweb-2009-wrap-up/">HighEdWeb 2009 Wrap Up</a></li>
+<li><a href="http://www.siliconbeachtraining.co.uk/blog/twitter-heckled-know-your-audience/">Twitter-heckled Key Note Speaker - Know your Audience!</a></li>
+</ul>
+<p>
 
-<nav>
-<div class="post-navigation">
-    <a href="./wordpress-university.html" class="btn btn-primary prev-button">
-        &laquo; WordPress University
-    </a>
-		|
-    <a href="./zappos-tony-hsieh-keynote-visual-thought.html" class="btn btn-primary next-button">
-        Twitter Backchannel, Sarah Lacy, Tony Hsieh &raquo;
-    </a>
-</div>
-</nav>
-</main>
+<figure>
+<a href="http://www.flickr.com/photos/highedweb/3983294037/"><img src="http://teamsiems.com/wp-content/uploads/2009/10/flickr-heweb09-150x150.jpg" title="HighEdWeb 2009 Orientation" class="size-thumbnail wp-image-667" width="150" height="150" alt="The first-timers raise their hands at orientation." /></a>
+<figcaption>The first-timers raise their hands at orientation.</figcaption>
+</figure>
+
+</p>
+
+<p>If you read the posts in this blog tagged with <a href="http://teamsiems.com/tag/heweb09/">heweb09</a> you'll see my notes from sessions I attended. Several were good, a few were not-so-good. Going from memory of my evaluations, I would say my average score of sessions was 5.5 out of 7 (78%).</p>
+<p>Was it worth approximately \$2000 to attend? When I was in school 78% was a "C". It was passing, but you couldn't get into graduate school with a C average, and you couldn't get a good paying job with a C average. Now, you should know that I grade rather conservatively. No one got a 7 on my evaluations; no one got a 1. If I like it and I thought I learned something they got 6. The first keynote, with <a href="http://2009.highedweb.org/jaredspool.aspx">Jared Spool</a>, would have received a 7, the best of track winners I attended would have received a 7, but these were not graded. So overall, I will come back if it is in the budget, but I wont fight for it if it is not. (It cost me a lot of money that cannot/wont be reported on the expense report.)</p>
+<p>I met a lot of people, and followed several tweeple. I learned a few things and was entertained. Those were <a href="http://teamsiems.com/2009/10/better-or-worse-getting-to-highedweb-2009/">part of my goals</a> so I can say that part was met. I don't have H1N1 and I don't think I gained 10 lbs and I got some swag, so check on those goals too. However, I was a little surprised at the skim-the-surface approach of the sessions. I know there is a lot of material for the board to choose from and they did a good job of touching on major aspects of higher education web. I felt like I was back in college: class for 90 minutes then 15 minutes to get across campus, and a lack of detailed information about lecturers' materials before getting to the session. (Kudos to Daniel Frommelt for putting his session, "<a href="http://www.uwplatt.edu/web/presentations/">Augmented Reality</a>", online before coming to the conference.)</p>
+<p>
+
+<figure>
+<a href="http://www.cafepress.ca/TwitterDisaster.410935477"><img src="http://teamsiems.com/wp-content/uploads/2009/10/heweb09shirt-300x300.jpg" title="Twitter Disaster" class="size-medium wp-image-644" width="150" height="150" alt="heweb09shirt" /></a>
+<figcaption>The back channel t-shirt.</figcaption>
+</figure>
+
+</p>
+
+<p>Unfortunately for the conference I learned something else - what happens in the backchannel doesn't always stay in the backchannel. This shirt ("<a href="http://www.cafepress.ca/TwitterDisaster.410935477">I Survived The #heweb09 Keynote</a>") is an example of what came out of the backchannel after Tuesday's (October 6) keynote with <a href="http://2009.highedweb.org/davidgalper.aspx">David Galper</a>. My netbook battery was low so I did not get to read it while it happened. You can read the <a href="http://teamsiems.com/wp-content/uploads/2009/10/twitter-transcript-heweb09-100609.pdf" target="_blank">transcript of the backchannel during keynote #2</a>.</p>
+<p>After the conference a few us wrote analyses that reflected the words of Michael Fienen:<br>
+"I think that it's important to admit that several of us might have overstepped a professional line, but I think the event itself was not uncalled for and is an important example that audiences are no longer passive." Source: <a href="http://doteduguru.com/id3712-the-great-keynote-meltdown-of-2009.html">The Great Keynote Meltdown of 2009 | .eduGuru</a>.</p>
+<p>After I read the article <a href="http://twitter.com/teamsiems/status/4735685448">my tweet comment</a> was "@fienen Good observations 1) material not relevent to an educated crowd 2) reflects poorly on "us" 3) pressure for next year."</p>
+<p>We have something to think about for next year. In this age of transparency you must "know thyself" and be an expert in your area - experience and ignorance shine equally through the window of our minds. We are people in higher education with limited budgets that come together to live, laugh, learn, and we express ourselves using the technology we help to create - the web.</p>
+<p><strong>Post Script</strong></p>
+<p>Conference committee for HighEdWeb 2010 remember three little words, "<a href="http://twitter.com/mherzber/status/4659476615">hella drop shadow</a>"</p></div>
+
+	</div>
+
+	<nav>
+	<div class="post-navigation">
+			<a href="./wordpress-university.html" class="btn btn-primary prev-button">
+					&laquo; WordPress University
+			</a>
+			|
+			<a href="./zappos-tony-hsieh-keynote-visual-thought.html" class="btn btn-primary next-button">
+					Twitter Backchannel, Sarah Lacy, Tony Hsieh &raquo;
+			</a>
+	</div>
+	</nav>
+						</div>
+					</div>
 				</div>
 			</div>
-		</div>
-
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<footer>
-						<p>
-							<small>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="https://getpelican.com/">Pelican</a> and <a href="https://getbootstrap.com/">Bootstrap</a>.</small>
-						</p>
-					</footer>
+		</main>
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg text-center text-lg-start">
+						<p>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="http://getpelican.com/">Pelican</a>. Theme based on <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap</a>.</p>
+					</div>
 				</div>
 			</div>
-		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>

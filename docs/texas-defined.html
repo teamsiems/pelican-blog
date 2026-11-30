@@ -1,103 +1,331 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<title>Texas Defined - teamsiems</title>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=" crossorigin="anonymous" />
-		<link rel="stylesheet" href="./theme/css/style.css" />
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<header>
-						<h1><a href=".">teamsiems</a></h1>
-						<p>A team of Siems observing life on the web.</p>
-					</header>
-				</div>
-			</div>
-		</div>
+		<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>teamsiems</title>
+		<meta name="description" content="" />
+		<meta name="author" content="c" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<!-- HTML5 shim, for IE6-8 support of HTML elements -->
+		<!--[if lt IE 9]>
+			<script src="./theme/html5.js"></script>
+		<![endif]-->
 
+		<!-- Styles -->
 		<!--
-		<div class="container">
-			<div class="row">
-				<div class="col-10">
-					<nav>
-						<a href=".">Home</a>
-					</nav>
+		<link href="./theme/bootstrap.min.css" rel="stylesheet" />
+		<link href="./theme/local.css" rel="stylesheet" />
+		<link href="./theme/pygments.css" rel="stylesheet" />
+		-->
+
+		<!-- Feeds -->
+		<!--
+     		--></head>
+	<body>
+		<header class="sticky-top bg-dark text-light d-print-none ts-header">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="tsm-nav">
+							<a class="navbar-brand" href="./">teamsiems</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+  									<li class="nav-item"><a class="nav-link" href="./pages/portfolio.html">Portfolio</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/profile.html">Profile</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
+ 
+									<!--
+										<li ><a href="./category/economics.html">Economics</a></li>
+										<li ><a href="./category/economics-education-politics.html">Economics, Education, Politics</a></li>
+										<li ><a href="./category/economics-environment.html">Economics, Environment</a></li>
+										<li ><a href="./category/economics-history.html">Economics, History</a></li>
+										<li ><a href="./category/economics-personal.html">Economics, Personal</a></li>
+										<li ><a href="./category/economics-personal-politics-technology.html">Economics, Personal, Politics, Technology</a></li>
+										<li ><a href="./category/economics-politics.html">Economics, Politics</a></li>
+										<li ><a href="./category/economics-politics-technology.html">Economics, Politics, Technology</a></li>
+										<li ><a href="./category/economics-social-media.html">Economics, Social Media</a></li>
+										<li ><a href="./category/economics-technology.html">Economics, Technology</a></li>
+										<li ><a href="./category/education.html">Education</a></li>
+										<li ><a href="./category/education-personal.html">Education, Personal</a></li>
+										<li ><a href="./category/education-personal-social-media.html">Education, Personal, Social Media</a></li>
+										<li ><a href="./category/education-politics.html">Education, Politics</a></li>
+										<li ><a href="./category/education-social-media.html">Education, Social Media</a></li>
+										<li ><a href="./category/education-technology.html">Education, Technology</a></li>
+										<li ><a href="./category/environment.html">Environment</a></li>
+										<li ><a href="./category/environment-odd.html">Environment, Odd</a></li>
+										<li ><a href="./category/environment-personal.html">Environment, Personal</a></li>
+										<li ><a href="./category/europe.html">Europe</a></li>
+										<li ><a href="./category/europe-history-politics.html">Europe, History, Politics</a></li>
+										<li ><a href="./category/food.html">Food</a></li>
+										<li ><a href="./category/food-personal.html">Food, Personal</a></li>
+										<li ><a href="./category/health.html">Health</a></li>
+										<li ><a href="./category/health-personal.html">Health, Personal</a></li>
+										<li ><a href="./category/health-politics.html">Health, Politics</a></li>
+										<li ><a href="./category/history-politics.html">History, Politics</a></li>
+										<li ><a href="./category/misc.html">misc</a></li>
+										<li ><a href="./category/odd.html">Odd</a></li>
+										<li ><a href="./category/odd-personal-technology.html">Odd, Personal, Technology</a></li>
+										<li ><a href="./category/odd-politics.html">Odd, Politics</a></li>
+										<li ><a href="./category/odd-religion.html">Odd, Religion</a></li>
+										<li ><a href="./category/odd-social-media.html">Odd, Social Media</a></li>
+										<li ><a href="./category/odd-technology.html">Odd, Technology</a></li>
+										<li class="active"><a href="./category/oit.html">OIT</a></li>
+										<li ><a href="./category/oit-personal.html">OIT, Personal</a></li>
+										<li ><a href="./category/oit-politics.html">OIT, Politics</a></li>
+										<li ><a href="./category/personal.html">Personal</a></li>
+										<li ><a href="./category/personal-politics.html">Personal, Politics</a></li>
+										<li ><a href="./category/personal-religion.html">Personal, Religion</a></li>
+										<li ><a href="./category/personal-social-media.html">Personal, Social Media</a></li>
+										<li ><a href="./category/personal-social-media-technology.html">Personal, Social Media, Technology</a></li>
+										<li ><a href="./category/personal-technology.html">Personal, Technology</a></li>
+										<li ><a href="./category/politics.html">Politics</a></li>
+										<li ><a href="./category/politics-religion.html">Politics, Religion</a></li>
+										<li ><a href="./category/politics-social-media.html">Politics, Social Media</a></li>
+										<li ><a href="./category/politics-technology.html">Politics, Technology</a></li>
+										<li ><a href="./category/religion-technology.html">Religion, Technology</a></li>
+										<li ><a href="./category/science-technology.html">Science, Technology</a></li>
+										<li ><a href="./category/social-media.html">Social Media</a></li>
+										<li ><a href="./category/social-media-technology.html">Social Media, Technology</a></li>
+										<li ><a href="./category/technology.html">Technology</a></li>
+									-->
+
+									<!--
+											<span>Found 3 pages:</span>
+											<ul>
+													<li>Portfolio</li>
+													<li>Profile</li>
+													<li>Projects</li>
+											</ul>
+			
+									-->
+									<li class="nav-item"><a class="nav-link" href="./archives.html">archives</a></li>
+									<li class="nav-item"><a class="nav-link" href="./tags.html">tags</a></li>
+								</ul>
+							</div>
+						</nav>
+					</div>
 				</div>
 			</div>
-		</div>
-	  -->
+		</header>
+		<main>
+			<div class="container">
+				<div class="row">
+					<div class="col-md">
+						<!--
+						<div class="sidebar">
+							<div class="well">
+								<h3>Blogroll</h3>
+								<ul>
+									<li><a href="https://getpelican.com/">Pelican</a></li>
+									<li><a href="https://www.python.org/">Python.org</a></li>
+									<li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+									<li><a href="#">You can modify those links in your config file</a></li>
+								</ul>
+								<div class="social">
+									<h3>Social</h3>
+									<ul>
+										<li><a href="#">You can add links in your config file</a></li>
+										<li><a href="#">Another social link</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						-->
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<main><article>
-	<h2>Texas Defined</h2>
-	<p><small>By chris on 2007-10-09</small></p>
-	<p>Everything you wanted to know about Texas but were afraid to ask.
-ADVICE FOR ANYONE MOVING TO TEXAS
-1. Save all manner of bacon grease. You will be instructed later how to use it.
-2. Just because you can drive on snow and ice does not mean we can. Just stay home the two days of the year it snows.
-3. If you do run your car into a ditch, don't panic. Four men in the cab of a four wheel drive with a 12-pack of beer and a tow chain will be along shortly. Don't try to help them. Just stay out of their way. This is what they live for.
-4. Don't be surprised to find movie rentals &amp; bait in the same store.
-5. Remember: "Y'all" is singular. "All y'all" is plural. "All y'all's" is plural possessive.
-6. Get used to hearing, "You ain't from around here, are you?"
-7. If you are yelling at the person driving 15 mph in a 55 mph zone, directly in the middle of the road, remember, many folks learned to drive on a model of vehicle known as John Deere, and this is the proper speed and lane position for that vehicle.
-8. If you hear a redneck exclaim, "Hey, y'all, watch this!" Stay out of his way. These are likely the last words he will ever say.
-9. Get used to the phrase "It's not the heat, it's the humidity". And the collateral phrase "You call this hot? Wait'll August."
-10. There are no delis. Don't ask.
-11. In conversation, never put your hand on a man's shoulder when making a point, especially in a bar.
-12. Chili does NOT have beans in it.
-13. Brisket is not 'cooked' in an oven
-14. Don't tell us how you did it up there. Nobody cares.
-15. If you think it's too hot, don't worry. It'll cool down-in December.
-16. We do TOO have 4 Seasons: December, January, February, and Summer!
-17. A Mercedes-Benz is not a status symbol. A Ford F-150 is.
-18. If someone tells you "Don't worry, those peppers aren't hot" you can be certain they are.
-19. If you fail to heed my warning in #18 above, be sure to have a bowl of guacamole handy. Water won't do it.
-20. Rocky Mountain oysters are NOT oysters. Don't ask.
-21. If someone says they're "fixin" to do something, that doesn't mean anything's broken.
-22. Don't even think of ordering a strawberry daiquiri. What you really mean to say is 'Margarita.'
-23. If you don't understand our passion for college and high school football just keep your mouth shut.
-24. The value of a parking space is not determined by the distance to the door, but the availability of shade.
-25. If you see a slower moving vehicle on a two lane road pull onto the shoulder that is called "courtesy".
-26. BBQ is a food group. It does NOT mean grilling burgers and hot dogs outdoors.
-27. No matter what you've seen on TV, line dancing is not a popular weekend pastime.
-28. "Tea" = Iced Tea. There is no other kind.
-29. Everything goes better with Ranch dressing.</p>
-</article>
+						<div class="content">
+ 	<div class='article'>
+		<div class="page-header"><h1>Texas Defined</h1></div>
+		<p class="well small">Permalink: <a class="more" href="./texas-defined.html">2007-10-09 15:21:00-05:00</a>
+by <a class="url fn" href="./author/chris.html">chris </a>
+ in <a href="./category/oit.html">OIT</a>
+tags: <a href="./tag/chili.html">chili</a> </p>
+		<div><!-- wp:paragraph -->
 
-<nav>
-<div class="post-navigation">
-    <a href="./a-little-anecdote-about-identity-theft.html" class="btn btn-primary prev-button">
-        &laquo; A little anecdote about identity theft
-    </a>
-		|
-    <a href="./texas-amendment-psa-or-missed-opportunity.html" class="btn btn-primary next-button">
-        Texas Amendment PSA or Missed Opportunity &raquo;
-    </a>
-</div>
-</nav>
-</main>
+<p>Everything you wanted to know about Texas but were afraid to ask.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>ADVICE FOR ANYONE MOVING TO TEXAS</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>1. Save all manner of bacon grease. You will be instructed later how to use it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>2. Just because you can drive on snow and ice does not mean we can. Just stay home the two days of the year it snows.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>3. If you do run your car into a ditch, don't panic. Four men in the cab of a four wheel drive with a 12-pack of beer and a tow chain will be along shortly. Don't try to help them. Just stay out of their way. This is what they live for.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>4. Don't be surprised to find movie rentals &amp; bait in the same store.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>5. Remember: "Y'all" is singular. "All y'all" is plural. "All y'all's" is plural possessive.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>6. Get used to hearing, "You ain't from around here, are you?"</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>7. If you are yelling at the person driving 15 mph in a 55 mph zone, directly in the middle of the road, remember, many folks learned to drive on a model of vehicle known as John Deere, and this is the proper speed and lane position for that vehicle.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>8. If you hear a redneck exclaim, "Hey, y'all, watch this!" Stay out of his way. These are likely the last words he will ever say.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>9. Get used to the phrase "It's not the heat, it's the humidity". And the collateral phrase "You call this hot? Wait'll August."</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>10. There are no delis. Don't ask.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>11. In conversation, never put your hand on a man's shoulder when making a point, especially in a bar.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>12. Chili does NOT have beans in it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>13. Brisket is not 'cooked' in an oven</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>14. Don't tell us how you did it up there. Nobody cares.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>15. If you think it's too hot, don't worry. It'll cool down-in December.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>16. We do TOO have 4 Seasons: December, January, February, and Summer!</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>17. A Mercedes-Benz is not a status symbol. A Ford F-150 is.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>18. If someone tells you "Don't worry, those peppers aren't hot" you can be certain they are.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>19. If you fail to heed my warning in #18 above, be sure to have a bowl of guacamole handy. Water won't do it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>20. Rocky Mountain oysters are NOT oysters. Don't ask.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>21. If someone says they're "fixin" to do something, that doesn't mean anything's broken.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>22. Don't even think of ordering a strawberry daiquiri. What you really mean to say is 'Margarita.'</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>23. If you don't understand our passion for college and high school football just keep your mouth shut.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>24. The value of a parking space is not determined by the distance to the door, but the availability of shade.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>25. If you see a slower moving vehicle on a two lane road pull onto the shoulder that is called "courtesy".</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>26. BBQ is a food group. It does NOT mean grilling burgers and hot dogs outdoors.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>27. No matter what you've seen on TV, line dancing is not a popular weekend pastime.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>28. "Tea" = Iced Tea. There is no other kind.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
+<p>29. Everything goes better with Ranch dressing.</p>
+<!-- /wp:paragraph --></div>
+
+	</div>
+
+	<nav>
+	<div class="post-navigation">
+			<a href="./a-little-anecdote-about-identity-theft.html" class="btn btn-primary prev-button">
+					&laquo; A little anecdote about identity theft
+			</a>
+			|
+			<a href="./texas-amendment-psa-or-missed-opportunity.html" class="btn btn-primary next-button">
+					Texas Amendment PSA or Missed Opportunity &raquo;
+			</a>
+	</div>
+	</nav>
+						</div>
+					</div>
 				</div>
 			</div>
-		</div>
-
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<footer>
-						<p>
-							<small>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="https://getpelican.com/">Pelican</a> and <a href="https://getbootstrap.com/">Bootstrap</a>.</small>
-						</p>
-					</footer>
+		</main>
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg text-center text-lg-start">
+						<p>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="http://getpelican.com/">Pelican</a>. Theme based on <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap</a>.</p>
+					</div>
 				</div>
 			</div>
-		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>

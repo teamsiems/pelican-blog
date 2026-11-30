@@ -1,44 +1,150 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<title>HTML5.tx 2013 - teamsiems</title>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=" crossorigin="anonymous" />
-		<link rel="stylesheet" href="./theme/css/style.css" />
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<header>
-						<h1><a href=".">teamsiems</a></h1>
-						<p>A team of Siems observing life on the web.</p>
-					</header>
-				</div>
-			</div>
-		</div>
+		<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>teamsiems</title>
+		<meta name="description" content="" />
+		<meta name="author" content="c" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<!-- HTML5 shim, for IE6-8 support of HTML elements -->
+		<!--[if lt IE 9]>
+			<script src="./theme/html5.js"></script>
+		<![endif]-->
 
+		<!-- Styles -->
 		<!--
-		<div class="container">
-			<div class="row">
-				<div class="col-10">
-					<nav>
-						<a href=".">Home</a>
-					</nav>
+		<link href="./theme/bootstrap.min.css" rel="stylesheet" />
+		<link href="./theme/local.css" rel="stylesheet" />
+		<link href="./theme/pygments.css" rel="stylesheet" />
+		-->
+
+		<!-- Feeds -->
+		<!--
+     		--></head>
+	<body>
+		<header class="sticky-top bg-dark text-light d-print-none ts-header">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="tsm-nav">
+							<a class="navbar-brand" href="./">teamsiems</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+  									<li class="nav-item"><a class="nav-link" href="./pages/portfolio.html">Portfolio</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/profile.html">Profile</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
+ 
+									<!--
+										<li ><a href="./category/economics.html">Economics</a></li>
+										<li ><a href="./category/economics-education-politics.html">Economics, Education, Politics</a></li>
+										<li ><a href="./category/economics-environment.html">Economics, Environment</a></li>
+										<li ><a href="./category/economics-history.html">Economics, History</a></li>
+										<li ><a href="./category/economics-personal.html">Economics, Personal</a></li>
+										<li ><a href="./category/economics-personal-politics-technology.html">Economics, Personal, Politics, Technology</a></li>
+										<li ><a href="./category/economics-politics.html">Economics, Politics</a></li>
+										<li ><a href="./category/economics-politics-technology.html">Economics, Politics, Technology</a></li>
+										<li ><a href="./category/economics-social-media.html">Economics, Social Media</a></li>
+										<li ><a href="./category/economics-technology.html">Economics, Technology</a></li>
+										<li ><a href="./category/education.html">Education</a></li>
+										<li ><a href="./category/education-personal.html">Education, Personal</a></li>
+										<li ><a href="./category/education-personal-social-media.html">Education, Personal, Social Media</a></li>
+										<li ><a href="./category/education-politics.html">Education, Politics</a></li>
+										<li ><a href="./category/education-social-media.html">Education, Social Media</a></li>
+										<li ><a href="./category/education-technology.html">Education, Technology</a></li>
+										<li ><a href="./category/environment.html">Environment</a></li>
+										<li ><a href="./category/environment-odd.html">Environment, Odd</a></li>
+										<li ><a href="./category/environment-personal.html">Environment, Personal</a></li>
+										<li ><a href="./category/europe.html">Europe</a></li>
+										<li ><a href="./category/europe-history-politics.html">Europe, History, Politics</a></li>
+										<li ><a href="./category/food.html">Food</a></li>
+										<li ><a href="./category/food-personal.html">Food, Personal</a></li>
+										<li ><a href="./category/health.html">Health</a></li>
+										<li ><a href="./category/health-personal.html">Health, Personal</a></li>
+										<li ><a href="./category/health-politics.html">Health, Politics</a></li>
+										<li ><a href="./category/history-politics.html">History, Politics</a></li>
+										<li ><a href="./category/misc.html">misc</a></li>
+										<li ><a href="./category/odd.html">Odd</a></li>
+										<li ><a href="./category/odd-personal-technology.html">Odd, Personal, Technology</a></li>
+										<li ><a href="./category/odd-politics.html">Odd, Politics</a></li>
+										<li ><a href="./category/odd-religion.html">Odd, Religion</a></li>
+										<li ><a href="./category/odd-social-media.html">Odd, Social Media</a></li>
+										<li ><a href="./category/odd-technology.html">Odd, Technology</a></li>
+										<li ><a href="./category/oit.html">OIT</a></li>
+										<li ><a href="./category/oit-personal.html">OIT, Personal</a></li>
+										<li ><a href="./category/oit-politics.html">OIT, Politics</a></li>
+										<li ><a href="./category/personal.html">Personal</a></li>
+										<li ><a href="./category/personal-politics.html">Personal, Politics</a></li>
+										<li ><a href="./category/personal-religion.html">Personal, Religion</a></li>
+										<li ><a href="./category/personal-social-media.html">Personal, Social Media</a></li>
+										<li ><a href="./category/personal-social-media-technology.html">Personal, Social Media, Technology</a></li>
+										<li ><a href="./category/personal-technology.html">Personal, Technology</a></li>
+										<li ><a href="./category/politics.html">Politics</a></li>
+										<li ><a href="./category/politics-religion.html">Politics, Religion</a></li>
+										<li ><a href="./category/politics-social-media.html">Politics, Social Media</a></li>
+										<li ><a href="./category/politics-technology.html">Politics, Technology</a></li>
+										<li ><a href="./category/religion-technology.html">Religion, Technology</a></li>
+										<li ><a href="./category/science-technology.html">Science, Technology</a></li>
+										<li ><a href="./category/social-media.html">Social Media</a></li>
+										<li ><a href="./category/social-media-technology.html">Social Media, Technology</a></li>
+										<li class="active"><a href="./category/technology.html">Technology</a></li>
+									-->
+
+									<!--
+											<span>Found 3 pages:</span>
+											<ul>
+													<li>Portfolio</li>
+													<li>Profile</li>
+													<li>Projects</li>
+											</ul>
+			
+									-->
+									<li class="nav-item"><a class="nav-link" href="./archives.html">archives</a></li>
+									<li class="nav-item"><a class="nav-link" href="./tags.html">tags</a></li>
+								</ul>
+							</div>
+						</nav>
+					</div>
 				</div>
 			</div>
-		</div>
-	  -->
+		</header>
+		<main>
+			<div class="container">
+				<div class="row">
+					<div class="col-md">
+						<!--
+						<div class="sidebar">
+							<div class="well">
+								<h3>Blogroll</h3>
+								<ul>
+									<li><a href="https://getpelican.com/">Pelican</a></li>
+									<li><a href="https://www.python.org/">Python.org</a></li>
+									<li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+									<li><a href="#">You can modify those links in your config file</a></li>
+								</ul>
+								<div class="social">
+									<h3>Social</h3>
+									<ul>
+										<li><a href="#">You can add links in your config file</a></li>
+										<li><a href="#">Another social link</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						-->
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<main><article>
-	<h2>HTML5.tx 2013</h2>
-	<p><small>By chris on 2013-02-07</small></p>
-	<p>I attended HTML5.tx in Austin, Texas, February 1-3. Friday, February 1, was 8 hours of CSS3. Saturday was a series of 7, 1 hour-long talks. Sunday was 5 hours of JavaScript. Here is a brain-dump of my notes.</p>
+						<div class="content">
+ 	<div class='article'>
+		<div class="page-header"><h1>HTML5.tx 2013</h1></div>
+		<p class="well small">Permalink: <a class="more" href="./html5-tx-2013.html">2013-02-07 13:56:00-06:00</a>
+by <a class="url fn" href="./author/chris.html">chris </a>
+ in <a href="./category/technology.html">Technology</a>
+tags: <a href="./tag/austin.html">Austin</a> <a href="./tag/css3.html">css3</a> <a href="./tag/html5.html">html5</a> <a href="./tag/javascript.html">javascript</a> <a href="./tag/texas.html">Texas</a> </p>
+		<div><p>I attended HTML5.tx in Austin, Texas, February 1-3. Friday, February 1, was 8 hours of CSS3. Saturday was a series of 7, 1 hour-long talks. Sunday was 5 hours of JavaScript. Here is a brain-dump of my notes.</p>
 <h2>Links</h2>
 <ul>
 <li><a href="http://html5tx.com/">HTML5.tx</a></li>
@@ -48,257 +154,256 @@
 <li><a href="https://twitter.com/capitalfactory">@capitalfactory</a></li>
 </ul>
 <h2>Friday</h2>
-<p>CSS: from Knowledgable to Ninja
-Estelle Weyl
-@estellevw
-http://standardista.com/
-http://estelle.github.com/CSS-Workshop/
-Course Outline Selectors Specificity
-Generated Content
-Media Queries
-Debugging
-Colors &amp; Transparency
-Fonts / Typography
-Backgrounds &amp; Borders
-Gradients
-Transforms
-Transitions &amp; Animation
-Other Features
-http://copypastecharacter.com/
-data-FOO is HTML5 for creating your own attribute.
-http://caniuse.com
-http://modern.ie</p>
+<p>CSS: from Knowledgable to Ninja<br>
+Estelle Weyl<br>
+@estellevw<br>
+http://standardista.com/<br>
+http://estelle.github.com/CSS-Workshop/</p>
+<p>Course Outline Selectors Specificity<br>
+Generated Content<br>
+Media Queries<br>
+Debugging<br>
+Colors &amp; Transparency<br>
+Fonts / Typography<br>
+Backgrounds &amp; Borders<br>
+Gradients<br>
+Transforms<br>
+Transitions &amp; Animation<br>
+Other Features</p>
+<p>http://copypastecharacter.com/</p>
+<p>data-FOO is HTML5 for creating your own attribute.</p>
+<p>http://caniuse.com</p>
+<p>http://modern.ie</p>
 <h2>Saturday</h2>
-<p>Adaptive Images for Responsive Web Design
-Chris Schmitt
-http://github.com/teleject/hisrc/
-http://www.useragentstring.com/
-Feature Testing
-1) width
-2) screen resolution
-3) bandwidth
-but speed test hinder ux
-there is native speed test
-modernizer network-connection.js
-Img old school
-1) .htaccess
-2) \ and or srcset
-3) HiSRC
-hisrc.js w/ jquery.js
-and data-1x, data-2x
-or
-css media queries and single-pixel gif replacement
-Workarounds
-1) background-size:auto (fittextjs.com)
-2) svg
-3) font-based solutions
-4) compressed jpeg (not for high contrast)
-Img new school
-1) simple design for users
-2) browser, server handshake
-3) same,...
-DOM
-codylindley.com/domit
-1. document node
-2. element node
-3. text node
-encompass 90% of nodes
-jQuery = "find something, do something"
-The New Rules of the Responsive Web
-@matthew_carver
-http://www.slideshare.net/matthewcarver/new-rules-of-the-responsive-web
-"The Responsive Web"
-Use code 13rw37 for 37% off book
-http://manning.com/carver/
-Tech has changed in the last 18 months.
-People create with big device, consume with small device.
-Rules:
-1) responsive design doesn't end with squishing
-2) there is no responsive pixie dust
-Think: prototyping
-3) your workflow will change
-Think: style tiles
-4) your tools will change
-Think: CSS preprocessors; scss, sass, less
-Book: SMACSS (lumberjack book)
-5) the web is responsive by default
-6) embrace unpredictability
-LIGHTNING TALKS
-Aaron Murray
-10 Minutes that can save hours of debugging headaches
-or Dodging Javascript pitfalls
-@aaronkmurray
-In developer console
-parseInt(010) - octal = 8
-a == true doesn't check type
+<p>Adaptive Images for Responsive Web Design<br>
+Chris Schmitt<br>
+http://github.com/teleject/hisrc/</p>
+<p>http://www.useragentstring.com/</p>
+<p>Feature Testing<br>
+1) width<br>
+2) screen resolution<br>
+3) bandwidth</p>
+<p>but speed test hinder ux</p>
+<p>there is native speed test<br>
+modernizer network-connection.js</p>
+<p>Img old school<br>
+1) .htaccess<br>
+2) \&lt;picture&gt; and or srcset<br>
+3) HiSRC</p>
+<p>hisrc.js w/ jquery.js<br>
+and data-1x, data-2x<br>
+or<br>
+css media queries and single-pixel gif replacement</p>
+<p>Workarounds<br>
+1) background-size:auto (fittextjs.com)<br>
+2) svg<br>
+3) font-based solutions<br>
+4) compressed jpeg (not for high contrast)</p>
+<p>Img new school<br>
+1) simple design for users<br>
+2) browser, server handshake<br>
+3) same,...</p>
+<p>DOM<br>
+codylindley.com/domit</p>
+<p>1. document node<br>
+2. element node<br>
+3. text node<br>
+encompass 90% of nodes</p>
+<p>jQuery = "find something, do something"</p>
+<p>The New Rules of the Responsive Web<br>
+@matthew_carver<br>
+http://www.slideshare.net/matthewcarver/new-rules-of-the-responsive-web</p>
+<p>"The Responsive Web"<br>
+Use code 13rw37 for 37% off book<br>
+http://manning.com/carver/</p>
+<p>Tech has changed in the last 18 months.</p>
+<p>People create with big device, consume with small device.</p>
+<p>Rules:</p>
+<p>1) responsive design doesn't end with squishing</p>
+<p>2) there is no responsive pixie dust</p>
+<p>Think: prototyping</p>
+<p>3) your workflow will change</p>
+<p>Think: style tiles</p>
+<p>4) your tools will change</p>
+<p>Think: CSS preprocessors; scss, sass, less<br>
+Book: SMACSS (lumberjack book)</p>
+<p>5) the web is responsive by default</p>
+<p>6) embrace unpredictability</p>
+<p>LIGHTNING TALKS</p>
+<p>Aaron Murray<br>
+10 Minutes that can save hours of debugging headaches<br>
+or Dodging Javascript pitfalls<br>
+@aaronkmurray</p>
+<p>In developer console</p>
+<p>parseInt(010) - octal = 8</p>
+<p>a == true doesn't check type<br>
 === does check type</p>
 <hr>
-<p>Ryan Joy
-Drop the widgets
-embrace html5
-@atxryan
-ryanjoy.com
-\
-\
-autocomplete
-drag and drop
-audio and video
-contenteditable
-javascript (sizzle)
-css
-input type=date
-color picker input type=color
+<p>Ryan Joy<br>
+Drop the widgets<br>
+embrace html5</p>
+<p>@atxryan<br>
+ryanjoy.com</p>
+<p>\&lt;form&gt;<br>
+\&lt;progress&gt;<br>
+autocomplete<br>
+drag and drop<br>
+audio and video<br>
+contenteditable<br>
+javascript (sizzle)<br>
+css<br>
+input type=date<br>
+color picker input type=color<br>
 context menu</p>
 <hr>
-<p>Austin Hallock
-clay.io
-html5 games - cross platform
-\
-github.com/austinhallock/html5.tx
-10 Things You Didn't Know Browsers Could Do
-Estelle Weyl
-@estellevw
-estelle.github.com/10
-1) \$('selector') without jquery
-Selectors API
-2) everything is editable
-contentEditable()
-3) can store lots of data
-local storage
-session storage
-webSQL (webkit)
-indexedDB
-your whole site with appcache
-4) svg as background image
-5) count with css
-6) css can calculate
-7) IE6 and IE7 can buy you a house
-8) take your picture
-navigator.getusermedia
-9) animate sprites
-10) help you manage memory
-HTML5 on TV
-Mike Taylor
-github.com/pepelsbey/shower
-Opera is everywhere
-beware of overscan
-navigation - spatial navigation (keyboard)
-input
-libraries - microjs
-vanilla-js.com
-javascript, html5 &amp; DOM
-storage
-cookies
-audio/video
-tools
-opera tv emulator
-dragonfly
-templates
-dev.opera.com/tv
-Model-View-Websockets
-Garann Means
-javascript
-SPA - same page application
-issues:
-scaffolding
-how/when to redraw
-where client interactions fit
-those damn http requests
-twitter flight
-airbnb - node.js
-meteor
-mvc vs. eda
-model = object
-view = presentation
-controller = ?
-eda - event-driven architecture
-Controller
-spine.js in Toolmvc
-Presenter
-backbone.js in todomvc
-Viewmodel
-knockback.js in todomvc
-CRUD
-REST
-WebSockets
-server push dataq
-bi-directional
-no request, no responce
-Rapid Templating: "Designing in the Browser" with Sass, Compass, and Serve
-Nathan Smith
-@nathansmith
-j.mp/get-serve
-https://speakerdeck.com/nathansmith/rapid-templating-with-serve
-get-serve.com
-nathansmith.github.com
-unsemantic.com</p>
+<p>Austin Hallock<br>
+clay.io</p>
+<p>html5 games - cross platform<br>
+\&lt;canvas&gt;<br>
+github.com/austinhallock/html5.tx</p>
+<p>10 Things You Didn't Know Browsers Could Do<br>
+Estelle Weyl<br>
+@estellevw<br>
+estelle.github.com/10</p>
+<p>1) \$('selector') without jquery<br>
+Selectors API</p>
+<p>2) everything is editable<br>
+contentEditable()</p>
+<p>3) can store lots of data<br>
+local storage<br>
+session storage<br>
+webSQL (webkit)<br>
+indexedDB<br>
+your whole site with appcache</p>
+<p>4) svg as background image</p>
+<p>5) count with css</p>
+<p>6) css can calculate</p>
+<p>7) IE6 and IE7 can buy you a house</p>
+<p>8) take your picture<br>
+navigator.getusermedia</p>
+<p>9) animate sprites</p>
+<p>10) help you manage memory</p>
+<p>HTML5 on TV<br>
+Mike Taylor<br>
+github.com/pepelsbey/shower</p>
+<p>Opera is everywhere</p>
+<p>beware of overscan</p>
+<p>navigation - spatial navigation (keyboard)</p>
+<p>input</p>
+<p>libraries - microjs</p>
+<p>vanilla-js.com</p>
+<p>javascript, html5 &amp; DOM</p>
+<p>storage</p>
+<p>cookies</p>
+<p>audio/video</p>
+<p>tools</p>
+<p>opera tv emulator<br>
+dragonfly</p>
+<p>templates</p>
+<p>dev.opera.com/tv</p>
+<p>Model-View-Websockets<br>
+Garann Means</p>
+<p>javascript</p>
+<p>SPA - same page application</p>
+<p>issues:<br>
+scaffolding<br>
+how/when to redraw<br>
+where client interactions fit<br>
+those damn http requests</p>
+<p>twitter flight<br>
+airbnb - node.js<br>
+meteor<br>
+mvc vs. eda</p>
+<p>model = object<br>
+view = presentation<br>
+controller = ?</p>
+<p>eda - event-driven architecture</p>
+<p>Controller</p>
+<p>spine.js in Toolmvc</p>
+<p>Presenter<br>
+backbone.js in todomvc</p>
+<p>Viewmodel<br>
+knockback.js in todomvc</p>
+<p>CRUD<br>
+REST</p>
+<p>WebSockets<br>
+server push dataq<br>
+bi-directional<br>
+no request, no responce</p>
+<p>Rapid Templating: "Designing in the Browser" with Sass, Compass, and Serve<br>
+Nathan Smith<br>
+@nathansmith</p>
+<p>j.mp/get-serve<br>
+https://speakerdeck.com/nathansmith/rapid-templating-with-serve</p>
+<p>get-serve.com</p>
+<p>nathansmith.github.com</p>
+<p>unsemantic.com</p>
 <h2>Sunday</h2>
-<p>Advanced Javascript Training
-Pamela Fox
-http://tinyurl.com/html5tx
-http://www.teaching-materials.org/workshops/html5tx.html
-developers.whatwg.org
-CLIENT SIDE STORAGE
-1)localStorage/sessionStorage
-Use a library like store.js or lscache https://github.com/pamelafox/lscache
-Careful, there are ways not to use localstorage
-2)IndexedDB
-Again use a library like lawnchair,
-Not in all browsers, need fallbacks
-3) File APIs
-There are many file APIs
-jshint.com
-MULTIMEDIA IN HTML5
-online-convert.com - online video converter
-handbrake - download video converter
-Subtitle tag Use a tool
-JavaScript APIs
-There are javascript tools and hosted services.
-GRAPHICS IN HTML5
-Try to make it without use of plugins.
-SVG
-embed, inline, scripted, CSS background
-There are tools and libraries.
-\ tag\
-\ HTML and Javascript.\
-\ Animation is redrawing the canvas.\
-Javascript drawImage.
-Canvas has lots of libraries &amp; tools.
-WebGL
-Most people use ThreeJS.
-There are libraries and tools.
-CSS 3d Transforms
-BONUS:
-I managed to make videos of me at my hotel. I posed them to youtube: <a href="http://www.youtube.com/watch?v=SD8IQfrpI78">Irony in a hotel</a> &amp; <a href="http://www.youtube.com/watch?v=g7xW7aOPWMk">Irony in a hotel part 2</a>.</p>
-</article>
+<p>Advanced Javascript Training<br>
+Pamela Fox</p>
+<p>http://tinyurl.com/html5tx<br>
+http://www.teaching-materials.org/workshops/html5tx.html</p>
+<p>developers.whatwg.org</p>
+<p>CLIENT SIDE STORAGE<br>
+1)localStorage/sessionStorage<br>
+Use a library like store.js or lscache https://github.com/pamelafox/lscache<br>
+Careful, there are ways not to use localstorage</p>
+<p>2)IndexedDB<br>
+Again use a library like lawnchair,<br>
+Not in all browsers, need fallbacks</p>
+<p>3) File APIs<br>
+There are many file APIs</p>
+<p>jshint.com</p>
+<p>MULTIMEDIA IN HTML5<br>
+online-convert.com - online video converter<br>
+handbrake - download video converter</p>
+<p>Subtitle tag Use a tool</p>
+<p>JavaScript APIs<br>
+There are javascript tools and hosted services.</p>
+<p>GRAPHICS IN HTML5<br>
+Try to make it without use of plugins.</p>
+<p>SVG<br>
+embed, inline, scripted, CSS background<br>
+There are tools and libraries.</p>
+<p>\&lt;canvas&gt; tag\&lt;/canvas&gt;<br>
+\&lt;canvas&gt; HTML and Javascript.\&lt;/canvas&gt;<br>
+\&lt;canvas&gt; Animation is redrawing the canvas.\&lt;/canvas&gt;</p>
+<p>Javascript drawImage.</p>
+<p>Canvas has lots of libraries &amp; tools.</p>
+<p>WebGL<br>
+Most people use ThreeJS.<br>
+There are libraries and tools.</p>
+<p>CSS 3d Transforms</p>
+<p>BONUS:</p>
+<p>I managed to make videos of me at my hotel. I posed them to youtube: <a href="http://www.youtube.com/watch?v=SD8IQfrpI78">Irony in a hotel</a> &amp; <a href="http://www.youtube.com/watch?v=g7xW7aOPWMk">Irony in a hotel part 2</a>.</p></div>
 
-<nav>
-<div class="post-navigation">
-    <a href="./its-12-21-12-and-the-world-didnt-end.html" class="btn btn-primary prev-button">
-        &laquo; It's 12.21.12, and the world didn't end
-    </a>
-		|
-    <a href="./eighth-blogiversary.html" class="btn btn-primary next-button">
-        Eighth Blogiversary &raquo;
-    </a>
-</div>
-</nav>
-</main>
+	</div>
+
+	<nav>
+	<div class="post-navigation">
+			<a href="./its-12-21-12-and-the-world-didnt-end.html" class="btn btn-primary prev-button">
+					&laquo; It's 12.21.12, and the world didn't end
+			</a>
+			|
+			<a href="./eighth-blogiversary.html" class="btn btn-primary next-button">
+					Eighth Blogiversary &raquo;
+			</a>
+	</div>
+	</nav>
+						</div>
+					</div>
 				</div>
 			</div>
-		</div>
-
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<footer>
-						<p>
-							<small>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="https://getpelican.com/">Pelican</a> and <a href="https://getbootstrap.com/">Bootstrap</a>.</small>
-						</p>
-					</footer>
+		</main>
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg text-center text-lg-start">
+						<p>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="http://getpelican.com/">Pelican</a>. Theme based on <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap</a>.</p>
+					</div>
 				</div>
 			</div>
-		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>

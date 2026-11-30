@@ -1,251 +1,426 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<title>WordPress University - teamsiems</title>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=" crossorigin="anonymous" />
-		<link rel="stylesheet" href="./theme/css/style.css" />
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<header>
-						<h1><a href=".">teamsiems</a></h1>
-						<p>A team of Siems observing life on the web.</p>
-					</header>
-				</div>
-			</div>
-		</div>
+		<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>teamsiems</title>
+		<meta name="description" content="" />
+		<meta name="author" content="c" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<!-- HTML5 shim, for IE6-8 support of HTML elements -->
+		<!--[if lt IE 9]>
+			<script src="./theme/html5.js"></script>
+		<![endif]-->
 
+		<!-- Styles -->
 		<!--
-		<div class="container">
-			<div class="row">
-				<div class="col-10">
-					<nav>
-						<a href=".">Home</a>
-					</nav>
+		<link href="./theme/bootstrap.min.css" rel="stylesheet" />
+		<link href="./theme/local.css" rel="stylesheet" />
+		<link href="./theme/pygments.css" rel="stylesheet" />
+		-->
+
+		<!-- Feeds -->
+		<!--
+     		--></head>
+	<body>
+		<header class="sticky-top bg-dark text-light d-print-none ts-header">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="tsm-nav">
+							<a class="navbar-brand" href="./">teamsiems</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+  									<li class="nav-item"><a class="nav-link" href="./pages/portfolio.html">Portfolio</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/profile.html">Profile</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
+ 
+									<!--
+										<li ><a href="./category/economics.html">Economics</a></li>
+										<li ><a href="./category/economics-education-politics.html">Economics, Education, Politics</a></li>
+										<li ><a href="./category/economics-environment.html">Economics, Environment</a></li>
+										<li ><a href="./category/economics-history.html">Economics, History</a></li>
+										<li ><a href="./category/economics-personal.html">Economics, Personal</a></li>
+										<li ><a href="./category/economics-personal-politics-technology.html">Economics, Personal, Politics, Technology</a></li>
+										<li ><a href="./category/economics-politics.html">Economics, Politics</a></li>
+										<li ><a href="./category/economics-politics-technology.html">Economics, Politics, Technology</a></li>
+										<li ><a href="./category/economics-social-media.html">Economics, Social Media</a></li>
+										<li ><a href="./category/economics-technology.html">Economics, Technology</a></li>
+										<li class="active"><a href="./category/education.html">Education</a></li>
+										<li ><a href="./category/education-personal.html">Education, Personal</a></li>
+										<li ><a href="./category/education-personal-social-media.html">Education, Personal, Social Media</a></li>
+										<li ><a href="./category/education-politics.html">Education, Politics</a></li>
+										<li ><a href="./category/education-social-media.html">Education, Social Media</a></li>
+										<li ><a href="./category/education-technology.html">Education, Technology</a></li>
+										<li ><a href="./category/environment.html">Environment</a></li>
+										<li ><a href="./category/environment-odd.html">Environment, Odd</a></li>
+										<li ><a href="./category/environment-personal.html">Environment, Personal</a></li>
+										<li ><a href="./category/europe.html">Europe</a></li>
+										<li ><a href="./category/europe-history-politics.html">Europe, History, Politics</a></li>
+										<li ><a href="./category/food.html">Food</a></li>
+										<li ><a href="./category/food-personal.html">Food, Personal</a></li>
+										<li ><a href="./category/health.html">Health</a></li>
+										<li ><a href="./category/health-personal.html">Health, Personal</a></li>
+										<li ><a href="./category/health-politics.html">Health, Politics</a></li>
+										<li ><a href="./category/history-politics.html">History, Politics</a></li>
+										<li ><a href="./category/misc.html">misc</a></li>
+										<li ><a href="./category/odd.html">Odd</a></li>
+										<li ><a href="./category/odd-personal-technology.html">Odd, Personal, Technology</a></li>
+										<li ><a href="./category/odd-politics.html">Odd, Politics</a></li>
+										<li ><a href="./category/odd-religion.html">Odd, Religion</a></li>
+										<li ><a href="./category/odd-social-media.html">Odd, Social Media</a></li>
+										<li ><a href="./category/odd-technology.html">Odd, Technology</a></li>
+										<li ><a href="./category/oit.html">OIT</a></li>
+										<li ><a href="./category/oit-personal.html">OIT, Personal</a></li>
+										<li ><a href="./category/oit-politics.html">OIT, Politics</a></li>
+										<li ><a href="./category/personal.html">Personal</a></li>
+										<li ><a href="./category/personal-politics.html">Personal, Politics</a></li>
+										<li ><a href="./category/personal-religion.html">Personal, Religion</a></li>
+										<li ><a href="./category/personal-social-media.html">Personal, Social Media</a></li>
+										<li ><a href="./category/personal-social-media-technology.html">Personal, Social Media, Technology</a></li>
+										<li ><a href="./category/personal-technology.html">Personal, Technology</a></li>
+										<li ><a href="./category/politics.html">Politics</a></li>
+										<li ><a href="./category/politics-religion.html">Politics, Religion</a></li>
+										<li ><a href="./category/politics-social-media.html">Politics, Social Media</a></li>
+										<li ><a href="./category/politics-technology.html">Politics, Technology</a></li>
+										<li ><a href="./category/religion-technology.html">Religion, Technology</a></li>
+										<li ><a href="./category/science-technology.html">Science, Technology</a></li>
+										<li ><a href="./category/social-media.html">Social Media</a></li>
+										<li ><a href="./category/social-media-technology.html">Social Media, Technology</a></li>
+										<li ><a href="./category/technology.html">Technology</a></li>
+									-->
+
+									<!--
+											<span>Found 3 pages:</span>
+											<ul>
+													<li>Portfolio</li>
+													<li>Profile</li>
+													<li>Projects</li>
+											</ul>
+			
+									-->
+									<li class="nav-item"><a class="nav-link" href="./archives.html">archives</a></li>
+									<li class="nav-item"><a class="nav-link" href="./tags.html">tags</a></li>
+								</ul>
+							</div>
+						</nav>
+					</div>
 				</div>
 			</div>
-		</div>
-	  -->
+		</header>
+		<main>
+			<div class="container">
+				<div class="row">
+					<div class="col-md">
+						<!--
+						<div class="sidebar">
+							<div class="well">
+								<h3>Blogroll</h3>
+								<ul>
+									<li><a href="https://getpelican.com/">Pelican</a></li>
+									<li><a href="https://www.python.org/">Python.org</a></li>
+									<li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+									<li><a href="#">You can modify those links in your config file</a></li>
+								</ul>
+								<div class="social">
+									<h3>Social</h3>
+									<ul>
+										<li><a href="#">You can add links in your config file</a></li>
+										<li><a href="#">Another social link</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						-->
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<main><article>
-	<h2>WordPress University</h2>
-	<p><small>By chris on 2009-10-08</small></p>
-	<p>Stephanie Leary
-Website Administrator, Texas A&amp;M University
-October 7</p>
-<p><a href="http://www.slideshare.net/stephanieleary/wordpress-as-a-cms-2200988" title="WordPress as a CMS">WordPress as a CMS</a></p>
-<p>View more <a href="http://www.slideshare.net/">presentations</a> from <a href="http://www.slideshare.net/stephanieleary">Stephanie Leary</a>.</p>
-<p>**CMS Capabilities**
-- posts and pages
-- scheduled publishing
-- basic workflow
-- easy media embedding
-- excellent seo
-- ubiquitous feeds
-Killer Feature is the User Interface. (made by <a href="http://www.happycog.com/">happycog</a>)
-**Post vs. Page**
-Posts have...
-- included in feeds
-- categories
-- tags
-- excerpts
-- comments and trackbacks
-- custom fields
-Pages have...
-- not included in feeds
-- page parent (not categories)
-- template
-- menu order
-- comments and trackbacks
-- custom fields
-Pages can...with plugins
-- included in feeds
-- categories
-- tags
-The dirty little secret because pages are posts and posts are pages.
-Things that are posts
-- blogs
-- news archives
-- press releases
-- podcasts
-- newsletters
-- magazines
-- journals
-- â€¦
-Things that are posts
-- anything you want in a feed
-- anything organized by date
-Things that are pages
-- anything that does not change often
-- anything that is not organized by date
-Other things
-- media uploads
-- users
-- links
-Demo
-- installation
-- file import
-- basic options
-- reading settings
-- permalinks
-Less blog, more CMS
-- magazine-style home pages
-- great url structure
-- no category or archives
-- contextual navigation
-- breadcrumbs
-- subpage listings
-Magazine Layout
-- multiple content areas
-- category sections
-- list of subpages
-- widgets
-Required theme files
-- index.php
-- style.css
-Other recommendations
-- functions.php - this is where you define widgets
-- screenshot.png
-More files
-category.php = global category theme
-category-6.php = category theme for catid=6
-How a theme file works
-- get_header
-- The Loop
-- get_sidebar
-- get_footer
-sandbox, hybrid, thematic themes to start looking at
-Inside The Loop
-- title
-- content/excerpt
-- date
-- categories
-- tags
-- author
-- custom fields
-Complicating matters
-- custom loops
-- multiple loops
-Modify the query (query_posts)
-- limit
-- offset
-- parent
-- categories &amp; tags (include/exclude)
-- sort order
-- type
-- author
-- status
-**Sidebars**
-one included by default - get_sidebar()
-can use more than one with php file include syntax
-**Widgets**
-theme/plugin hybrid
-can be defined in functions.php or installed as part of a plugin
-**Built-in Widgets**
-- archives
-- categories
-- calendar
-- links
-- RSS
-- pages
-- meta (log in/out, feed)
-- recent posts
-- tag cloud
-- text
-Plugins
-6735 plugins and growing
-Plugins can...
-- add widgets
-- create template tags
-- modify loops
-- create shortcodes
-- alter user roles
-- provide custom fields
-- alter write screens
-- add JS libraries
-Putting it all together
-We want...
-- pages
-- a blog
-- subscribe to comments
-- a podcast
-- a contact form w/spam guard
-- a private area
-- users to be redirected on login
-Sidbar login plugin
-Peter's login redirect
-Problems with private
-visibility: menus
-granularity: groups
-privileges: roles
-Plugin to fix this - Role manager (for now)
-[PressThis podcast talks about world press]
-Hiding the admin area
-- sidebar login
-- front-end editor
-- P2
-- posthaste
-Moving servers
-- changing domains
-- edit database fields
-- use config file constants
-- changing directories
-- maintaining permalinks
-Caching Plugins
-- WP Cache
-- Super Cache
-- W3 Total Cache
-What's New in 2.9
-- image editor
-- trash (posts, pages, comments)
-- new excerpt filters
-- easy changes to contact profile fields
-- included handbook (printable)
-- category-slug.php
-What's different in MU
-- each user gets a blog
-- each blog gets a set of db tables
-- users can't upload themes or plugins
-- site-wide plugins installed for all
-- site admin screen (and role)
-Calendar plugin: AMR ICAL Event</p>
-</article>
+						<div class="content">
+ 	<div class='article'>
+		<div class="page-header"><h1>WordPress University</h1></div>
+		<p class="well small">Permalink: <a class="more" href="./wordpress-university.html">2009-10-08 08:25:00-05:00</a>
+by <a class="url fn" href="./author/chris.html">chris </a>
+ in <a href="./category/education.html">Education</a>
+tags: <a href="./tag/cms.html">cms</a> <a href="./tag/heweb09.html">heweb09</a> <a href="./tag/wrk14.html">wrk14</a> </p>
+		<div><p>Stephanie Leary<br>
+Website Administrator, Texas A&amp;M University</p>
+<p>October 7</p>
+<div id="__ss_2200988" style="width: 425px; text-align: left;">
 
-<nav>
-<div class="post-navigation">
-    <a href="./cross-site-scripting-what-is-it-and-how-can-you-protect-your-site-from-becoming-a-victim.html" class="btn btn-primary prev-button">
-        &laquo; Cross-site Scripting: What Is It, and How Can You Protect Your Site from Becoming a Victim?
-    </a>
-		|
-    <a href="./highedweb-2009-wrap-up.html" class="btn btn-primary next-button">
-        HighEdWeb 2009 Wrap Up &raquo;
-    </a>
+<a href="http://www.slideshare.net/stephanieleary/wordpress-as-a-cms-2200988" style="font: 14px Helvetica,Arial,Sans-serif; display: block; margin: 12px 0 3px 0; text-decoration: underline;" title="WordPress as a CMS">WordPress as a CMS</a>
+<object style="margin: 0px;" classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" width="425" height="355" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0">
+
+<param name="allowFullScreen" value="true"></param><param name="allowScriptAccess" value="always"></param><param name="src" value="http://static.slidesharecdn.com/swf/ssplayer2.swf?doc=wp-u-key-091012144502-phpapp02&amp;rel=0&amp;stripped_title=wordpress-as-a-cms-2200988"></param><param name="allowfullscreen" value="true"></param>
+<embed style="margin: 0px;" type="application/x-shockwave-flash" width="425" height="355" src="http://static.slidesharecdn.com/swf/ssplayer2.swf?doc=wp-u-key-091012144502-phpapp02&amp;rel=0&amp;stripped_title=wordpress-as-a-cms-2200988" allowscriptaccess="always" allowfullscreen="true">
+
+</embed>
+
+</object>
+
+</p>
+
+<div style="font-size: 11px; font-family: tahoma,arial; height: 26px; padding-top: 2px;">
+
+View more <a href="http://www.slideshare.net/" style="text-decoration: underline;">presentations</a> from <a href="http://www.slideshare.net/stephanieleary" style="text-decoration: underline;">Stephanie Leary</a>.
+
 </div>
-</nav>
-</main>
-				</div>
-			</div>
-		</div>
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<footer>
-						<p>
-							<small>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="https://getpelican.com/">Pelican</a> and <a href="https://getbootstrap.com/">Bootstrap</a>.</small>
-						</p>
-					</footer>
+</div>
+
+<p><strong>CMS Capabilities</strong></p>
+<ul>
+<li>posts and pages</li>
+<li>scheduled publishing</li>
+<li>basic workflow</li>
+<li>easy media embedding</li>
+<li>excellent seo</li>
+<li>ubiquitous feeds</li>
+</ul>
+<p>Killer Feature is the User Interface. (made by <a href="http://www.happycog.com/">happycog</a>)</p>
+<p><strong>Post vs. Page</strong></p>
+<p>Posts have...</p>
+<ul>
+<li>included in feeds</li>
+<li>categories</li>
+<li>tags</li>
+<li>excerpts</li>
+<li>comments and trackbacks</li>
+<li>custom fields</li>
+</ul>
+<p>Pages have...</p>
+<ul>
+<li>not included in feeds</li>
+<li>page parent (not categories)</li>
+<li>template</li>
+<li>menu order</li>
+<li>comments and trackbacks</li>
+<li>custom fields</li>
+</ul>
+<p>Pages can...with plugins</p>
+<ul>
+<li>included in feeds</li>
+<li>categories</li>
+<li>tags</li>
+</ul>
+<p>The dirty little secret because pages are posts and posts are pages.</p>
+<p>Things that are posts</p>
+<ul>
+<li>blogs</li>
+<li>news archives</li>
+<li>press releases</li>
+<li>podcasts</li>
+<li>newsletters</li>
+<li>magazines</li>
+<li>journals</li>
+<li>â€¦</li>
+</ul>
+<p>Things that are posts</p>
+<ul>
+<li>anything you want in a feed</li>
+<li>anything organized by date</li>
+</ul>
+<p>Things that are pages</p>
+<ul>
+<li>anything that does not change often</li>
+<li>anything that is not organized by date</li>
+</ul>
+<p>Other things</p>
+<ul>
+<li>media uploads</li>
+<li>users</li>
+<li>links</li>
+</ul>
+<p>Demo</p>
+<ul>
+<li>installation</li>
+<li>file import</li>
+<li>basic options</li>
+<li>reading settings</li>
+<li>permalinks</li>
+</ul>
+<p>Less blog, more CMS</p>
+<ul>
+<li>magazine-style home pages</li>
+<li>great url structure</li>
+<li>no category or archives</li>
+<li>contextual navigation</li>
+<li>breadcrumbs</li>
+<li>subpage listings</li>
+</ul>
+<p>Magazine Layout</p>
+<ul>
+<li>multiple content areas</li>
+<li>category sections</li>
+<li>list of subpages</li>
+<li>widgets</li>
+</ul>
+<p>Required theme files</p>
+<ul>
+<li>index.php</li>
+<li>style.css</li>
+</ul>
+<p>Other recommendations</p>
+<ul>
+<li>functions.php - this is where you define widgets</li>
+<li>screenshot.png</li>
+</ul>
+<p>More files</p>
+<p>category.php = global category theme</p>
+<p>category-6.php = category theme for catid=6</p>
+<p>How a theme file works</p>
+<ul>
+<li>get_header</li>
+<li>The Loop</li>
+<li>get_sidebar</li>
+<li>get_footer</li>
+</ul>
+<p>sandbox, hybrid, thematic themes to start looking at</p>
+<p>Inside The Loop</p>
+<ul>
+<li>title</li>
+<li>content/excerpt</li>
+<li>date</li>
+<li>categories</li>
+<li>tags</li>
+<li>author</li>
+<li>custom fields</li>
+</ul>
+<p>Complicating matters</p>
+<ul>
+<li>custom loops</li>
+<li>multiple loops</li>
+</ul>
+<p>Modify the query (query_posts)</p>
+<ul>
+<li>limit</li>
+<li>offset</li>
+<li>parent</li>
+<li>categories &amp; tags (include/exclude)</li>
+<li>sort order</li>
+<li>type</li>
+<li>author</li>
+<li>status</li>
+</ul>
+<p><strong>Sidebars</strong></p>
+<p>one included by default - get_sidebar()</p>
+<p>can use more than one with php file include syntax</p>
+<p><strong>Widgets</strong></p>
+<p>theme/plugin hybrid</p>
+<p>can be defined in functions.php or installed as part of a plugin</p>
+<p><strong>Built-in Widgets</strong></p>
+<ul>
+<li>archives</li>
+<li>categories</li>
+<li>calendar</li>
+<li>links</li>
+<li>RSS</li>
+<li>pages</li>
+<li>meta (log in/out, feed)</li>
+<li>recent posts</li>
+<li>tag cloud</li>
+<li>text</li>
+</ul>
+<p>Plugins</p>
+<p>6735 plugins and growing</p>
+<p>Plugins can...</p>
+<ul>
+<li>add widgets</li>
+<li>create template tags</li>
+<li>modify loops</li>
+<li>create shortcodes</li>
+<li>alter user roles</li>
+<li>provide custom fields</li>
+<li>alter write screens</li>
+<li>add JS libraries</li>
+</ul>
+<p>Putting it all together</p>
+<p>We want...</p>
+<ul>
+<li>pages</li>
+<li>a blog</li>
+<li>subscribe to comments</li>
+<li>a podcast</li>
+<li>a contact form w/spam guard</li>
+<li>a private area</li>
+<li>users to be redirected on login</li>
+</ul>
+<p>Sidbar login plugin</p>
+<p>Peter's login redirect</p>
+<p>Problems with private</p>
+<p>visibility: menus</p>
+<p>granularity: groups</p>
+<p>privileges: roles</p>
+<p>Plugin to fix this - Role manager (for now)</p>
+<p>[PressThis podcast talks about world press]</p>
+<p>Hiding the admin area</p>
+<ul>
+<li>sidebar login</li>
+<li>front-end editor</li>
+<li>P2</li>
+<li>posthaste</li>
+</ul>
+<p>Moving servers</p>
+<ul>
+<li>changing domains</li>
+<li>edit database fields</li>
+<li>use config file constants</li>
+<li>changing directories</li>
+<li>maintaining permalinks</li>
+</ul>
+<p>Caching Plugins</p>
+<ul>
+<li>WP Cache</li>
+<li>Super Cache</li>
+<li>W3 Total Cache</li>
+</ul>
+<p>What's New in 2.9</p>
+<ul>
+<li>image editor</li>
+<li>trash (posts, pages, comments)</li>
+<li>new excerpt filters</li>
+<li>easy changes to contact profile fields</li>
+<li>included handbook (printable)</li>
+<li>category-slug.php</li>
+</ul>
+<p>What's different in MU</p>
+<ul>
+<li>each user gets a blog</li>
+<li>each blog gets a set of db tables</li>
+<li>users can't upload themes or plugins</li>
+<li>site-wide plugins installed for all</li>
+<li>site admin screen (and role)</li>
+</ul>
+<p>Calendar plugin: AMR ICAL Event</p></div>
+
+	</div>
+
+	<nav>
+	<div class="post-navigation">
+			<a href="./cross-site-scripting-what-is-it-and-how-can-you-protect-your-site-from-becoming-a-victim.html" class="btn btn-primary prev-button">
+					&laquo; Cross-site Scripting: What Is It, and How Can You Protect Your Site from Becoming a Victim?
+			</a>
+			|
+			<a href="./highedweb-2009-wrap-up.html" class="btn btn-primary next-button">
+					HighEdWeb 2009 Wrap Up &raquo;
+			</a>
+	</div>
+	</nav>
+						</div>
+					</div>
 				</div>
 			</div>
-		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		</main>
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg text-center text-lg-start">
+						<p>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="http://getpelican.com/">Pelican</a>. Theme based on <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap</a>.</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>

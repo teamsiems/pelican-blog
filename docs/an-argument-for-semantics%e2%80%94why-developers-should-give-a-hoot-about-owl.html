@@ -1,135 +1,272 @@
 <!doctype html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<title>An Argument for Semantics - Why Developers Should Give a Hoot about OWL - teamsiems</title>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=" crossorigin="anonymous" />
-		<link rel="stylesheet" href="./theme/css/style.css" />
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<header>
-						<h1><a href=".">teamsiems</a></h1>
-						<p>A team of Siems observing life on the web.</p>
-					</header>
-				</div>
-			</div>
-		</div>
+		<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>teamsiems</title>
+		<meta name="description" content="" />
+		<meta name="author" content="c" />
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+		<!-- HTML5 shim, for IE6-8 support of HTML elements -->
+		<!--[if lt IE 9]>
+			<script src="./theme/html5.js"></script>
+		<![endif]-->
 
+		<!-- Styles -->
 		<!--
-		<div class="container">
-			<div class="row">
-				<div class="col-10">
-					<nav>
-						<a href=".">Home</a>
-					</nav>
+		<link href="./theme/bootstrap.min.css" rel="stylesheet" />
+		<link href="./theme/local.css" rel="stylesheet" />
+		<link href="./theme/pygments.css" rel="stylesheet" />
+		-->
+
+		<!-- Feeds -->
+		<!--
+     		--></head>
+	<body>
+		<header class="sticky-top bg-dark text-light d-print-none ts-header">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="tsm-nav">
+							<a class="navbar-brand" href="./">teamsiems</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+  									<li class="nav-item"><a class="nav-link" href="./pages/portfolio.html">Portfolio</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/profile.html">Profile</a></li>
+									<li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
+ 
+									<!--
+										<li ><a href="./category/economics.html">Economics</a></li>
+										<li ><a href="./category/economics-education-politics.html">Economics, Education, Politics</a></li>
+										<li ><a href="./category/economics-environment.html">Economics, Environment</a></li>
+										<li ><a href="./category/economics-history.html">Economics, History</a></li>
+										<li ><a href="./category/economics-personal.html">Economics, Personal</a></li>
+										<li ><a href="./category/economics-personal-politics-technology.html">Economics, Personal, Politics, Technology</a></li>
+										<li ><a href="./category/economics-politics.html">Economics, Politics</a></li>
+										<li ><a href="./category/economics-politics-technology.html">Economics, Politics, Technology</a></li>
+										<li ><a href="./category/economics-social-media.html">Economics, Social Media</a></li>
+										<li ><a href="./category/economics-technology.html">Economics, Technology</a></li>
+										<li class="active"><a href="./category/education.html">Education</a></li>
+										<li ><a href="./category/education-personal.html">Education, Personal</a></li>
+										<li ><a href="./category/education-personal-social-media.html">Education, Personal, Social Media</a></li>
+										<li ><a href="./category/education-politics.html">Education, Politics</a></li>
+										<li ><a href="./category/education-social-media.html">Education, Social Media</a></li>
+										<li ><a href="./category/education-technology.html">Education, Technology</a></li>
+										<li ><a href="./category/environment.html">Environment</a></li>
+										<li ><a href="./category/environment-odd.html">Environment, Odd</a></li>
+										<li ><a href="./category/environment-personal.html">Environment, Personal</a></li>
+										<li ><a href="./category/europe.html">Europe</a></li>
+										<li ><a href="./category/europe-history-politics.html">Europe, History, Politics</a></li>
+										<li ><a href="./category/food.html">Food</a></li>
+										<li ><a href="./category/food-personal.html">Food, Personal</a></li>
+										<li ><a href="./category/health.html">Health</a></li>
+										<li ><a href="./category/health-personal.html">Health, Personal</a></li>
+										<li ><a href="./category/health-politics.html">Health, Politics</a></li>
+										<li ><a href="./category/history-politics.html">History, Politics</a></li>
+										<li ><a href="./category/misc.html">misc</a></li>
+										<li ><a href="./category/odd.html">Odd</a></li>
+										<li ><a href="./category/odd-personal-technology.html">Odd, Personal, Technology</a></li>
+										<li ><a href="./category/odd-politics.html">Odd, Politics</a></li>
+										<li ><a href="./category/odd-religion.html">Odd, Religion</a></li>
+										<li ><a href="./category/odd-social-media.html">Odd, Social Media</a></li>
+										<li ><a href="./category/odd-technology.html">Odd, Technology</a></li>
+										<li ><a href="./category/oit.html">OIT</a></li>
+										<li ><a href="./category/oit-personal.html">OIT, Personal</a></li>
+										<li ><a href="./category/oit-politics.html">OIT, Politics</a></li>
+										<li ><a href="./category/personal.html">Personal</a></li>
+										<li ><a href="./category/personal-politics.html">Personal, Politics</a></li>
+										<li ><a href="./category/personal-religion.html">Personal, Religion</a></li>
+										<li ><a href="./category/personal-social-media.html">Personal, Social Media</a></li>
+										<li ><a href="./category/personal-social-media-technology.html">Personal, Social Media, Technology</a></li>
+										<li ><a href="./category/personal-technology.html">Personal, Technology</a></li>
+										<li ><a href="./category/politics.html">Politics</a></li>
+										<li ><a href="./category/politics-religion.html">Politics, Religion</a></li>
+										<li ><a href="./category/politics-social-media.html">Politics, Social Media</a></li>
+										<li ><a href="./category/politics-technology.html">Politics, Technology</a></li>
+										<li ><a href="./category/religion-technology.html">Religion, Technology</a></li>
+										<li ><a href="./category/science-technology.html">Science, Technology</a></li>
+										<li ><a href="./category/social-media.html">Social Media</a></li>
+										<li ><a href="./category/social-media-technology.html">Social Media, Technology</a></li>
+										<li ><a href="./category/technology.html">Technology</a></li>
+									-->
+
+									<!--
+											<span>Found 3 pages:</span>
+											<ul>
+													<li>Portfolio</li>
+													<li>Profile</li>
+													<li>Projects</li>
+											</ul>
+			
+									-->
+									<li class="nav-item"><a class="nav-link" href="./archives.html">archives</a></li>
+									<li class="nav-item"><a class="nav-link" href="./tags.html">tags</a></li>
+								</ul>
+							</div>
+						</nav>
+					</div>
 				</div>
 			</div>
-		</div>
-	  -->
+		</header>
+		<main>
+			<div class="container">
+				<div class="row">
+					<div class="col-md">
+						<!--
+						<div class="sidebar">
+							<div class="well">
+								<h3>Blogroll</h3>
+								<ul>
+									<li><a href="https://getpelican.com/">Pelican</a></li>
+									<li><a href="https://www.python.org/">Python.org</a></li>
+									<li><a href="https://palletsprojects.com/p/jinja/">Jinja2</a></li>
+									<li><a href="#">You can modify those links in your config file</a></li>
+								</ul>
+								<div class="social">
+									<h3>Social</h3>
+									<ul>
+										<li><a href="#">You can add links in your config file</a></li>
+										<li><a href="#">Another social link</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						-->
 
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<main><article>
-	<h2>An Argument for Semantics - Why Developers Should Give a Hoot about OWL</h2>
-	<p><small>By chris on 2009-10-06</small></p>
-	<p>Brian Panulla
-Director, Extreme Events Laboratory, Pennsylvania State University
-October 6
-Presentation
-or local copy <a href="http://teamsiems.com/wp-content/uploads/2009/10/TPR9.pdf">An Argument For Semantics</a>
-The quest for a smarter web
-What is semantic web and why would I want one.
-The "O"? word - ontology
-Using SW technology today
-New w3c
-RDF, RDF Schema, OWL
-Each build on one another, but all are fundamentally RDF
-Implied Meaning
-What we have now needs a human to process it.
-We want to markup for machines
-meaning of symbols
-- words usage, connotation
-- images symbolism
-become real useful when shared
-- between individuals
-- within a community or culture
-Is this more catherderal thinking?
-- Top-down ivory tower approach has led to out current network of walled gardens of data
-- Could some of out data be more open?
-Why can't we pull non-sensitive data from an open, central source?
-How many Web applications have local copies of:
-States, countries, campuses, majors, courses?
-Why are we maintaining them?
-Separation of concerns
-- smarter data is driving new levels of separation of concerns
-- content, presentation, behavior, and *rules*
-Is HTML dead? No
-The SW infrastructure
-a parallel information architecture design pattern for smarter applications
-web content, pages and sites do not
-roadmap to smart data
-- entities as resources
-- specifying relationships
-- drawing inferences
-Entities as Resources
-Locally "IST"? refers to at least 6 entities (for Penn State)
-how do we identify entities
-differentiating between conceptual entities creates the need for an identifier
-indefinite article A college of IST
-Convention allows us to simplify integration of data across systems
-Convention is implicit symantics
-In the absence of a good candidate key, each organization usually make an ad hoc identifiers.
-We have a handy tool to globally identify - it's URI
-Normally they are unique, but that can be overwritten
-RDF
-RDF is the language that gives us resources, specifies properties
-RDF can be used to specify is-a, is-a-member-of,
-It stores as triples: subject, predicate, object
-RDF schemas
-dont give meaning
-Ontology gives meaning
-a formal ontology is a representation of a true ontology in some sor of communicable format
-"its the next level up from schema"
-OWL features
-classes, properties, individuals
-Data can be inferred or derived with owl/rdf with symantics.
-Ex: if a is near b and c is near b then a is near c.
-twitter: bpanulla</p>
-</article>
+						<div class="content">
+ 	<div class='article'>
+		<div class="page-header"><h1>An Argument for Semantics - Why Developers Should Give a Hoot about OWL</h1></div>
+		<p class="well small">Permalink: <a class="more" href="./an-argument-for-semantics%e2%80%94why-developers-should-give-a-hoot-about-owl.html">2009-10-06 22:21:00-05:00</a>
+by <a class="url fn" href="./author/chris.html">chris </a>
+ in <a href="./category/education.html">Education</a>
+tags: <a href="./tag/heweb09.html">heweb09</a> <a href="./tag/owl.html">OWL</a> <a href="./tag/semantics.html">semantics</a> <a href="./tag/tpr9.html">tpr9</a> </p>
+		<div><p>Brian Panulla<br>
+Director, Extreme Events Laboratory, Pennsylvania State University</p>
+<p>October 6</p>
+<p>Presentation <a href="http://2009.highedweb.org/presentations/TPR9.pdf">http://2009.highedweb.org/presentations/TPR9.pdf</a></p>
+<p>or local copy <a href="http://teamsiems.com/wp-content/uploads/2009/10/TPR9.pdf">An Argument For Semantics</a></p>
+<p>The quest for a smarter web</p>
+<p>What is semantic web and why would I want one.</p>
+<p>The "O"? word - ontology</p>
+<p>Using SW technology today</p>
+<p>New w3c</p>
+<p>RDF, RDF Schema, OWL</p>
+<p>Each build on one another, but all are fundamentally RDF</p>
+<p>Implied Meaning</p>
+<p>What we have now needs a human to process it.</p>
+<p>We want to markup for machines</p>
+<p>meaning of symbols</p>
+<ul>
+<li>
+<p>words usage, connotation</p>
+</li>
+<li>
+<p>images symbolism</p>
+</li>
+</ul>
+<p>become real useful when shared</p>
+<ul>
+<li>
+<p>between individuals</p>
+</li>
+<li>
+<p>within a community or culture</p>
+</li>
+</ul>
+<p>Is this more catherderal thinking?</p>
+<ul>
+<li>
+<p>Top-down ivory tower approach has led to out current network of walled gardens of data</p>
+</li>
+<li>
+<p>Could some of out data be more open?</p>
+</li>
+</ul>
+<p>Why can't we pull non-sensitive data from an open, central source?</p>
+<p>How many Web applications have local copies of:</p>
+<p>States, countries, campuses, majors, courses?</p>
+<p>Why are we maintaining them?</p>
+<p>Separation of concerns</p>
+<ul>
+<li>
+<p>smarter data is driving new levels of separation of concerns</p>
+</li>
+<li>
+<p>content, presentation, behavior, and <em>rules</em></p>
+</li>
+</ul>
+<p>Is HTML dead? No</p>
+<p>The SW infrastructure</p>
+<p>a parallel information architecture design pattern for smarter applications</p>
+<p>web content, pages and sites do not</p>
+<p>roadmap to smart data</p>
+<ul>
+<li>
+<p>entities as resources</p>
+</li>
+<li>
+<p>specifying relationships</p>
+</li>
+<li>
+<p>drawing inferences</p>
+</li>
+</ul>
+<p>Entities as Resources</p>
+<p>Locally "IST"? refers to at least 6 entities (for Penn State)</p>
+<p>how do we identify entities</p>
+<p>differentiating between conceptual entities creates the need for an identifier</p>
+<p>indefinite article A college of IST</p>
+<p>Convention allows us to simplify integration of data across systems</p>
+<p>Convention is implicit symantics</p>
+<p>In the absence of a good candidate key, each organization usually make an ad hoc identifiers.</p>
+<p>We have a handy tool to globally identify - it's URI</p>
+<p>Normally they are unique, but that can be overwritten</p>
+<p>RDF</p>
+<p>RDF is the language that gives us resources, specifies properties</p>
+<p>RDF can be used to specify is-a, is-a-member-of,</p>
+<p>It stores as triples: subject, predicate, object</p>
+<p>RDF schemas</p>
+<p>dont give meaning</p>
+<p>Ontology gives meaning</p>
+<p>a formal ontology is a representation of a true ontology in some sor of communicable format</p>
+<p>"its the next level up from schema"</p>
+<p>OWL features</p>
+<p>classes, properties, individuals</p>
+<p>Data can be inferred or derived with owl/rdf with symantics.</p>
+<p>Ex: if a is near b and c is near b then a is near c.</p>
+<p>twitter: bpanulla</p></div>
 
-<nav>
-<div class="post-navigation">
-    <a href="./actionable-web-analytics-for-higher-education.html" class="btn btn-primary prev-button">
-        &laquo; Actionable Web Analytics for Higher Education
-    </a>
-		|
-    <a href="./augmented-reality%e2%80%94merging-the-virtual-world-into-ours.html" class="btn btn-primary next-button">
-        Augmented Reality - Merging the Virtual World into Ours &raquo;
-    </a>
-</div>
-</nav>
-</main>
+	</div>
+
+	<nav>
+	<div class="post-navigation">
+			<a href="./actionable-web-analytics-for-higher-education.html" class="btn btn-primary prev-button">
+					&laquo; Actionable Web Analytics for Higher Education
+			</a>
+			|
+			<a href="./augmented-reality%e2%80%94merging-the-virtual-world-into-ours.html" class="btn btn-primary next-button">
+					Augmented Reality - Merging the Virtual World into Ours &raquo;
+			</a>
+	</div>
+	</nav>
+						</div>
+					</div>
 				</div>
 			</div>
-		</div>
-
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<footer>
-						<p>
-							<small>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="https://getpelican.com/">Pelican</a> and <a href="https://getbootstrap.com/">Bootstrap</a>.</small>
-						</p>
-					</footer>
+		</main>
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg text-center text-lg-start">
+						<p>&copy; 2026 <a href=".">teamsiems</a>. Built with <a href="http://getpelican.com/">Pelican</a>. Theme based on <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap</a>.</p>
+					</div>
 				</div>
 			</div>
-		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>
