@@ -72,4 +72,4 @@ pelican --listen
 10:03 AM 12/1/2026
 pelican-import --wpfile -o content -m markdown --dir-page teamsiems.WordPress.2026-12-01.xml
 pelican content
-pelican --lr
+pelican -l -r
