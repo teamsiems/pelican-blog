@@ -17,12 +17,6 @@ I did a thing...I generated a song using AI. It's not bad. It's not good, but it
 
 [The Cherry Spell – AI Music Generator](https://aimusic.so/music/13766017-The-Cherry-Spell)
 
-<div>
-
-.
-
-</div>
-
 <!-- /wp:html -->
 
 <!-- wp:paragraph -->

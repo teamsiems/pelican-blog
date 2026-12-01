@@ -1,5 +1,5 @@
-Permalink: <a class="more" href="{{ SITEURL }}/{{ article.url }}">{{ article.date }}</a>
-{% if article.author %}by <a class="url fn" href="{{ SITEURL }}/{{ article.author.url }}">{{ article.author }} </a>{% endif %}
-
- in <a href="{{ SITEURL }}/{{ article.category.url }}">{{ article.category }}</a>
-{% if article.tags %}tags: {% for tag in article.tags %}<a href="{{ SITEURL }}/{{ tag.url }}">{{ tag }}</a> {% endfor %}{% endif %}
+Permalink: {% if article.metadata.get('wp-url') %}
+<a class="more" href="{{ article.metadata.get('wp-url') }}" target="_blank" rel="noopener noreferrer">{{ article.date }}</a>
+{% else %}
+<a class="more" href="{{ SITEURL }}/{{ article.url }}"> {{ article.date }} </a>
+{% endif %} {% if article.author %}by <a class="url fn" href="{{ SITEURL }}/{{ article.author.url }}">{{ article.author }} </a>{% endif %} in <a href="{{ SITEURL }}/{{ article.category.url }}">{{ article.category }}</a> {% if article.tags %}tags: {% for tag in article.tags %}<a href="{{ SITEURL }}/{{ tag.url }}">{{ tag }}</a> {% endfor %}{% endif %}

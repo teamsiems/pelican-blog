@@ -5,6 +5,7 @@ Category: Personal
 Tags: blog, Zeitgeist
 Slug: teamsiems-zeitgeist-defined
 Status: published
+Wp-url: https://teamsiems.com/2005/02/teamsiems-zeitgeist-defined/
 
 <!-- wp:paragraph -->
 
