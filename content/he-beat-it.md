@@ -5,13 +5,24 @@ Category: Odd
 Tags: Michael Jackson
 Slug: he-beat-it
 Status: published
+Wp-url: https://teamsiems.com/2005/06/he-beat-it/
 
-<div>
+<!-- wp:image {"id":6523,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 
-[<img src="http://teamsiems.com/wp-content/uploads/2010/04/254512Michael-Jackson1-150x150.jpg" title="young-Michael-Jackson" class="alignleft size-thumbnail wp-image-1888" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/254512Michael-Jackson1.jpg)A sullen MJ back in the day. <a href="http://www.hello.com/" target="ext"><img src="http://photos1.blogger.com/pbh.gif" style="background: none transparent scroll repeat 0% 0%; border: 0px; padding: 0px;" data-border="0" data-align="absMiddle" alt="Posted by Hello" /></a>
+<figure class="wp-block-image alignleft size-full is-resized">
+<img src="https://res.cloudinary.com/teamsiems/images/v1603997854/254512Michael-Jackson1/254512Michael-Jackson1.jpg?_i=AA" title="young-Michael-Jackson" class="wp-image-6523" style="aspect-ratio:1;width:150px;height:auto" alt="A sullen MJ back in the day" />
+</figure>
 
-</div>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
 
 Is it the money? Is it the fame? The looks? Talent? What is it that saved MJ and OJ. Maybe those things got them acquitted - maybe not. Maybe they really were innocent. Maybe if the glove doesn't fit you must acquit. Maybe if sparkle glove fits you must acquit. Who knows.
 
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+
 Anyway, here's a good piece of advice. "Michael Jackson's lawyer said today the singer will no longer share his bed with young boys." (AP) ... "'He's not going to do that anymore,' attorney Thomas Mesereau Jr. told NBC's *Today*."
+
+<!-- /wp:paragraph -->
