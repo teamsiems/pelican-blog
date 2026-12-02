@@ -73,3 +73,57 @@ pelican --listen
 pelican-import --wpfile -o content -m markdown --dir-page teamsiems.WordPress.2026-12-01.xml
 pelican content
 pelican -l -r
+
+----------
+How to set it up on your other computer
+
+1. Make sure your fork is on GitHub
+On your current computer, open PowerShell:
+cd C:\xampp\htdocs\pelican
+git push origin wordpress-importer
+
+This uploads your committed changes to your GitHub fork:
+
+github.com/teamsiems/pelican
+
+If it says Everything up-to-date, you're good.
+
+2. Clone your Pelican fork on the other computer
+On the other computer, open PowerShell:
+cd C:\xampp\htdocs
+git clone -b wordpress-importer https://github.com/teamsiems/pelican.git pelican
+
+This creates:
+C:\xampp\htdocs\pelican
+
+with your customized importer.
+
+3. Set up the blog project
+You'll also need your pelican-blog project on the other computer. If it's hosted on GitHub, clone it. Otherwise, copy the project files over.
+
+Then create a new virtual environment:
+cd C:\xampp\htdocs\pelican-blog
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+Install your customized Pelican fork:
+python -m pip install -e C:\xampp\htdocs\pelican
+
+This recreates the editable connection between the two directories.
+
+4. Verify the connection
+Run:
+python -c "import pelican; print(pelican.__file__)"
+
+You should see:
+C:\xampp\htdocs\pelican\pelican\__init__.py
+
+That's confirmation that the blog is using your customized Pelican source.
+Keeping both computers synchronized
+Whenever you change the Pelican importer on either computer:
+- Commit and push the changes to GitHub.
+- On the other computer, run git pull origin wordpress-importer from the Pelican directory.
+You don't need to reinstall Pelican after ordinary source-code changes because the installation is editable.
+
+One important distinction: Your virtual environment is not shared between computers. Each computer gets its own .venv, but both can use the same GitHub-hosted Pelican fork.
+------------
