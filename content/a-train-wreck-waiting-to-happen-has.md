@@ -5,6 +5,7 @@ Category: Personal
 Tags: Japan
 Slug: a-train-wreck-waiting-to-happen-has
 Status: published
+Wp-url: https://teamsiems.com/2005/05/a-train-wreck-waiting-to-happen-has/
 
 <!-- wp:paragraph -->
 

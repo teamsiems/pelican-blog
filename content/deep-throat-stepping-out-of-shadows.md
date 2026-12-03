@@ -5,6 +5,7 @@ Category: Politics
 Tags: Bernstein, Deep Throat, Felt, Nixon, Watergate, Woodward
 Slug: deep-throat-stepping-out-of-shadows
 Status: published
+Wp-url: https://teamsiems.com/2005/05/deep-throat-stepping-out-of-shadows/
 
 <!-- wp:image {"id":6505,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

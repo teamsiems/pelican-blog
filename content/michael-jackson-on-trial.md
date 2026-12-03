@@ -5,6 +5,7 @@ Category: Odd
 Tags: Michael Jackson
 Slug: michael-jackson-on-trial
 Status: published
+Wp-url: https://teamsiems.com/2005/06/michael-jackson-on-trial/
 
 <!-- wp:image {"id":6416,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

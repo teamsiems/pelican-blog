@@ -5,6 +5,7 @@ Category: Odd
 Tags: crime
 Slug: ambushed
 Status: published
+Wp-url: https://teamsiems.com/2005/06/ambushed/
 
 <!-- wp:image {"id":6559,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

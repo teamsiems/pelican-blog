@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-rita
 Status: published
+Wp-url: https://teamsiems.com/2005/09/hurricane-rita/
 
 <!-- wp:image {"id":6535,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"media","align":"left"} -->
 
