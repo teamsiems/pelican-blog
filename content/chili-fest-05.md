@@ -5,7 +5,6 @@ Category: Personal
 Tags: chili, work
 Slug: chili-fest-05
 Status: published
-Wp-url: https://teamsiems.com/2005/11/chili-fest-05/
 
 <!-- wp:image {"id":6449,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"media","align":"left"} -->
 

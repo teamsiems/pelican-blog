@@ -5,7 +5,6 @@ Category: Politics
 Tags: Blanco, hurricanes, Nagin
 Slug: folgen-sie-dem-fudge
 Status: published
-Wp-url: https://teamsiems.com/2005/09/folgen-sie-dem-fudge/
 
 <!-- wp:paragraph -->
 

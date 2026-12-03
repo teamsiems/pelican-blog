@@ -5,7 +5,6 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-rita-not-a-drop
 Status: published
-Wp-url: https://teamsiems.com/2005/09/hurricane-rita-not-a-drop/
 
 <!-- wp:paragraph -->
 

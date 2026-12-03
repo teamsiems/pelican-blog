@@ -5,7 +5,6 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricanes
 Status: published
-Wp-url: https://teamsiems.com/2005/09/hurricanes/
 
 <!-- wp:image {"id":6429,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"media","align":"left"} -->
 

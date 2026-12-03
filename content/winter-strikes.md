@@ -5,7 +5,6 @@ Category: Environment, Personal
 Tags: ice, weather, winter
 Slug: winter-strikes
 Status: published
-Wp-url: https://teamsiems.com/2005/12/winter-strikes/
 
 <!-- wp:image {"id":6548,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

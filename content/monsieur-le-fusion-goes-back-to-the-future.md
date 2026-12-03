@@ -5,7 +5,6 @@ Category: Personal
 Tags: France, fusion, nuclear, power
 Slug: monsieur-le-fusion-goes-back-to-the-future
 Status: published
-Wp-url: https://teamsiems.com/2005/06/monsieur-le-fusion-goes-back-to-the-future/
 
 <!-- wp:heading -->
 

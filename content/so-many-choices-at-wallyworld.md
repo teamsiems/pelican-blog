@@ -5,7 +5,6 @@ Category: Personal
 Tags: Wall-Mart
 Slug: so-many-choices-at-wallyworld
 Status: published
-Wp-url: https://teamsiems.com/2005/10/so-many-choices-at-wallyworld/
 
 <!-- wp:image {"id":6516,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"media","align":"left"} -->
 

@@ -5,7 +5,6 @@ Category: Personal
 Tags: cloud
 Slug: mental-haze
 Status: published
-Wp-url: https://teamsiems.com/2005/04/mental-haze/
 
 <!-- wp:image {"id":9739,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

@@ -5,7 +5,6 @@ Category: Odd
 Tags: Michael Jackson
 Slug: he-beat-it
 Status: published
-Wp-url: https://teamsiems.com/2005/06/he-beat-it/
 
 <!-- wp:image {"id":6523,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

@@ -5,7 +5,6 @@ Category: Personal, Technology
 Tags: dating
 Slug: online-dating
 Status: published
-Wp-url: https://teamsiems.com/2005/08/online-dating/
 
 <!-- wp:paragraph -->
 

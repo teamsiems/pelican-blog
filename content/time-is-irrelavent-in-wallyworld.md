@@ -5,7 +5,6 @@ Category: Personal
 Tags: Wal-Mart
 Slug: time-is-irrelavent-in-wallyworld
 Status: published
-Wp-url: https://teamsiems.com/2005/10/time-is-irrelavent-in-wallyworld/
 
 <!-- wp:image {"id":6545,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

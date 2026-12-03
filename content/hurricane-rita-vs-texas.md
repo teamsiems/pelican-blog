@@ -5,7 +5,6 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-rita-vs-texas
 Status: published
-Wp-url: https://teamsiems.com/2005/09/hurricane-rita-vs-texas/
 
 <!-- wp:image {"id":6557,"width":"150px","height":"auto","aspectRatio":"1","sizeSlug":"full","linkDestination":"custom","align":"left"} -->
 

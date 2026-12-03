@@ -74,6 +74,7 @@ pelican-import --wpfile -o content -m markdown --dir-page teamsiems.WordPress.20
 pelican content
 pelican -l -r
 
+5:10 PM 12/2/2026
 ----------
 How to set it up on your other computer
 
