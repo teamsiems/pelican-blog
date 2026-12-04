@@ -5,6 +5,7 @@ Category: Technology
 Tags: CSS, naked
 Slug: naked-css-day-2014
 Status: published
+Wp-url: https://teamsiems.com/2014/04/naked-css-day-2014/
 
 April 9 is designated Naked CSS Day! Show off your \<body\>
 

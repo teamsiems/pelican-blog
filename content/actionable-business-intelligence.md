@@ -5,6 +5,7 @@ Category: Personal
 Tags: SAP
 Slug: actionable-business-intelligence
 Status: published
+Wp-url: https://teamsiems.com/2006/05/actionable-business-intelligence/
 
 Here's my idea of a marketing intern's wet dream
 

@@ -5,6 +5,7 @@ Category: Personal, Social Media
 Tags: Google, OK Go, viral
 Slug: viral-video-or-google-ad
 Status: published
+Wp-url: https://teamsiems.com/2010/03/viral-video-or-google-ad/
 
 I think this video was really an ad for Google - maybe one of the long, lost tapes.  
 <a href="http://www.youtube.com/watch?v=qybUFnY7Y8w" target="_blank"><img src="http://teamsiems.com/wp-content/uploads/2010/03/googleAd-300x300.jpg" title="googleAd" class="aligncenter size-medium wp-image-1287" width="300" height="300" /></a>  

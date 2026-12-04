@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, ribs, St. Louis, su_youtube
 Slug: st-louis-spare-ribs
 Status: published
+Wp-url: https://teamsiems.com/2011/05/st-louis-spare-ribs/
 
 <p>
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: Bonfire
 Slug: 10-years-after-bonfire-collapse
 Status: published
+Wp-url: https://teamsiems.com/2009/11/10-years-after-bonfire-collapse/
 
 Today, on the 10th anniversary of the Bonfire collapse at Texas A&M University, the mood is somber and reflective. We remember the 12 that died and the 27 that were injured. There are remembrances and stories of the past. The local television news on KBTX asked the question:
 

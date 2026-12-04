@@ -5,6 +5,7 @@ Category: Politics
 Tags: Ogden, Texas
 Slug: texas-amendment-psa-or-missed-opportunity
 Status: published
+Wp-url: https://teamsiems.com/2007/10/texas-amendment-psa-or-missed-opportunity/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/steve-ogden-flyer-7526441-150x150.jpg" title="steve-ogden-flyer" class="alignleft size-thumbnail wp-image-1760" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/steve-ogden-flyer-7526441.jpg)Texas Senator [Steve Ogden](http://www.steveogden.org/) sent this <span id="SPELLING_ERROR_0" class="blsp-spelling-corrected">brochure</span> to my roommate and not me. This PSA contains commentary For and Against  
 the [16 amendments before voters](http://www.tlc.state.tx.us/pubsconamend/analyses07/analyses07.pdf) on November 6, 2007.

@@ -5,6 +5,7 @@ Category: Politics
 Tags: Biden, Kamala, presidents
 Slug: biden-will-not-seek-reelection
 Status: published
+Wp-url: https://teamsiems.com/2024/07/biden-will-not-seek-reelection/
 
 <!-- wp:paragraph -->
 

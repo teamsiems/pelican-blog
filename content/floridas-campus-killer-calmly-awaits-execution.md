@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: Florida, Gainesville, Rolling
 Slug: floridas-campus-killer-calmly-awaits-execution
 Status: published
+Wp-url: https://teamsiems.com/2006/10/floridas-campus-killer-calmly-awaits-execution/
 
 **[<img src="http://teamsiems.com/wp-content/uploads/2010/04/danny_rolling_ap-7339001-150x150.jpg" title="danny_rolling_ap" class="alignleft size-thumbnail wp-image-1952" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/danny_rolling_ap-7339001.jpg)GAINESVILLE, Florida**<span style="font-style: italic;"> (AP) -- Danny Harold Rolling, Florida's most notorious serial killer since Ted Bundy, was "remarkably calm" as he awaited his execution for the grisly 1990 slayings of five college students in Gainesville, his attorney said Tuesday.</span>
 

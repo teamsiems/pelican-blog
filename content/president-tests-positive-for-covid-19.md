@@ -5,6 +5,7 @@ Category: Health, Politics
 Tags: covid, Trump
 Slug: president-tests-positive-for-covid-19
 Status: published
+Wp-url: https://teamsiems.com/2020/10/president-tests-positive-for-covid-19/
 
 <!-- wp:paragraph -->
 

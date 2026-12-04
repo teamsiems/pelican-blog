@@ -5,6 +5,7 @@ Category: Politics
 Tags: election
 Slug: 2014-election-results-who-represents-brazos-county-texas
 Status: published
+Wp-url: https://teamsiems.com/2015/01/2014-election-results-who-represents-brazos-county-texas/
 
 Refer to my earlier post about the [2014 Primary/Election](http://teamsiems.com/2014/11/texas-general-election-2014/) for candidates of this midterm election. This is a small list of the people that represent Brazos County Texas.
 

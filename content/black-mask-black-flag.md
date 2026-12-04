@@ -5,6 +5,7 @@ Category: Politics
 Tags: Berkely, Donald Trump, Milo Yiannopoulos, riots, Steve Bannon
 Slug: black-mask-black-flag
 Status: published
+Wp-url: https://teamsiems.com/2017/02/black-mask-black-flag/
 
 RE: U.C. Berkeley Protests/Riots
 

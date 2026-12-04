@@ -5,6 +5,7 @@ Category: Odd, Politics
 Tags: alt-right
 Slug: lets-put-a-pin-in-that
 Status: published
+Wp-url: https://teamsiems.com/2016/12/lets-put-a-pin-in-that/
 
 <!-- wp:image {"id":4572,"linkDestination":"custom","align":"left"} -->
 

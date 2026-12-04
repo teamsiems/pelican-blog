@@ -5,6 +5,7 @@ Category: Odd
 Tags: hoax
 Slug: project-anchor
 Status: published
+Wp-url: https://teamsiems.com/2026/03/project-anchor/
 
 <!-- wp:quote -->
 

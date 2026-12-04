@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, primary
 Slug: the-2022-primary-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2022/01/the-2022-primary-election-in-texas/
 
 <!-- wp:paragraph -->
 

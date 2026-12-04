@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, oven baked, ribs, su_youtube
 Slug: memorial-day-ribs-2015-dont-mess-with-success
 Status: published
+Wp-url: https://teamsiems.com/2015/05/memorial-day-ribs-2015-dont-mess-with-success/
 
 <!-- wp:paragraph -->
 

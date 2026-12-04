@@ -5,6 +5,7 @@ Category: Environment
 Tags: drought, fires, global weirding, summer, Texas
 Slug: global-weirding-serves-texas-worst-drought-since-dust-bowl
 Status: published
+Wp-url: https://teamsiems.com/2011/06/global-weirding-serves-texas-worst-drought-since-dust-bowl/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585936805/tx_dm-6-7-2011-final/tx_dm-6-7-2011-final.png?_i=AA" title="tx_dm-6-7-2011-final" class="alignleft size-thumbnail wp-image-3088" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2011/06/tx_dm-6-7-2011-final.png) Almost two years after the drought of 2009, Texas is worse off than ever before. This summer, there are almost 4 times as many counties experiencing "exceptional" [drought](http://droughtmonitor.unl.edu/DM_state.htm?TX,S) than in 2009 and almost 2 times as many than in 2006.
 

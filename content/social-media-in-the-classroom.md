@@ -5,6 +5,7 @@ Category: Education, Social Media
 Tags: classrooms, kids, school, su_youtube, twitter
 Slug: social-media-in-the-classroom
 Status: published
+Wp-url: https://teamsiems.com/2010/05/social-media-in-the-classroom/
 
 Schools should educate kids about the world around them even if the kids get there first.
 

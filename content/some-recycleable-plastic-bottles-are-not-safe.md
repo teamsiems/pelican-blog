@@ -5,6 +5,7 @@ Category: Personal
 Tags: plastic, toxic
 Slug: some-recycleable-plastic-bottles-are-not-safe
 Status: published
+Wp-url: https://teamsiems.com/2008/06/some-recycleable-plastic-bottles-are-not-safe/
 
 From [Plastic Bottles That Are Not Safe - Toxins in Water Bottles, Baby Bottles](http://www.thedailygreen.com/green-homes/eco-friendly/plastic-bottles-toxins-water-bottles-460410) at [thedailygreen.com](http://www.thedailygreen.com/)
 

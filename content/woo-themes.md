@@ -5,6 +5,7 @@ Category: Personal
 Tags: keywords, seo, themes, wordpress
 Slug: woo-themes
 Status: published
+Wp-url: https://teamsiems.com/2010/09/woo-themes/
 
 I installed this new theme from [Woo Themes](http://www.woothemes.com/), and it appears that they leave off a lot of web elements I took for granted. In the <span class="abbr" title="Search Engine Optimization">SEO</span> section an admin has to specify a lot of things like title, description, keywords, and what to index. They say they support two of the most commonly used <span class="abbr" title="Search Engine Optimization">SEO</span> plugins - [All-in-One SEO](http://wordpress.org/extend/plugins/all-in-one-seo-pack/) and [Headspace 2](http://wordpress.org/extend/plugins/headspace2/), but those seem like even more work.
 

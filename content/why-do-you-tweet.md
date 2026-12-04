@@ -5,6 +5,7 @@ Category: Education, Personal, Social Media
 Tags: su_youtube, twitter, video
 Slug: why-do-you-tweet
 Status: published
+Wp-url: https://teamsiems.com/2010/03/why-do-you-tweet/
 
 I saw a tweet from @[Robin2go](http://twitter.com/Robin2go) which had a hashtag, \#[psutlt](http://twitter.com/#search?q=%23psutlt). I looked up the hashtag, trying to find what she was talking about, and I found another tweet by @[jeffswain](http://twitter.com/jeffswain) talking about "Why do you tweet?" with the same hashtag. Jeff also has a blog, [five-4-six](http://www.personal.psu.edu/wjs186/blogs/five-4-six/2010/03/why-do-you-tweet.html),where he posted the same video. Here is my response.
 

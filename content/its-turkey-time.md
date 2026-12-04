@@ -5,6 +5,7 @@ Category: Food
 Tags: chicken, fryer, su_youtube, Thanksgiving, turkey
 Slug: its-turkey-time
 Status: published
+Wp-url: https://teamsiems.com/2010/11/its-turkey-time/
 
 It's that time of the year when the leaves turn colors, and the wind blows, and the drizzling rain starts on Friday and ends on Sunday. It's Fall in Texas. It's time to cook turkey! It's Thanksgiving, or, at least it's one week until Thanksgiving, and I bought a turkey fryer from Academy (<a href="https://www.academy.com/shop/browse/search?searchTerm=COOKOUT%20SUPPLY%20COMPANY%20ELECTRIC%20TURKEY%20FRYER%20BY%20CAJUN%20INJECTOR" rel="noopener noreferrer">COOKOUT SUPPLY COMPANY ELECTRIC TURKEY FRYER BY CAJUN INJECTOR</a>) to make deep-fried Thanksgiving dinner.
 

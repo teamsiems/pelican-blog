@@ -5,6 +5,7 @@ Category: Politics, Social Media
 Tags: Politics
 Slug: social-media-bursting-bubbles
 Status: published
+Wp-url: https://teamsiems.com/2010/02/social-media-bursting-bubbles/
 
 From Business Insider, an online news site, an article titled "[This Guy Represents The Biggest Bubble Yet](http://www.businessinsider.com/the-next-bubble-to-burst-is-in-us-politics-2010-2)" talks about how Keith McCullough, CEO of Hedgeye, thinks politics is the next bubble.
 

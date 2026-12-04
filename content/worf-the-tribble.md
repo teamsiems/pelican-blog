@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10
 Slug: worf-the-tribble
 Status: published
+Wp-url: https://teamsiems.com/2010/09/worf-the-tribble/
 
 <div style="float: right; margin-left: 10px; margin-bottom: 10px;">
 

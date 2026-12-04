@@ -4,6 +4,7 @@ Author: chris
 Category: Personal
 Slug: taylor-for-bed
 Status: published
+Wp-url: https://teamsiems.com/2013/04/taylor-for-bed/
 
 <div style="margin: 0 0 10px 0; padding: 0; font-size: 0.8em; line-height: 1.6em;">
 

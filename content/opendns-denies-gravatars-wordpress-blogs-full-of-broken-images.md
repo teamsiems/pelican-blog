@@ -5,6 +5,7 @@ Category: Technology
 Tags: gravatar
 Slug: opendns-denies-gravatars-wordpress-blogs-full-of-broken-images
 Status: published
+Wp-url: https://teamsiems.com/2011/03/opendns-denies-gravatars-wordpress-blogs-full-of-broken-images/
 
 (This incident occurred on March 3, 2011. OpenDNS released its block of Gravatar within a week.)
 

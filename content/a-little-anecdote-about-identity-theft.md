@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: BOA, theft
 Slug: a-little-anecdote-about-identity-theft
 Status: published
+Wp-url: https://teamsiems.com/2007/10/a-little-anecdote-about-identity-theft/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/boa-email-7134291-150x150.gif" title="boa-email" class="alignleft size-thumbnail wp-image-1754" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/boa-email-7134291.gif)Have you ever played [<span style="font-style: italic;">Grand Theft Auto</span>](http://www.rockstargames.com/IV/) video games? If you have you probably stole a car - hence the name. You have to if you want to get from home base to a mission location before next Christmas. Sometimes, you steal a specific car so that you can be accepted by group or to hide from another group; you're profiled by groups in the game.
 

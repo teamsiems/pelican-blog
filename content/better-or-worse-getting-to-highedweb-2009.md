@@ -5,6 +5,7 @@ Category: Education, Personal
 Tags: geek camp, heweb09
 Slug: better-or-worse-getting-to-highedweb-2009
 Status: published
+Wp-url: https://teamsiems.com/2009/10/better-or-worse-getting-to-highedweb-2009/
 
 **Worse**
 

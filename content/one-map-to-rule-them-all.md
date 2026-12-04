@@ -5,6 +5,7 @@ Category: Education
 Tags: APS9, heweb10
 Slug: one-map-to-rule-them-all
 Status: published
+Wp-url: https://teamsiems.com/2010/10/one-map-to-rule-them-all/
 
 [APS9](http://2010.highedweb.org/EventDetail.aspx?guid=06f43778-401a-48c4-b5f4-4bad4352696b)
 

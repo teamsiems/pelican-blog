@@ -5,6 +5,7 @@ Category: Politics
 Tags: bailout
 Slug: hank-paulson-naked-emperor
 Status: published
+Wp-url: https://teamsiems.com/2008/11/hank-paulson-naked-emperor/
 
 Treasury Secretary Hank Paulson finally confirmed what bailout opponents tried to tell people: he doesn’t know what the hell he’s doing.
 

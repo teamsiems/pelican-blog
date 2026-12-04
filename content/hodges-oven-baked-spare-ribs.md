@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, oven baked, ribs
 Slug: hodges-oven-baked-spare-ribs
 Status: published
+Wp-url: https://teamsiems.com/2011/09/hodges-oven-baked-spare-ribs/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_300,h_225,c_scale/v1585934603/008/008.jpg?_i=AA" title="oven-baked-ribs-1" class="aligncenter size-medium wp-image-3310" width="300" height="225" />](http://teamsiems.com/wp-content/uploads/2011/09/008.jpg)My wife wanted to try this recipe for oven baked spare ribs. Her recipe - or specifically her mom's recipe - is very simple.
 

@@ -5,6 +5,7 @@ Category: Economics, Social Media
 Tags: facebook, twitter
 Slug: a-review-of-socialnomics
 Status: published
+Wp-url: https://teamsiems.com/2010/03/a-review-of-socialnomics/
 
 <!-- wp:image {"align":"left","id":2970} -->
 

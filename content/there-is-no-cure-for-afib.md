@@ -5,6 +5,7 @@ Category: Health
 Tags: heart
 Slug: there-is-no-cure-for-afib
 Status: published
+Wp-url: https://teamsiems.com/2016/01/there-is-no-cure-for-afib/
 
 No, there aint no cure for AFib, but if you try sometime, you just might find, you get what you need. I know that's a bad sample of the song "You Can't Always Get What You Want", but it's true.
 

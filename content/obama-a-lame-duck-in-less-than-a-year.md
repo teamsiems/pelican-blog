@@ -5,6 +5,7 @@ Category: Politics
 Tags: GOP, Obama
 Slug: obama-a-lame-duck-in-less-than-a-year
 Status: published
+Wp-url: https://teamsiems.com/2010/01/obama-a-lame-duck-in-less-than-a-year/
 
 Tomorrow, January 21, is Obama's first anniversary as president. Last night Massachusetts elected a Republican senator to replace Democrat Ted Kennedy after he left office in August for health reasons. This gives Republicans the necessary 41 votes to kill any legislation in the Senate. In one quick and decisive move the GOP has rendered Obama a lame duck less than one year after he took office.
 

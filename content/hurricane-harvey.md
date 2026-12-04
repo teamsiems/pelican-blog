@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-harvey
 Status: published
+Wp-url: https://teamsiems.com/2017/08/hurricane-harvey/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585939854/Hurricane-Harvey-2017/Hurricane-Harvey-2017.png?_i=AA" class="size-thumbnail wp-image-4629 alignright" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2017/08/Hurricane-Harvey-2017.png) It has been a quiet 8 years since [Hurricane Ike](http://teamsiems.com/2008/09/tropical-weather-and-storms-hurricane-updates-from-weather-com/) came to Texas, but now we're looking at a hurricane that could dump *FEET* of rain on southeast Texas. Meet [Hurricane Harvey](https://en.wikipedia.org/wiki/Hurricane_Harvey), a Category 1 storm with winds of 80 mph (as of Thursday afternoon). He's expected to get stronger - possibly Cat 3 - and make landfall near Corpus Christi sometime Friday evening. I'll update as I can.
 

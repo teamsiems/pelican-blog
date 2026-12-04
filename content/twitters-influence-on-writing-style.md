@@ -5,6 +5,7 @@ Category: Social Media
 Tags: twitter, writting
 Slug: twitters-influence-on-writing-style
 Status: published
+Wp-url: https://teamsiems.com/2009/09/twitters-influence-on-writing-style/
 
 I was [googling](http://www.merriam-webster.com/dictionary/googling) (yes it's a word now) this topic and found very few items. I know it's real so I decided to write something about it.
 

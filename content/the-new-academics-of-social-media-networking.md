@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, soc5
 Slug: the-new-academics-of-social-media-networking
 Status: published
+Wp-url: https://teamsiems.com/2009/10/the-new-academics-of-social-media-networking/
 
 David Hart  
 IT/IS Project Manager, Stanford University

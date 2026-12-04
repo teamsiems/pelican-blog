@@ -5,6 +5,7 @@ Category: Education
 Tags: cms, sxsw09, visual thinking, WaSP
 Slug: sxsw-day-four
 Status: published
+Wp-url: https://teamsiems.com/2009/03/sxsw-day-four/
 
 ## [Shift Happens: Moving from Words to Pictures](http://my.sxsw.com/events/event/3933)
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: Matrix, Sun, Windows
 Slug: if-the-matrix-ran-on-windows
 Status: published
+Wp-url: https://teamsiems.com/2008/11/if-the-matrix-ran-on-windows/
 
 Take the red pill. Get the blue screen.  
 [digg story](http://digg.com/comedy/If_The_Matrix_Ran_on_Windows)  

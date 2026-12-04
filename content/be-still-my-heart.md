@@ -5,6 +5,7 @@ Category: Health, Personal
 Tags: afib, atrial fibrillation, drugs, ekg, medicine
 Slug: be-still-my-heart
 Status: published
+Wp-url: https://teamsiems.com/2015/09/be-still-my-heart/
 
 This is going to sound like a commercial that has been popular for the past decade: people with an irregular heart beat - known as atrial fibrillation or AFib or AF - are at a higher risk of blood clots and stroke. AF - in a nutshell -  is the condition of having disorganized electrical impulses driving your heart beat. The impulses normally start from the top chambers of the heart (atria) and travel to the bottom chambers of the heart (ventricles). This causes your heart muscle(s) to contract. When this happens on a regular basis you have a normal (sinus) rhythm. During AF, the electrical signals are fast and chaotic. The atria quiver rapidly and irregularly, so blood pools in the atria instead of being pumped properly to the ventricles. Pooling can lead to clotting and clots, when pushed out, can go any place in the body. If the clot goes to the brain it can cause a stroke. Source: <a href="http://www.nhlbi.nih.gov/health/health-topics/topics/af" target="_blank">National Heart, Lung, and Blood Institute</a>.
 

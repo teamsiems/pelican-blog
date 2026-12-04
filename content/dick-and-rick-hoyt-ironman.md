@@ -5,6 +5,7 @@ Category: Personal
 Tags: Dick Hoyt, ironman, Rick Hoyt, su_youtube, team hoyt
 Slug: dick-and-rick-hoyt-ironman
 Status: published
+Wp-url: https://teamsiems.com/2013/04/dick-and-rick-hoyt-ironman/
 
 <!-- wp:shortcode -->  
 \[su_youtube url="https://www.youtube.com/watch?v=8agG6hqnxHY" responsive="yes"\]  

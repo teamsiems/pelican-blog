@@ -5,6 +5,7 @@ Category: Politics
 Tags: linus wright, Perry, Politics, R. David Kelly, teacher retirement system, trans-texas corridor, TRS, TTC
 Slug: burkablog-texas-monthly
 Status: published
+Wp-url: https://teamsiems.com/2009/10/burkablog-texas-monthly/
 
 Cronyism and the Corridor  
 Monday, October 12, 2009  

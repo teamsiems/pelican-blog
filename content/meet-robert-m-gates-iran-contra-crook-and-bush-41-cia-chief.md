@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: Bush, Gates, Iran-Contra, tamu
 Slug: meet-robert-m-gates-iran-contra-crook-and-bush-41-cia-chief
 Status: published
+Wp-url: https://teamsiems.com/2006/11/meet-robert-m-gates-iran-contra-crook-and-bush-41-cia-chief/
 
 [Meet Robert M. Gates, Iran-Contra Crook and Bush 41 CIA Chief - Wonkette](http://www.wonkette.com/politics/iran-contra/meet-robert-m-gates-irancontra-crook-and-bush-41-cia-chief-213384.php)
 

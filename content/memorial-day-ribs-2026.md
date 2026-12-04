@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, oven baked, ribs
 Slug: memorial-day-ribs-2026
 Status: published
+Wp-url: https://teamsiems.com/2026/05/memorial-day-ribs-2026/
 
 <!-- wp:paragraph -->
 

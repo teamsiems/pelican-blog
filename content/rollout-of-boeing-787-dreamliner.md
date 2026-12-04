@@ -5,6 +5,7 @@ Category: Economics
 Tags: Boeing
 Slug: rollout-of-boeing-787-dreamliner
 Status: published
+Wp-url: https://teamsiems.com/2007/07/rollout-of-boeing-787-dreamliner/
 
 ## [<img src="http://teamsiems.com/wp-content/uploads/2010/04/b787-7436311-150x150.jpg" title="b787" class="alignleft size-thumbnail wp-image-1706" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/b787-7436311.jpg)Boeing Celebrates Rollout of 787 Dreamliner
 

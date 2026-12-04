@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb14
 Slug: looking-forward-to-highedweb-2014-heweb14
 Status: published
+Wp-url: https://teamsiems.com/2014/10/looking-forward-to-highedweb-2014-heweb14/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/v1585940947/heweb-badge-175x175/heweb-badge-175x175.jpg?_i=AA" class="alignleft size-full wp-image-4166" width="175" height="175" alt="heweb-2014-badge" />](http://2014.highedweb.org/)I almost forgot this blog post. It's a tradition of mine to write a pre-conference blog about what I expect to see, and a post-conference blog about what I took away.
 

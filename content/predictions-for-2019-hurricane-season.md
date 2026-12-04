@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, weather
 Slug: predictions-for-2019-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2019/04/predictions-for-2019-hurricane-season/
 
 <!-- wp:paragraph -->
 

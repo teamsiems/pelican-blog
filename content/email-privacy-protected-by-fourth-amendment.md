@@ -5,6 +5,7 @@ Category: Politics, Technology
 Tags: email, Fourth Amendment, privacy
 Slug: email-privacy-protected-by-fourth-amendment
 Status: published
+Wp-url: https://teamsiems.com/2010/12/email-privacy-protected-by-fourth-amendment/
 
 I think this will lead to securing transmission - or at least make point-to-point carriers responsible for the transmission of emails. To continue their analogy: the feds can't roll up on a mail-carrier and raid your grandma's Christmas card; they can't wiretap your phone lines or cell towers (unless the president says they can under 'national security'). They shouldn't be allowed to spy on the Internet and grab email transmissions (but it says email storage).
 

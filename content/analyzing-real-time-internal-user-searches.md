@@ -5,6 +5,7 @@ Category: Education
 Tags: APS11, heweb10
 Slug: analyzing-real-time-internal-user-searches
 Status: published
+Wp-url: https://teamsiems.com/2010/10/analyzing-real-time-internal-user-searches/
 
 [APS11](http://2010.highedweb.org/EventDetail.aspx?guid=67fed936-873e-4ffd-a2ca-ffc098856bdc)
 

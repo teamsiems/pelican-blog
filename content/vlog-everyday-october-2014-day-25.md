@@ -5,5 +5,6 @@ Category: Personal
 Tags: vedo14, vlogtober
 Slug: vlog-everyday-october-2014-day-25
 Status: published
+Wp-url: https://teamsiems.com/2014/10/vlog-everyday-october-2014-day-25/
 
 We traveled from Portland to Dallas to College Station. It was a long day. No video or photos were taken.

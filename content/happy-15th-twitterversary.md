@@ -5,6 +5,7 @@ Category: Social Media
 Tags: twitter, Twitterversary
 Slug: happy-15th-twitterversary
 Status: published
+Wp-url: https://teamsiems.com/2023/10/happy-15th-twitterversary/
 
 <!-- wp:paragraph -->
 

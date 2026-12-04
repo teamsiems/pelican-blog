@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: space shuttle
 Slug: end-of-space-shuttle-program
 Status: published
+Wp-url: https://teamsiems.com/2011/07/end-of-space-shuttle-program/
 
 <p>
 

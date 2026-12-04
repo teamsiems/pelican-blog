@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: nuclear power, space
 Slug: with-manned-mars-missions-on-the-horizon-nuclear-powered-rockets-are-finally-getting-reconsidered
 Status: published
+Wp-url: https://teamsiems.com/2021/03/with-manned-mars-missions-on-the-horizon-nuclear-powered-rockets-are-finally-getting-reconsidered/
 
 <!-- wp:paragraph -->
 

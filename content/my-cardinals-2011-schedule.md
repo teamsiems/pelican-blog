@@ -5,6 +5,7 @@ Category: Personal
 Tags: Cardinals
 Slug: my-cardinals-2011-schedule
 Status: published
+Wp-url: https://teamsiems.com/2011/03/my-cardinals-2011-schedule/
 
 I put the [St. Louis Cardinals 2011 Schedule](http://m.teamsiems.com/cardinals-2011-schedule.php) on my mobile site complete with links to the [Cardinals MLB mobile site](http://m.mlb.com/stl/) and the [DIRECTV mobile site](http://www.directv.com/m/).
 

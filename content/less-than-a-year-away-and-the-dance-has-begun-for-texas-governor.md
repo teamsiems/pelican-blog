@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: governor, Texas
 Slug: less-than-a-year-away-and-the-dance-has-begun-for-texas-governor
 Status: published
+Wp-url: https://teamsiems.com/2009/11/less-than-a-year-away-and-the-dance-has-begun-for-texas-governor/
 
 This isn't the Texas two-step, more like musical chairs. Continuing what I wrote about [having a web site to be a candidate](http://teamsiems.com/2009/11/you-arent-in-a-political-race-until-you-have-a-web-site/), those web sites will come and go and they may switch focus before we vote in November 2010.
 

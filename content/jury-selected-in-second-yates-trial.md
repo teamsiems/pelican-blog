@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: jury-selected-in-second-yates-trial
 Status: published
+Wp-url: https://teamsiems.com/2006/06/jury-selected-in-second-yates-trial/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/yatesMar20061-150x150.jpg" title="yatesMar2006" class="alignleft size-thumbnail wp-image-1962" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/yatesMar20061.jpg)Like clock work they started her new trial.
 

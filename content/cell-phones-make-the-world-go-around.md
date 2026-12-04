@@ -5,6 +5,7 @@ Category: Personal
 Tags: cell phone
 Slug: cell-phones-make-the-world-go-around
 Status: published
+Wp-url: https://teamsiems.com/2007/10/cell-phones-make-the-world-go-around/
 
 I read this today and it made me think of what I watched on TV the other day.
 

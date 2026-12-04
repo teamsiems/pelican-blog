@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10, TPR8
 Slug: html-5-design
 Status: published
+Wp-url: https://teamsiems.com/2010/10/html-5-design/
 
 [TPR8](http://2010.highedweb.org/EventDetail.aspx?guid=fac42f67-9583-43fd-ba11-02012039d727)
 

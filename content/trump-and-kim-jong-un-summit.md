@@ -5,6 +5,7 @@ Category: Politics
 Tags: Korea, Trump
 Slug: trump-and-kim-jong-un-summit
 Status: published
+Wp-url: https://teamsiems.com/2018/06/trump-and-kim-jong-un-summit/
 
 <!-- wp:paragraph -->
 

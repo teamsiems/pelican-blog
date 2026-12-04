@@ -4,6 +4,7 @@ Author: chris
 Category: Education
 Slug: the-great-contraction-experiment
 Status: published
+Wp-url: https://teamsiems.com/2014/04/the-great-contraction-experiment/
 
 I'm documenting this now before we go over the cliff so that in a few years we can look back and see if the sentiment and predictions were correct.
 

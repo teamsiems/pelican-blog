@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10, WRK1
 Slug: highedweb-2010-pre-conference-workshop
 Status: published
+Wp-url: https://teamsiems.com/2010/10/highedweb-2010-pre-conference-workshop/
 
 ## HighEdWeb 2010 Pre-Conference Workshop: [Advanced CSS](http://2010.highedweb.org/EventDetail.aspx?guid=79cc4e86-bee5-440e-9515-91c537b98d54)
 

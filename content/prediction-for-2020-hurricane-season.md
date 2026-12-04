@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, weather
 Slug: prediction-for-2020-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2020/04/prediction-for-2020-hurricane-season/
 
 <!-- wp:paragraph -->
 

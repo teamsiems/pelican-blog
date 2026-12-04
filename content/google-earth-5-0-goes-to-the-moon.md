@@ -5,6 +5,7 @@ Category: Technology
 Tags: Google
 Slug: google-earth-5-0-goes-to-the-moon
 Status: published
+Wp-url: https://teamsiems.com/2009/07/google-earth-5-0-goes-to-the-moon/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/01/168696-apollo15-astronautandrover_slide-7909831-150x150.jpg" title="Apollo 15 Google Maps" class="alignleft size-thumbnail wp-image-1090" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/01/168696-apollo15-astronautandrover_slide-7909831.jpg)It was 40 years ago today that man landed on the moon. A lot has happened in 40 years; A LOT.
 

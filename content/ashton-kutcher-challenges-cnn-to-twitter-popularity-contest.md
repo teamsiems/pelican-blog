@@ -5,6 +5,7 @@ Category: Social Media
 Tags: Ashton Kutcher, CNN, twitter
 Slug: ashton-kutcher-challenges-cnn-to-twitter-popularity-contest
 Status: published
+Wp-url: https://teamsiems.com/2009/04/ashton-kutcher-challenges-cnn-to-twitter-popularity-contest/
 
 From CNN.com \| By John D. Sutter \| April 17, 2009  
 Ashton Kutcher has challenged CNN to a popularity contest on the social media site Twitter.

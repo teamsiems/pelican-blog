@@ -5,6 +5,7 @@ Category: Politics
 Tags: candidates, election
 Slug: its-beginning-feel-a-lot-like-election-time
 Status: published
+Wp-url: https://teamsiems.com/2008/10/its-beginning-feel-a-lot-like-election-time/
 
 Here are the 2008 candidates from this area of Texas.
 

@@ -5,6 +5,7 @@ Category: Education, Personal
 Tags: Training, usability
 Slug: web-usability-training-10-31-2008
 Status: published
+Wp-url: https://teamsiems.com/2009/07/web-usability-training-10-31-2008/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2023-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2023/06/the-2023-hurricane-season/
 
 <!-- wp:paragraph -->
 

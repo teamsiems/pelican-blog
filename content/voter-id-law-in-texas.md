@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, votes
 Slug: voter-id-law-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2014/11/voter-id-law-in-texas/
 
 In 2011 the Texas state legislature passed a voter ID law which said voters had to present a government issued (picture) identification in order to vote in person; they wanted to prevent voter fraud. This year Democrats successfully appealed to have the law blocked; the judge said it was a poll tax.
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: moral
 Slug: half-the-time-at-twice-the-cost
 Status: published
+Wp-url: https://teamsiems.com/2008/04/half-the-time-at-twice-the-cost/
 
 \[What follows is fictional, but it could happen.\]
 

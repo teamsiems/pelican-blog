@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: gun, law, mental disorder, mental illness, shooting
 Slug: mental-disorders-and-guns-dont-mix
 Status: published
+Wp-url: https://teamsiems.com/2012/12/mental-disorders-and-guns-dont-mix/
 
 On Friday, December 14, 2012, Adam Lanza, 20, entered Sandy Hook Elementary School in Newtown, Connecticut, and shot and killed 26 people, including 20 children, and then himself. This is the latest in a [string of shootings this year](http://www.washingtonpost.com/wp-srv/special/nation/us-mass-shootings-2012/). In most cases the gunmen had a mental disorder or a undiagnosed/untreated mental illness. The deadliest cases involved powerful rifles, e.g. AR-15.
 

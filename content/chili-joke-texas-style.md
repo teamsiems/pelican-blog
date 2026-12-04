@@ -5,6 +5,7 @@ Category: OIT, Personal
 Tags: chili, joke
 Slug: chili-joke-texas-style
 Status: published
+Wp-url: https://teamsiems.com/2007/10/chili-joke-texas-style/
 
 <span style="font-style: italic;">It's that time of year again and folks in Texas are brewing the hot stuff. Someone sent me this and I had to pass it on. You've probably seen this joke floating around the internet. I re-print it here (without premission) because I had the same reaction everyone seems to have. If you can read this whole story without laughing then there's no hope for you. I was crying by the end. Actually, I had to stop mid-way and run to the beer tent and the little boys room.</span>
 

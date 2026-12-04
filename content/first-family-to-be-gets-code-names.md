@@ -5,6 +5,7 @@ Category: Politics
 Tags: Bush, Obama
 Slug: first-family-to-be-gets-code-names
 Status: published
+Wp-url: https://teamsiems.com/2008/11/first-family-to-be-gets-code-names/
 
 **[<img src="http://teamsiems.com/wp-content/uploads/2010/04/old-new-7854351-150x150.jpg" title="old-new-presidents" class="alignleft size-thumbnail wp-image-1654" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/old-new-7854351.jpg)In the Oval Office**  
 White House photo by Eric Draper, November 10, 2008  

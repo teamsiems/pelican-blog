@@ -5,6 +5,7 @@ Category: Education
 Tags: cms, sxsw09
 Slug: sxsw-day-three
 Status: published
+Wp-url: https://teamsiems.com/2009/03/sxsw-day-three/
 
 ## [Web In Higher Education](http://my.sxsw.com/events/event/3999)
 

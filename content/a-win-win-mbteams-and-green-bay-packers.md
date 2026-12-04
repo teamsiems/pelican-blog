@@ -5,6 +5,7 @@ Category: Social Media
 Tags: #MBteamS, SBXLV
 Slug: a-win-win-mbteams-and-green-bay-packers
 Status: published
+Wp-url: https://teamsiems.com/2011/02/a-win-win-mbteams-and-green-bay-packers/
 
 I think I'm going to UPDATE this blog until I'm blue in the face. There's more blogs about this race coming out every day.
 

@@ -5,6 +5,7 @@ Category: Economics, Politics
 Tags: Texas
 Slug: the-hammer-falls-on-texas-budget
 Status: published
+Wp-url: https://teamsiems.com/2011/01/the-hammer-falls-on-texas-budget/
 
 So, we knew it was going to be bad before we elected this legislature, and here it is, the hammer driving the first nail in the coffin that is the Texas budget.
 

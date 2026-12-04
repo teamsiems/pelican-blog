@@ -5,6 +5,7 @@ Category: OIT, Personal
 Tags: events, festival, steak, wine
 Slug: texas-reds-steak-and-grape-festival
 Status: published
+Wp-url: https://teamsiems.com/2009/05/texas-reds-steak-and-grape-festival/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/05/TexasReds-7978461-150x150.jpg" title="TexasReds" class="alignleft size-thumbnail wp-image-1479" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/05/TexasReds-7978461.jpg)It's that time of year again. Now that kids are out of school and people are looking for things to do with the family it's time to drink wine and eat steak.
 

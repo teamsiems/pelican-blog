@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, soc2, Social Media
 Slug: nurturing-communities-with-social-networking
 Status: published
+Wp-url: https://teamsiems.com/2009/10/nurturing-communities-with-social-networking/
 
 Kristofer Layon  
 Director of Web Design & Online Collaboration, University of Minnesota

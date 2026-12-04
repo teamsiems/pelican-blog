@@ -5,6 +5,7 @@ Category: OIT
 Tags: Perry, twitter
 Slug: you-know-youre-in-texas-when
 Status: published
+Wp-url: https://teamsiems.com/2009/08/you-know-youre-in-texas-when/
 
 [The Governor tweets this](http://twitter.com/GovernorPerry/status/3668095196):
 

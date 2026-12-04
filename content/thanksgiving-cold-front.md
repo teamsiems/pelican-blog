@@ -5,6 +5,7 @@ Category: Environment
 Tags: Thanksgiving, weather
 Slug: thanksgiving-cold-front
 Status: published
+Wp-url: https://teamsiems.com/2010/11/thanksgiving-cold-front/
 
 Is this global warming? This is wacked "this mornings low 67°, which is 20° warmer than the norm and only 2° cooler than the normal daytime high."
 

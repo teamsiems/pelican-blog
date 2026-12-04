@@ -5,6 +5,7 @@ Category: Personal
 Tags: codemaroon, helicopter, tamu
 Slug: fwd-helicopter-crash
 Status: published
+Wp-url: https://teamsiems.com/2009/01/fwd-helicopter-crash/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/01/copter-crash-1-mcd_w300-7195761-150x150.jpg" title="helicopter-crash-tamu" class="alignleft size-thumbnail wp-image-1429" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/01/copter-crash-1-mcd_w300-7195761.jpg)The original email notification from [CodeMaroon](http://codemaroon.tamu.edu):
 

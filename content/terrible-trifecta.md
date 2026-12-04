@@ -5,6 +5,7 @@ Category: Politics
 Tags: covid, election, Supreme Court
 Slug: terrible-trifecta
 Status: published
+Wp-url: https://teamsiems.com/2020/09/terrible-trifecta/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Food, Personal
 Tags: beef, cooking, German, Kartoffelkloesse, potato dumpling, recipe, red cabbage, Rotkohl
 Slug: german-sauerbraten-patience-is-key-to-perfection
 Status: published
+Wp-url: https://teamsiems.com/2009/12/german-sauerbraten-patience-is-key-to-perfection/
 
 <!-- wp:image {"align":"left","id":6531,"sizeSlug":"thumbnail","linkDestination":"media","className":"is-style-default"} -->
 

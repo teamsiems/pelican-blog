@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09
 Slug: dont-let-down-during-the-build-up-to-a-conference
 Status: published
+Wp-url: https://teamsiems.com/2009/09/dont-let-down-during-the-build-up-to-a-conference/
 
 [CoIB](http://twitter.com/ColB/statuses/3732184088)'s post this morning brings up another good point about conferences - maintain interest. Don't burn out your excitement planning to get there. Leave some thrill for the days you make new friends, get inspired with new ideas, and try to absorb information like a sponge. Yes, planning is fun, but the point of any conference is to meet peers and learn something.
 

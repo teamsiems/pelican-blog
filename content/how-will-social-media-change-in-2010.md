@@ -4,6 +4,7 @@ Author: chris
 Category: Social Media
 Slug: how-will-social-media-change-in-2010
 Status: published
+Wp-url: https://teamsiems.com/2009/12/how-will-social-media-change-in-2010/
 
 Surfing this morning and found this. I guess it's not too early - like everything else this year\* - to make predictions about next year.
 

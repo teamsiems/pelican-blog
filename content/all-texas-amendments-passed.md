@@ -5,6 +5,7 @@ Category: Politics
 Tags: Texas, votes
 Slug: all-texas-amendments-passed
 Status: published
+Wp-url: https://teamsiems.com/2007/11/all-texas-amendments-passed/
 
 So how did we do.
 

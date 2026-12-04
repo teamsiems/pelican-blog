@@ -5,6 +5,7 @@ Category: Food
 Tags: eggplant, Greek, moussaka
 Slug: grilled-eggplant-moussaka
 Status: published
+Wp-url: https://teamsiems.com/2011/10/grilled-eggplant-moussaka/
 
 Here is a recipe I took from [allrecipes.com](http://allrecipes.com/recipe/grilled-eggplant-moussaka/detail.aspx) and modified a little. It makes 8 servings, so you'll need two 9x13 glass baking dishes.
 

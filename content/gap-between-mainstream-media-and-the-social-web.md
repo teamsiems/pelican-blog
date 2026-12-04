@@ -5,6 +5,7 @@ Category: Social Media
 Tags: blogs, media, twitter
 Slug: gap-between-mainstream-media-and-the-social-web
 Status: published
+Wp-url: https://teamsiems.com/2010/05/gap-between-mainstream-media-and-the-social-web/
 
 > Although blogs cover many of the same topics, the study found that bloggers tend to focus on more ideological and emotional stories — particularly those concerning human rights, like access to healthcare services or privacy on Facebook — and often with a personal or partisan angle. Bloggers also like to make a story out of “off-beat” or “buried” items in mainstream media coverage. Source: [Huge Gap Remains Between Mainstream Media and the Social Web \[REPORT\]](http://mashable.com/2010/05/24/new-versus-old-media/) \| Mashable.com.
 

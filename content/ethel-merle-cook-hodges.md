@@ -5,6 +5,7 @@ Category: Personal
 Tags: Cook, Ethel, funeral, Hodges, Merle, su_youtube
 Slug: ethel-merle-cook-hodges
 Status: published
+Wp-url: https://teamsiems.com/2014/03/ethel-merle-cook-hodges/
 
 **October 15, 1937 - March 10, 2014**
 

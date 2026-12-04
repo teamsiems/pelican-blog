@@ -5,6 +5,7 @@ Category: Social Media
 Tags: twitter
 Slug: 2009-a-year-in-the-life-of-twitter
 Status: published
+Wp-url: https://teamsiems.com/2009/12/2009-a-year-in-the-life-of-twitter/
 
 I think 2009 will go down as the year Twitter became a household name. I know I've used Twitter a lot this year, and I've written [several blog posts](http://teamsiems.com/tag/twitter/) about Twitter and the influence of social media. It will be connected with significant events and insignificant Internet chatter. People will say, "I remember reading a tweet about that," or "I tweeted about that." When asked about significant events of 2009 - Iran election, Michael Jackson's death, "balloon boy" - I'll bet Twitter will be mentioned in the conversation.
 

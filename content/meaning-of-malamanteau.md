@@ -5,6 +5,7 @@ Category: Odd, Personal, Technology
 Tags: malapropism, portmanteau, wiki, wikipedia, words
 Slug: meaning-of-malamanteau
 Status: published
+Wp-url: https://teamsiems.com/2010/05/meaning-of-malamanteau/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/05/malamanteau1-150x150.png" title="malamanteau-xkcd" class="alignleft size-thumbnail wp-image-2128" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/05/malamanteau1.png)If enough people use a fake word does that make it real? Today, this [xkcd.com comic](http://www.xkcd.com/739/) created an explosion of traffic (and controversy) on search engines and Wikipedia.
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: candidates, election, primary
 Slug: the-2014-primary-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2014/02/the-2014-primary-election-in-texas/
 
 <div>
 

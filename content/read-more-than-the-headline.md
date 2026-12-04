@@ -5,6 +5,7 @@ Category: Personal
 Tags: kbtx
 Slug: read-more-than-the-headline
 Status: published
+Wp-url: https://teamsiems.com/2009/08/read-more-than-the-headline/
 
 A headline on KBTX.com read
 

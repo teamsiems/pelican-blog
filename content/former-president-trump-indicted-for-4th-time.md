@@ -5,6 +5,7 @@ Category: Politics
 Tags: Trump
 Slug: former-president-trump-indicted-for-4th-time
 Status: published
+Wp-url: https://teamsiems.com/2023/08/former-president-trump-indicted-for-4th-time/
 
 <!-- wp:paragraph -->
 

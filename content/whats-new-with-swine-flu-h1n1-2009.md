@@ -5,6 +5,7 @@ Category: Health, Personal
 Tags: disease, pandemic, social distancing, swine flu, virus
 Slug: whats-new-with-swine-flu-h1n1-2009
 Status: published
+Wp-url: https://teamsiems.com/2009/05/whats-new-with-swine-flu-h1n1-2009/
 
 <!-- wp:paragraph -->
 

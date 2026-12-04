@@ -5,6 +5,7 @@ Category: Politics
 Tags: Beck, law, Reagan
 Slug: loosing-the-l-o-s-t
 Status: published
+Wp-url: https://teamsiems.com/2007/10/loosing-the-l-o-s-t/
 
 The U.S. Senate Committee on [Environment and Public Works](http://epw.senate.gov/) (EPW) is once again debating the Law of the Sea Treaty (LOST) - a bill Ronald Reagan and the republican senate killed nearly 25 years ago. It's a bad for us (read U.S.) bill. So said <span style="font-style: italic;">CNN's</span> [Glenn Beck](http://www.glennbeck.com/realstory/10-16-07.shtml) and a growing number of the Informed:
 

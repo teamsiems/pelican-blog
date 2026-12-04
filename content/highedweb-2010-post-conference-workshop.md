@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10, WRK7
 Slug: highedweb-2010-post-conference-workshop
 Status: published
+Wp-url: https://teamsiems.com/2010/10/highedweb-2010-post-conference-workshop/
 
 ## HighEdWeb 2010 Post-Conference Workshop: [CSS3...In 3D!](http://2010.highedweb.org/EventDetail.aspx?guid=41d5783a-1216-4c03-9b7e-946201d28968)
 

@@ -5,6 +5,7 @@ Category: Technology
 Tags: database, DELETE, OPTIMIZE, revisions, wordpress
 Slug: how-to-quickly-clean-up-your-wordpress-database
 Status: published
+Wp-url: https://teamsiems.com/2011/04/how-to-quickly-clean-up-your-wordpress-database/
 
 I'm putting this post on my site because I'm tired of searching for the commands.
 

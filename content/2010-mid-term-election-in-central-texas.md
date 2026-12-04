@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, Texas
 Slug: 2010-mid-term-election-in-central-texas
 Status: published
+Wp-url: https://teamsiems.com/2010/10/2010-mid-term-election-in-central-texas/
 
 The midterm election is drawing near - one week to go - and the field of candidates has changed since I wrote about them in February. There is a new website done by the Texas Secretary of State, votexas.org, that gives "simplified" information on the [who, what, when, where, and how](http://www.votexas.org/who_votes.html) for this election. In particular it gives a list of candidates.
 

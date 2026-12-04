@@ -5,6 +5,7 @@ Category: Economics, Environment
 Tags: heat, inflation, weather
 Slug: breaking-records-in-heat-and-inflation
 Status: published
+Wp-url: https://teamsiems.com/2022/06/breaking-records-in-heat-and-inflation/
 
 <!-- wp:paragraph -->
 

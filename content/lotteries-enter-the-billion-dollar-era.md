@@ -5,6 +5,7 @@ Category: Personal
 Tags: lottery, powerball
 Slug: lotteries-enter-the-billion-dollar-era
 Status: published
+Wp-url: https://teamsiems.com/2016/01/lotteries-enter-the-billion-dollar-era/
 
 <img src="https://res.cloudinary.com/teamsiems/images/w_150,h_85,c_scale/v1585964157/powerballBillionMegaMillionsMillion/powerballBillionMegaMillionsMillion.png?_i=AA" class="alignleft size-thumbnail wp-image-4445" width="150" height="85" alt="powerballBillionMegaMillionsMillion" />PowerBall surpassed \$1 Billion grand prize this weekend; the largest lottery jackpot ever.
 

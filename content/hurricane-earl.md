@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: hurricane-earl
 Status: published
+Wp-url: https://teamsiems.com/2016/08/hurricane-earl/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585941008/HurricaneEarl2016/HurricaneEarl2016.jpg?_i=AA" class="alignleft wp-image-4511 size-thumbnail" width="150" height="150" alt="HurricaneEarl2016" />](http://teamsiems.com/wp-content/uploads/2016/08/HurricaneEarl2016.jpg)I haven't written much about hurricanes on here because there hasn't been much activity near me. There's currently a hurricane in the Gulf of Mexico that is expected to make landfall over Belize and the Yucatan peninsula tomorrow.
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: andrea-yates-where-is-she-now
 Status: published
+Wp-url: https://teamsiems.com/2016/08/andrea-yates-where-is-she-now/
 
 It's been a little over ten years since Andrea Yates was found insane and [I wrote about the verdict](http://teamsiems.com/2006/07/jury-finds-yates-insane-not-guilty/).
 

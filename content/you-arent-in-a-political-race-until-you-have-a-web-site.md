@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: governor, Texas
 Slug: you-arent-in-a-political-race-until-you-have-a-web-site
 Status: published
+Wp-url: https://teamsiems.com/2009/11/you-arent-in-a-political-race-until-you-have-a-web-site/
 
 It seems like a truism these days: "You aren't in a political race until you have a web site." Looks like another gubernatorial candidate joined the World Wide Web. In addition to [Rick Perry](http://www.rickperry.org/) and [Kay Bailey Hutchison](http://texans.forkay.com/), these guys hope to make their mark as governor of Texas.
 

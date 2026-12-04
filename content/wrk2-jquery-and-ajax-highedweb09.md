@@ -5,6 +5,7 @@ Category: Education
 Tags: AJAX, heweb09, jQuery, wrk2
 Slug: wrk2-jquery-and-ajax-highedweb09
 Status: published
+Wp-url: https://teamsiems.com/2009/10/wrk2-jquery-and-ajax-highedweb09/
 
 Jason Woodward  
 Director of Administrative Computing, Cornell University  

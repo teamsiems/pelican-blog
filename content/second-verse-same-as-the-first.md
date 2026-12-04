@@ -5,6 +5,7 @@ Category: Politics
 Tags: Hutchison, Perry, Politics, Texas, White
 Slug: second-verse-same-as-the-first
 Status: published
+Wp-url: https://teamsiems.com/2009/12/second-verse-same-as-the-first/
 
 Back before Thanksgiving I said [Texas gubernatorial race is like musical chairs](http://teamsiems.com/2009/11/less-than-a-year-away-and-the-dance-has-begun-for-texas-governor/). Well, here's the second (or third or fourth) verse. It's the same as the first. On November 23, Houston Mayor, Bill White held a press conference to announce he will announce his decision to run for governor by December 4. As promised he announced yesterday that he will run for governor. After he made that announcement, [Hank Gilbert dropped out](http://blogs.chron.com/texaspolitics/archives/2009/12/gilbert_out_of.html) of the race and endorsed Farouk Shami.
 

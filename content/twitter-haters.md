@@ -5,6 +5,7 @@ Category: Social Media
 Tags: twitter
 Slug: twitter-haters
 Status: published
+Wp-url: https://teamsiems.com/2009/04/twitter-haters/
 
 > The conversational Web site, which lets users post 140-character microblogs, saw a 1,374 percent jump in unique visitors between February 2008 and February this year, up to 7 million from only 475,000, according to <a href="http://blog.nielsen.com/nielsenwire/online_mobile/twitters-tweet-smell-of-success/" target="new">Nielsen NetView</a>.  
 > By comparison, Facebook grew 228 percent, to 65.7 million users, during the same period.  

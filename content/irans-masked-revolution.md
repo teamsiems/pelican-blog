@@ -5,6 +5,7 @@ Category: Politics, Social Media
 Tags: Iran
 Slug: irans-masked-revolution
 Status: published
+Wp-url: https://teamsiems.com/2009/06/irans-masked-revolution/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/08/iranian_protest_election_results_25-7915611-150x150.jpg" title="iranian protest election results 06202009" class="alignleft size-thumbnail wp-image-1207" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/08/iranian_protest_election_results_25-7915611.jpg)If a revolution in Iran occurs, it will probably be known as the Masked Revolution (you read it here first) or the Anonymous Revolution because during the days leading up to the revolt protesters - scared of retribution - wore masks to hide their identity.
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: eighth-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2013/02/eighth-blogiversary/
 
 It all started 8 years ago today with one simple blog post: [Zeitgeist Defined](http://teamsiems.com/2005/02/teamsiems-zeitgeist-defined/). Happy 8th Blogiversary!
 

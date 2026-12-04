@@ -5,6 +5,7 @@ Category: Economics, Technology
 Tags: economy, facebook, internet, twitter
 Slug: fcc-thinks-you-should-pay-for-how-much-internet-you-use
 Status: published
+Wp-url: https://teamsiems.com/2012/05/fcc-thinks-you-should-pay-for-how-much-internet-you-use/
 
 [FCC Boss: You Should Pay for Internet By How Much You Use \[POLL\]](http://mashable.com/2012/05/22/fcc-pay-for-internet/). Source: mashable.com
 

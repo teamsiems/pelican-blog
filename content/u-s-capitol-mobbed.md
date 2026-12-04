@@ -5,6 +5,7 @@ Category: Politics
 Tags: Capitol, mob, Trump
 Slug: u-s-capitol-mobbed
 Status: published
+Wp-url: https://teamsiems.com/2021/01/u-s-capitol-mobbed/
 
 <!-- wp:image {"id":6785,"sizeSlug":"full","linkDestination":"media"} -->
 

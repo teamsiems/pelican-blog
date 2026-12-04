@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, mmp11
 Slug: maybe-the-purpose-of-our-redesign-is-only-to-serve-as-a-warning-to-others
 Status: published
+Wp-url: https://teamsiems.com/2009/10/maybe-the-purpose-of-our-redesign-is-only-to-serve-as-a-warning-to-others/
 
 <!--         @page { margin: 0.79in }        P { margin-bottom: 0.08in }         A:link { so-language: zxx } -->(Winner of Best of Track MMP)
 

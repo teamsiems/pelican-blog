@@ -5,6 +5,7 @@ Category: Social Media, Technology
 Tags: ATT, sxsw10, twitter
 Slug: att-versus-15000-data-crazed-velociraptors
 Status: published
+Wp-url: https://teamsiems.com/2010/03/att-versus-15000-data-crazed-velociraptors/
 
 Source: [The Real War At SXSW: AT&T Versus 15,000 Data-Crazed Velociraptors \| TechCrunch](http://techcrunch.com/2010/03/11/att-sxsw/)
 

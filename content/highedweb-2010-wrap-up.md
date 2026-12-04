@@ -5,6 +5,7 @@ Category: Education
 Tags: css3, heweb10, html5, semantic, web
 Slug: highedweb-2010-wrap-up
 Status: published
+Wp-url: https://teamsiems.com/2010/11/highedweb-2010-wrap-up/
 
 I know it's a month late, but here's my wrap-up of High Ed Web 2010.
 

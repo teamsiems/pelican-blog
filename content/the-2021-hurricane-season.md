@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2021-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2021/05/the-2021-hurricane-season/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: fifth-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2010/02/fifth-blogiversary/
 
 Five years ago today I posted [Zeitgeist Defined](http://teamsiems.com/2005/02/teamsiems-zeitgeist-defined/) - my first blog entry. Happy 5th Blogiversary!
 

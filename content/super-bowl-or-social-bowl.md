@@ -5,6 +5,7 @@ Category: Social Media
 Tags: #MBteamS, SBXLV, su_youtube, Super Bowl
 Slug: super-bowl-or-social-bowl
 Status: published
+Wp-url: https://teamsiems.com/2011/01/super-bowl-or-social-bowl/
 
 To coin a phrase, "the Super Bowl ain't a scene, it's an arms race." (Taken from the Fall Out Boy lyrics.) The Super Bowl, or SBXLV, is going social, or more accurately advertisers are turning to social media with ad previews and contests and races (oh my).
 

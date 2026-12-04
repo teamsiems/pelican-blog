@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, votes
 Slug: texas-voter-id-law-and-the-2016-election
 Status: published
+Wp-url: https://teamsiems.com/2016/07/texas-voter-id-law-and-the-2016-election/
 
 Stop me if you've heard this before: the Fifth U.S. Circuit Court of Appeals in New Orleans said the \[Texas Voter ID\] law violates the Voting Rights Act.
 

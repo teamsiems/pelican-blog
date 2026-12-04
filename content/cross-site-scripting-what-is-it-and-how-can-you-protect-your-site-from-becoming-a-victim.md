@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, tpr5
 Slug: cross-site-scripting-what-is-it-and-how-can-you-protect-your-site-from-becoming-a-victim
 Status: published
+Wp-url: https://teamsiems.com/2009/10/cross-site-scripting-what-is-it-and-how-can-you-protect-your-site-from-becoming-a-victim/
 
 Paul Gilzow  
 Programmer/Analyst-Expert, University of Missouri

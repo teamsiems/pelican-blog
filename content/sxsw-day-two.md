@@ -5,6 +5,7 @@ Category: Education
 Tags: application, Social Media, sxsw09, zappos
 Slug: sxsw-day-two
 Status: published
+Wp-url: https://teamsiems.com/2009/03/sxsw-day-two/
 
 ### [The Seven Rules for Great Web Application Design](http://my.sxsw.com/events/event/3934)
 

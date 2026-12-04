@@ -5,6 +5,7 @@ Category: Politics, Social Media
 Tags: Iran, Neda
 Slug: it-might-become-the-neda-revolution
 Status: published
+Wp-url: https://teamsiems.com/2009/06/it-might-become-the-neda-revolution/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/08/wright_neda_0621-7121471-150x150.jpg" title="iran neda 06212009" class="alignleft size-thumbnail wp-image-1202" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/08/wright_neda_0621-7121471.jpg)I stand corrected. It is no longer the Masked Revolution. There is a face and she is Neda (Farsi for "the voice"). [\#neda](http://twitter.com/#search?q=%23neda) is the newest hash tag on twitter to identify the [\#IranElection](http://twitter.com/#search?q=%23IranElection) or [\#gr88](http://twitter.com/#search?q=%23gr88). I guess as time passes hash tags need to be re-hased to remain fresh - so people don't forget.
 

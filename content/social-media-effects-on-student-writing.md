@@ -5,6 +5,7 @@ Category: Social Media
 Tags: facebook, twitter, writing
 Slug: social-media-effects-on-student-writing
 Status: published
+Wp-url: https://teamsiems.com/2010/04/social-media-effects-on-student-writing/
 
 In September I wrote a blog about [Twitter's influence on writing](http://teamsiems.com/2009/09/twitters-influence-on-writing-style/). In March, an article was published in the Texas A&M school news paper, [The Battalion](http://www.thebatt.com/news/facebook-affects-student-writing-1.1277596), that checked the belief that grammatical errors have increased because of social media outlets.
 

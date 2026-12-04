@@ -5,6 +5,7 @@ Category: Social Media
 Tags: stats, twitter
 Slug: twitter-by-the-numbers
 Status: published
+Wp-url: https://teamsiems.com/2011/03/twitter-by-the-numbers/
 
 <p>
 

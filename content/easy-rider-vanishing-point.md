@@ -5,6 +5,7 @@ Category: Personal
 Tags: cars, movies
 Slug: easy-rider-vanishing-point
 Status: published
+Wp-url: https://teamsiems.com/2011/11/easy-rider-vanishing-point/
 
 Two great movies every one should see. Although [Easy Rider](http://en.wikipedia.org/wiki/Easy_Rider) (1969) received more acclaim, [Vanishing Point](http://en.wikipedia.org/wiki/Vanishing_Point_(1971_film)) (1971) is the film people can't seem to forget. They are driving films going in opposite directions: Easy Rider is Los Angeles going to New Orleans (hippies meet voodoo), and Vanishing Point is Denver going to San Francisco (mile-high meet hippies). Easy Rider is chock-full of stars. Vanishing Point has relatively unknown actors.
 

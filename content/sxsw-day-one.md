@@ -5,6 +5,7 @@ Category: Education
 Tags: sxsw09, web
 Slug: sxsw-day-one
 Status: published
+Wp-url: https://teamsiems.com/2009/03/sxsw-day-one/
 
 See movie [<span style="font-style: italic;">Slammin' Salmon</span>](http://www.imdb.com/title/tt1135525/) - saw the preview in the Adobe DayCafe  
 Check out [verbcms.com](http://verbcms.com/) - they were handing out bills at the first panel

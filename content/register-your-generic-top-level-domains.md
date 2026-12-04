@@ -5,6 +5,7 @@ Category: Technology
 Tags: domain, icann, tld
 Slug: register-your-generic-top-level-domains
 Status: published
+Wp-url: https://teamsiems.com/2012/01/register-your-generic-top-level-domains/
 
 Starting tomorrow you can register your own top-level domain (TLD) name, e.g. http://chris.siems
 

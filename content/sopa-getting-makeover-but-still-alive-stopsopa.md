@@ -5,6 +5,7 @@ Category: Economics, Personal, Politics, Technology
 Tags: fraud, PIPA, piracy, SOPA, stopsopa
 Slug: sopa-getting-makeover-but-still-alive-stopsopa
 Status: published
+Wp-url: https://teamsiems.com/2012/01/sopa-getting-makeover-but-still-alive-stopsopa/
 
 I wrote the following on the PopVOX website.
 

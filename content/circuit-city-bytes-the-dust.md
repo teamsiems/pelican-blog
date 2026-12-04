@@ -5,6 +5,7 @@ Category: Economics, Technology
 Tags: circuit city, computers, Systemax, TigerDirect
 Slug: circuit-city-bytes-the-dust
 Status: published
+Wp-url: https://teamsiems.com/2009/01/circuit-city-bytes-the-dust/
 
 Another one bites the dust. Is Circuit City another victim of the economy or just a victim of mismanagement? Circuit City stores are closing their doors. http://www.circuitcity.com/ is still open.
 

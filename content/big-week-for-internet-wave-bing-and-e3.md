@@ -5,6 +5,7 @@ Category: Technology
 Tags: bing, natal, wave, xbox
 Slug: big-week-for-internet-wave-bing-and-e3
 Status: published
+Wp-url: https://teamsiems.com/2009/06/big-week-for-internet-wave-bing-and-e3/
 
 It has been a big week for Internet and gaming technology.
 

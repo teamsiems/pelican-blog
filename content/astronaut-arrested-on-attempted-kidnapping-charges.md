@@ -5,6 +5,7 @@ Category: Odd
 Tags: NASA, Nowak
 Slug: astronaut-arrested-on-attempted-kidnapping-charges
 Status: published
+Wp-url: https://teamsiems.com/2007/02/astronaut-arrested-on-attempted-kidnapping-charges/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/LisaMarieNowak-7869811-150x150.jpg" title="LisaMarieNowak" class="alignleft size-thumbnail wp-image-1680" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/LisaMarieNowak-7869811.jpg)But the real dirt in this story:
 

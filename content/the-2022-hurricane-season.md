@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2022-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2022/06/the-2022-hurricane-season/
 
 <!-- wp:paragraph -->
 

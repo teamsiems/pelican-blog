@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, mmp4
 Slug: web-project-management
 Status: published
+Wp-url: https://teamsiems.com/2009/10/web-project-management/
 
 Jesse Rodgers  
 Associate Director, VeloCity, University of Waterloo

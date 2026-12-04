@@ -5,6 +5,7 @@ Category: Economics, Personal
 Tags: gas
 Slug: why-not-stockpile-gas
 Status: published
+Wp-url: https://teamsiems.com/2008/10/why-not-stockpile-gas/
 
 Apparently I'm not the only one to think of [the idea](http://www.truthorfiction.com/rumors/f/fuelprotest.htm). If each person stockpiled gas - especially at a lower price - then, at some predetermined date, we all stop buying gas.
 

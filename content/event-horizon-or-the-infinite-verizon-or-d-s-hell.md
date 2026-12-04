@@ -5,6 +5,7 @@ Category: Personal
 Tags: DSL, Verizon
 Slug: event-horizon-or-the-infinite-verizon-or-d-s-hell
 Status: published
+Wp-url: https://teamsiems.com/2006/07/event-horizon-or-the-infinite-verizon-or-d-s-hell/
 
 I know this title is a play on words, but it is a great description/title for the story I'm about to tell.
 

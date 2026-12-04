@@ -5,6 +5,7 @@ Category: Economics, Politics
 Tags: FAA, Oligopoly, Teamsters
 Slug: ups-vs-fedex-again
 Status: published
+Wp-url: https://teamsiems.com/2010/09/ups-vs-fedex-again/
 
 UPDATE 9/24/2010: [See Hutchison's reply letter](#hutchisonreply).
 

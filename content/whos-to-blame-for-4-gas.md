@@ -5,6 +5,7 @@ Category: Economics, Personal
 Tags: gas, shame
 Slug: whos-to-blame-for-4-gas
 Status: published
+Wp-url: https://teamsiems.com/2009/05/whos-to-blame-for-4-gas/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/11/gas_price_chart2-7065851-150x150.gif" title="gas-price-chart" class="alignleft size-thumbnail wp-image-1486" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/11/gas_price_chart2-7065851.gif)The next time you are at a hosed-robber - I mean the gas pump - do a gut check. The Energy Information Administration has the [numbers that will make you sick](http://tonto.eia.doe.gov/dnav/pet/hist/mg_rt_usM.htm) long before the fumes will.
 

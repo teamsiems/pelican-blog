@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricanes-irma-jose-katia
 Status: published
+Wp-url: https://teamsiems.com/2017/09/hurricanes-irma-jose-katia/
 
 While people from Corpus Christi to Houston are still dealing with the [aftermath of Hurricane Harvey](http://teamsiems.com/2017/08/hurricane-harvey/), two more storms showed up in the Atlantic.
 

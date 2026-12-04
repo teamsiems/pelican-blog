@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurr, storms
 Slug: tropical-storm-to-hurricane-nate
 Status: published
+Wp-url: https://teamsiems.com/2017/10/tropical-storm-to-hurricane-nate/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585930490/TS-Nate-20171005/TS-Nate-20171005.png?_i=AA" class="size-thumbnail wp-image-4734 alignright" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2017/10/TS-Nate-20171005.png)**\[10-05-2017\]** Tropical Storm Nate is located in the Caribbean Sea, off the coast of [Nicaragua](https://www.google.com/maps/place/Nicaragua/@12.866783,-86.1389629,8z/data=!3m1!4b1!4m5!3m4!1s0x8f10c200ceff22cd:0xc8faa7e53fac15b5!8m2!3d12.9296146!4d-85.012207), and it's expected to spin north toward New Orleans - possibly reaching hurricane strength before making landfall in Louisiana next week.
 

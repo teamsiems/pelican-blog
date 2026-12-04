@@ -5,6 +5,7 @@ Category: Personal
 Tags: Harvard, Mexico, philosophy, Santayana, Spain
 Slug: history-repeats-itself-an-intriguing-glimpse-into-the-past-of-an-obscure-philosopher
 Status: published
+Wp-url: https://teamsiems.com/2010/05/history-repeats-itself-an-intriguing-glimpse-into-the-past-of-an-obscure-philosopher/
 
 Like so many times before at the dinner table, my wife brings up an intriguing  subject, the quote, "Those who forget the past are doomed to repeat it." I asked if she knew who is credited with saying it. We all struggled for an answer. I think I said that it was someone in the 20th century - Franklin Roosevelt or maybe Winston Churchill. One of the things I love about her are our intellectual conversations like that.
 

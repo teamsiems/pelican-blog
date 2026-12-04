@@ -5,6 +5,7 @@ Category: Education
 Tags: tamu
 Slug: crisis-in-college-station
 Status: published
+Wp-url: https://teamsiems.com/2009/06/crisis-in-college-station/
 
 And now for the rest of the story.... Burkablog published an op-ed piece on texasmonthly.com about President Murano's resignation. It's a "I heard it from a friend who heard it from someone else" type of story, but it has some truth to it.
 

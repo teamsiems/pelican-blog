@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, keynote
 Slug: general-session-lunch-keynote
 Status: published
+Wp-url: https://teamsiems.com/2009/10/general-session-lunch-keynote/
 
 Keynote by Jared Spool, founder of User Interface Engineering, the largest usability research organization of its kind in the world. [Learn more about the speaker.](http://2009.highedweb.org/jaredspool.aspx)  
 October 5, 2009  

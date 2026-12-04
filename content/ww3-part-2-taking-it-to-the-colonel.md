@@ -5,6 +5,7 @@ Category: Politics
 Tags: KFC, muslims, Pakistan, ww3
 Slug: ww3-part-2-taking-it-to-the-colonel
 Status: published
+Wp-url: https://teamsiems.com/2006/02/ww3-part-2-taking-it-to-the-colonel/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/story.kfcburns.ap1_-150x150.jpg" title="kfcburns.ap" class="alignleft size-thumbnail wp-image-1979" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/story.kfcburns.ap1_.jpg)Now this is going too far... they took the phrase "extra crispy" too literally.
 

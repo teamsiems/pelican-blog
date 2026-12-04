@@ -5,6 +5,7 @@ Category: Odd
 Tags: su_youtube, viral
 Slug: zlad-elektronik-supersonik
 Status: published
+Wp-url: https://teamsiems.com/2016/08/zlad-elektronik-supersonik/
 
 [Santo Cilauro](https://en.wikipedia.org/wiki/Santo_Cilauro) (born in Melbourne, Australia) is a film producer and comedian. One of the co-founders of [The D-Generation](https://en.wikipedia.org/wiki/The_D-Generation), Santo wrote and performed in the show during the later half of the 1980s as well as a performer on the early 90s sketch comedy The Late Show. Not to mention co-authoring the Jetlag Travel Guides to Molvania, Phaic Tanand San Sombrero.
 

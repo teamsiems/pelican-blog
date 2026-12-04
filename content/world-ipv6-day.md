@@ -5,6 +5,7 @@ Category: Technology
 Tags: geek, ipv4, ipv6, protocol
 Slug: world-ipv6-day
 Status: published
+Wp-url: https://teamsiems.com/2011/06/world-ipv6-day/
 
 June 8, 2011, is World IPv6 Day (source: [Nerdiest Holiday Ever: World IPv6 Day](http://www.wired.com/magazine/2011/05/st_worldipvday/)). It might be frivolous to celebrate now, but wait a couple years (or months) and see what happens to IPv4. Here's a clue, we've run out of IPv4 addresses - they're all taken/owned by companies.
 

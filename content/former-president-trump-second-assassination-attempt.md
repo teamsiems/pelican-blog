@@ -5,6 +5,7 @@ Category: Politics
 Tags: shooting, Trump
 Slug: former-president-trump-second-assassination-attempt
 Status: published
+Wp-url: https://teamsiems.com/2024/09/former-president-trump-second-assassination-attempt/
 
 <!-- wp:paragraph -->
 

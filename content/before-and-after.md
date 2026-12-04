@@ -5,6 +5,7 @@ Category: Personal
 Tags: our home, remodel, trees
 Slug: before-and-after
 Status: published
+Wp-url: https://teamsiems.com/2009/07/before-and-after/
 
 [<img src="http://farm3.static.flickr.com/2436/3549585071_6a09d241c9_t.jpg" style="float: left; border: 0; margin: 0 1em 0 0;" width="75" height="100" alt="2009_05200008" />](http://www.flickr.com/photos/teamsiems/3549585071/ "2009_05200008 by teamsiems, on Flickr") About four months ago - after the stimulus check arrived - I began thinking about remodeling and improving things around the "new" house. When we bought the house we knew there were some problem spots.
 

@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2020-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2020/05/the-2020-hurricane-season/
 
 <!-- wp:paragraph -->
 

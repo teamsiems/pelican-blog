@@ -5,6 +5,7 @@ Category: Politics, Technology
 Tags: CISPA, PIPA, SOPA
 Slug: cispa-is-the-latest-threat-to-internet-free-speech
 Status: published
+Wp-url: https://teamsiems.com/2012/04/cispa-is-the-latest-threat-to-internet-free-speech/
 
 Keep your eyes & ears open for CISPA. Beware of any bill that has "Protection" in the title, and is "for other purposes."
 

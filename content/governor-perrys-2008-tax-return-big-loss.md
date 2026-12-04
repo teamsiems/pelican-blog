@@ -5,6 +5,7 @@ Category: Politics
 Tags: Hutchison, Perry, tax
 Slug: governor-perrys-2008-tax-return-big-loss
 Status: published
+Wp-url: https://teamsiems.com/2009/08/governor-perrys-2008-tax-return-big-loss/
 
 AUSTIN - Gov. Rick Perry's blind trust had capital losses of \$567,529 in 2008 but still managed to provide the governor and his wife, Anita, with \$28,043 in income, according to tax returns released Tuesday.
 

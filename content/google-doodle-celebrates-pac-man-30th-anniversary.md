@@ -5,6 +5,7 @@ Category: Technology
 Tags: Google, pac-man
 Slug: google-doodle-celebrates-pac-man-30th-anniversary
 Status: published
+Wp-url: https://teamsiems.com/2010/05/google-doodle-celebrates-pac-man-30th-anniversary/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/05/alg_pacman1-150x150.jpg" title="google-pac-man" class="alignleft size-thumbnail wp-image-2149" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/05/alg_pacman1.jpg)The Google Doodle for today is a fully functional Pac-Man game complete with 256 levels and a 2-player mode and everything. That is cool - it's the first time they've done it - but the really cool thing is how the world reacted. News of the doodle raced through national media and social media sources like NYDailyNews, CBS, NPR, Twitter, and Facebook, at blazing fast speeds. Of course, since it's related to the Internet, all of the web sites that cater to computer geeks spread the word even faster: CNET, geek.com, pcmag.com. It certainly caused a spike in [Google Trends](http://www.google.com/trends/hottrends?q=google+pacman&date=2010-5-21&sa=X).
 

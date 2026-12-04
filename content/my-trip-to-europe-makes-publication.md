@@ -5,6 +5,7 @@ Category: Europe
 Tags: Berlin, maritim
 Slug: my-trip-to-europe-makes-publication
 Status: published
+Wp-url: https://teamsiems.com/2009/01/my-trip-to-europe-makes-publication/
 
 [<img src="http://farm4.static.flickr.com/3165/2656303134_00a84938f8_m.jpg" class="alignleft" width="240" height="180" />](http://www.flickr.com/photos/teamsiems/2656303134/ "photo sharing")[Berlin Maritim](http://www.flickr.com/photos/teamsiems/2656303134/)  
 Originally uploaded by [teamsiems](http://www.flickr.com/people/teamsiems/)

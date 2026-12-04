@@ -5,6 +5,7 @@ Category: Health
 Tags: virus
 Slug: whats-new-with-monkeypox
 Status: published
+Wp-url: https://teamsiems.com/2022/07/whats-new-with-monkeypox/
 
 <!-- wp:paragraph -->
 

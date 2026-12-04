@@ -5,6 +5,7 @@ Category: Politics
 Tags: Putin, Russia, war
 Slug: russian-invades-ukraine
 Status: published
+Wp-url: https://teamsiems.com/2022/03/russian-invades-ukraine/
 
 <!-- wp:image {"align":"left","id":7510,"sizeSlug":"thumbnail","linkDestination":"media"} -->
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: election
 Slug: i-voted-in-the-midterm-election-or-the-big-yawn
 Status: published
+Wp-url: https://teamsiems.com/2014/11/i-voted-in-the-midterm-election-or-the-big-yawn/
 
 https://www.youtube.com/watch?v=fb3WT6aMY3M
 

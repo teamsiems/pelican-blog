@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, tpr10
 Slug: augmented-reality%e2%80%94merging-the-virtual-world-into-ours
 Status: published
+Wp-url: https://teamsiems.com/2009/10/augmented-reality%e2%80%94merging-the-virtual-world-into-ours/
 
 Daniel Frommelt  
 [@Frommelt](http://twitter.com/Frommelt)  

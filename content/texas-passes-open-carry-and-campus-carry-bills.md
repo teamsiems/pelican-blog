@@ -5,6 +5,7 @@ Category: Politics
 Tags: CHL, guns
 Slug: texas-passes-open-carry-and-campus-carry-bills
 Status: published
+Wp-url: https://teamsiems.com/2015/06/texas-passes-open-carry-and-campus-carry-bills/
 
 Texas passed the "Open Carry" bill (HB910) and the "Campus Carry" bill (SB11) on May 31, 2015; they're waiting Governor Abbott's signature.
 

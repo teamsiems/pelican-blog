@@ -5,6 +5,7 @@ Category: Politics
 Tags: election
 Slug: the-2012-election-results-for-texas
 Status: published
+Wp-url: https://teamsiems.com/2012/11/the-2012-election-results-for-texas/
 
 You can refer to my earlier post about the [2012 Primary](http://teamsiems.com/2012/05/the-2012-primary-and-election-in-texas/), but here are last night's election results for Texas and Brazos County Texas. I couldn't find results on proposed referenda.
 

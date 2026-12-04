@@ -5,6 +5,7 @@ Category: OIT, Personal
 Tags: Czech, festival, German, Polish, Polka
 Slug: german-czech-polish-and-polka-festivals-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2013/03/german-czech-polish-and-polka-festivals-in-texas/
 
 There's a festival almost every month from March through November. (I'm still looking for June and July.)
 

@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb11
 Slug: looking-forward-to-highedweb-2011
 Status: published
+Wp-url: https://teamsiems.com/2011/10/looking-forward-to-highedweb-2011/
 
 Let's review for a minute. From my [HighEdWeb 2010 Wrap Up](http://teamsiems.com/2010/11/highedweb-2010-wrap-up/):
 

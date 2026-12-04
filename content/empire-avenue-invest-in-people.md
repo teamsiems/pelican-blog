@@ -5,6 +5,7 @@ Category: Personal, Social Media
 Tags: empire, invest, stock
 Slug: empire-avenue-invest-in-people
 Status: published
+Wp-url: https://teamsiems.com/2011/06/empire-avenue-invest-in-people/
 
 {EAV_BLOG_VER:e5e0543af20209ae}
 

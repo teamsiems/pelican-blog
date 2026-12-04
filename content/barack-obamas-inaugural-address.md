@@ -5,6 +5,7 @@ Category: Politics
 Tags: inauguration, Obama
 Slug: barack-obamas-inaugural-address
 Status: published
+Wp-url: https://teamsiems.com/2009/01/barack-obamas-inaugural-address/
 
 <span style="font-family: Arial,Helvetica,Sans; font-size: 78%;">[<img src="http://teamsiems.com/wp-content/uploads/2009/01/taking-the-oath-7595731-150x150.jpg" title="taking-the-oath" class="alignleft size-thumbnail wp-image-2040" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/01/taking-the-oath-7595731.jpg)© MMVIII, CBS Interactive Inc. All Rights Reserved.</span>  
 <span style="font-size: 130%;">Barack Obama's Inaugural Address</span>  

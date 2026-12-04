@@ -5,6 +5,7 @@ Category: Education
 Tags: accessibility, cms, content management, marketing, Social Media, usability
 Slug: my-interest-in-special-interest-groups-highedweb-2009
 Status: published
+Wp-url: https://teamsiems.com/2009/08/my-interest-in-special-interest-groups-highedweb-2009/
 
 My interest in Special Interest Groups @HighEdWeb 2009 and why:
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogs, review
 Slug: 2011-in-review
 Status: published
+Wp-url: https://teamsiems.com/2011/12/2011-in-review/
 
 Looking back over 2011, my blogs were certainly more active than previous years. Here is the top 9 on teamsiems.com:
 

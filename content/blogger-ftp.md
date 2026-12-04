@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogger
 Slug: blogger-ftp
 Status: published
+Wp-url: https://teamsiems.com/2010/04/blogger-ftp/
 
 Unless you hid under a rock - like me - then you probably know [Blogger is discontinuing FTP support](http://blogger-ftp.blogspot.com/2010/02/migration-deadline-extended-to-may-1.html) of personally hosted blogs. What does that mean? In short it means I'm moving all of my content - four years worth - from one directory to another on this domain. That doesn't sound to bad, but I have to go through each post and categorize it, date it, and add tags.
 

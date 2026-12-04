@@ -5,6 +5,7 @@ Category: Politics
 Tags: police
 Slug: lanier-plans-to-seal-off-rough-hoods-in-latest-effort-to-stop-wave-of-violence
 Status: published
+Wp-url: https://teamsiems.com/2008/06/lanier-plans-to-seal-off-rough-hoods-in-latest-effort-to-stop-wave-of-violence/
 
 This sounds too much like Escape from LA, Aeon Flux, Matrix, or any of a dozen sci-fi, post-apocalyptic films: seperate the chaff from the wheat and leave them to their own devices while the pure race continues to grow and prosper and become more pure.
 

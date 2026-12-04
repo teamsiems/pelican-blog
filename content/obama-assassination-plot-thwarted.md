@@ -5,6 +5,7 @@ Category: Politics
 Tags: Obama
 Slug: obama-assassination-plot-thwarted
 Status: published
+Wp-url: https://teamsiems.com/2008/10/obama-assassination-plot-thwarted/
 
 It has begun...  
 [](http://www.reuters.com/article/newsOne/idUSTRE49Q7KJ20081027)

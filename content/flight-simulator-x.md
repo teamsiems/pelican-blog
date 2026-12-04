@@ -5,6 +5,7 @@ Category: Personal
 Tags: flight, Microsoft, Simulator
 Slug: flight-simulator-x
 Status: published
+Wp-url: https://teamsiems.com/2006/10/flight-simulator-x/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/flightsim10_16_lg-7093951-150x150.jpg" title="flightsim10" class="alignleft size-thumbnail wp-image-2000" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/flightsim10_16_lg-7093951.jpg)Just keep saying to yourself, "It's only a virtual world. It's only a virtual world.."
 

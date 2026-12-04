@@ -5,6 +5,7 @@ Category: Social Media
 Tags: sxsw10, twitter
 Slug: twitter-ceo-evan-williams-sxsw
 Status: published
+Wp-url: https://teamsiems.com/2010/03/twitter-ceo-evan-williams-sxsw/
 
 This is old news, but Evan Williams announced @anywhere - a new Twitter service - at [SXSW keynote on Monday](http://sxsw.com/interactive/talks/keynotes). From what the KXAN reporter said it sounds like people weren't thrilled with what Williams had to say. We all knew about @anywhere before today and an announcement at SXSW is like retelling a news story a day later.
 

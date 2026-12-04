@@ -5,6 +5,7 @@ Category: Personal
 Tags: Florida, Gators
 Slug: uf-wins-championship
 Status: published
+Wp-url: https://teamsiems.com/2007/01/uf-wins-championship/
 
 Gators win the football national championship over Ohio State, 41-14.
 

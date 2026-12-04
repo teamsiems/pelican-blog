@@ -5,6 +5,7 @@ Category: Education
 Tags: tamu
 Slug: galvestons-loftin-named-interim-am-president
 Status: published
+Wp-url: https://teamsiems.com/2009/06/galvestons-loftin-named-interim-am-president/
 
 From The Eagle: [Galveston's Loftin named interim A&M president](http://www.theeagle.com/local/Galveston-s-Loftin-named-interim-A-M-president)
 

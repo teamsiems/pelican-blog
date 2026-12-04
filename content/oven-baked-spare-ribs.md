@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, oven baked, ribs, spare ribs
 Slug: oven-baked-spare-ribs
 Status: published
+Wp-url: https://teamsiems.com/2013/05/oven-baked-spare-ribs/
 
 **Inspiration:**
 

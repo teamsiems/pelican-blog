@@ -5,6 +5,7 @@ Category: Economics, Politics
 Tags: ATC, FAA, strike
 Slug: aging-air-traffic-control
 Status: published
+Wp-url: https://teamsiems.com/2011/08/aging-air-traffic-control/
 
 Thirty years ago today air traffic control was changed forever.
 

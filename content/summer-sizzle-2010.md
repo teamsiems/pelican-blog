@@ -5,6 +5,7 @@ Category: Personal
 Tags: events, zfw
 Slug: summer-sizzle-2010
 Status: published
+Wp-url: https://teamsiems.com/2010/08/summer-sizzle-2010/
 
 It's August in Texas and that means it's time for Summer Sizzle - the bi-annual event [Fort Worth Virtual ARTCC hosts](http://www.zfwartcc.com/pilots/events.php?id=213&m=8) live in Dallas.
 

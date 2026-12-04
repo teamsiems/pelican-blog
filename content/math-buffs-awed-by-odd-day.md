@@ -5,6 +5,7 @@ Category: Personal
 Tags: odd day
 Slug: math-buffs-awed-by-odd-day
 Status: published
+Wp-url: https://teamsiems.com/2009/05/math-buffs-awed-by-odd-day/
 
 Here's one for the odd file.
 

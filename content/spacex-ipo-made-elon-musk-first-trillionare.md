@@ -5,6 +5,7 @@ Category: Economics
 Tags: money
 Slug: spacex-ipo-made-elon-musk-first-trillionare
 Status: published
+Wp-url: https://teamsiems.com/2026/06/spacex-ipo-made-elon-musk-first-trillionare/
 
 <!-- wp:paragraph -->
 

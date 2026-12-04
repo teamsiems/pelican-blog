@@ -5,6 +5,7 @@ Category: History, Politics
 Tags: party, Trump
 Slug: united-states-semiquincentennial
 Status: published
+Wp-url: https://teamsiems.com/2026/06/united-states-semiquincentennial/
 
 <!-- wp:paragraph -->
 

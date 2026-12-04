@@ -5,6 +5,7 @@ Category: Health
 Tags: Abbott, covid, disease, pandemic, tamu, Trump, virus
 Slug: coronavirus-disease-2019-covid-19
 Status: published
+Wp-url: https://teamsiems.com/2020/03/coronavirus-disease-2019-covid-19/
 
 <!-- wp:paragraph -->
 

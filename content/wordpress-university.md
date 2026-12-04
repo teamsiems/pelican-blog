@@ -5,6 +5,7 @@ Category: Education
 Tags: cms, heweb09, wrk14
 Slug: wordpress-university
 Status: published
+Wp-url: https://teamsiems.com/2009/10/wordpress-university/
 
 Stephanie Leary  
 Website Administrator, Texas A&M University

@@ -5,6 +5,7 @@ Category: Odd
 Tags: NASA, Navy, Nowak
 Slug: less-than-honorable-end-to-lisa-nowaks-career
 Status: published
+Wp-url: https://teamsiems.com/2010/08/less-than-honorable-end-to-lisa-nowaks-career/
 
 JACKSONVILLE, Fla. — The Navy should discharge former astronaut Lisa Nowak, who lost her NASA job over a bizarre airport attack on a romantic rival, according to a Navy panel that reviewed her case.
 

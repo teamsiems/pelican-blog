@@ -5,6 +5,7 @@ Category: Politics
 Tags: accessibility
 Slug: when-no-one-was-looking-ada-amendments-act-of-2008
 Status: published
+Wp-url: https://teamsiems.com/2008/10/when-no-one-was-looking-ada-amendments-act-of-2008/
 
 When no one was looking... President George W. Bush signed the Americans with Disabilities Amendments Act of 2008 into law.
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: nuclear power
 Slug: finally-2010-the-year-we-make-contact
 Status: published
+Wp-url: https://teamsiems.com/2009/12/finally-2010-the-year-we-make-contact/
 
 <!-- wp:image {"align":"left","id":6443,"sizeSlug":"thumbnail","linkDestination":"media","className":"is-style-default"} -->
 

@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: Texit
 Slug: can-texas-secede-in-2021
 Status: published
+Wp-url: https://teamsiems.com/2021/01/can-texas-secede-in-2021/
 
 <!-- wp:paragraph -->
 

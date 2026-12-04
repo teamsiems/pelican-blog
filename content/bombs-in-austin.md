@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: Austin, bombs
 Slug: bombs-in-austin
 Status: published
+Wp-url: https://teamsiems.com/2018/03/bombs-in-austin/
 
 Austin was rocked by 6 bomb blasts in 21 days. The suspect, 23-year-old Mark Anthony Conditt of Pflugerville, Texas, was killed in the last blast. His motive has yet to be determined. Here's a timeline of what happened.
 

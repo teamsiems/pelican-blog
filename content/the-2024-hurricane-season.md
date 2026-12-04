@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2024-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2024/04/the-2024-hurricane-season/
 
 <!-- wp:paragraph {"anchor":"topp"} -->
 

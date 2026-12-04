@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-gustav
 Status: published
+Wp-url: https://teamsiems.com/2008/09/hurricane-gustav/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/hurricane_gustav-7834631-150x150.gif" title="hurricane-gustav" class="alignleft size-thumbnail wp-image-1552" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/hurricane_gustav-7834631.gif)Gustav comes ashore this morning as a Category 3 hurricane, but getting weaker by the hour. Texas needs the rain, and maybe we'll see some, maybe not.
 

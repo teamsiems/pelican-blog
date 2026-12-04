@@ -5,6 +5,7 @@ Category: Personal, Social Media
 Tags: Microsoft, Outlook
 Slug: outlook-2010-social-connector
 Status: published
+Wp-url: https://teamsiems.com/2010/07/outlook-2010-social-connector/
 
 I'm putting this in the journal just in case a year from now this works out. I could totally see us doing this with some services at my department:
 

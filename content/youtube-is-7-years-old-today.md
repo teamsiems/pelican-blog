@@ -5,6 +5,7 @@ Category: Technology
 Tags: videos
 Slug: youtube-is-7-years-old-today
 Status: published
+Wp-url: https://teamsiems.com/2012/04/youtube-is-7-years-old-today/
 
 YouTube.com started with one video, "<a href="http://www.youtube.com/watch?v=jNQXAC9IVRw" target="_blank" rel="noopener noreferrer">Me at the zoo</a>", which was uploaded by jawed on this date in 2005. My, how times have changed in 7 short years.
 

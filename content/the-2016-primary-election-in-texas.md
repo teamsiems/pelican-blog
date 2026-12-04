@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, primary
 Slug: the-2016-primary-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2016/02/the-2016-primary-election-in-texas/
 
 The date for the 2016 Primary election in Texas is March 1. Early voting is February 16 - 26.
 

@@ -5,6 +5,7 @@ Category: Technology
 Tags: NASA, planets, pluto, space
 Slug: new-horizon-passes-pluto
 Status: published
+Wp-url: https://teamsiems.com/2015/07/new-horizon-passes-pluto/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585934907/Pluto-NewHorizonProbe-20150714/Pluto-NewHorizonProbe-20150714.png?_i=AA" class="alignleft size-thumbnail wp-image-4371" width="150" height="150" alt="Pluto from New Horizon craft 20150714" />](http://teamsiems.com/wp-content/uploads/2015/07/Pluto-NewHorizonProbe-20150714.png)Pluto was discovered/confirmed in 1930 by a 23-year old Kansas farm boy, Clyde Tombaugh, using a telescope at the Lowell Observatory in Flagstaff, Arizona.
 

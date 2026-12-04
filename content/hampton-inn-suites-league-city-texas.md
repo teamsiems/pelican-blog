@@ -5,6 +5,7 @@ Category: Personal
 Tags: Hampton, Hilton, League City
 Slug: hampton-inn-suites-league-city-texas
 Status: published
+Wp-url: https://teamsiems.com/2010/12/hampton-inn-suites-league-city-texas/
 
 <a href="http://hamptoninn.hilton.com/en/hp/hotels/index.jhtml?ctyhocn=HOULCHX" target="_blank">Hampton Inn &amp; Suites Houston/League City</a>  
 2320 Gulf Freeway South  

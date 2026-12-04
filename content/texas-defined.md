@@ -5,6 +5,7 @@ Category: OIT
 Tags: chili
 Slug: texas-defined
 Status: published
+Wp-url: https://teamsiems.com/2007/10/texas-defined/
 
 <!-- wp:paragraph -->
 

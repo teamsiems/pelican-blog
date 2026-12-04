@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, nhc, storms
 Slug: the-2018-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2018/07/the-2018-hurricane-season/
 
 <!-- wp:image {"id":4854,"width":"150px","height":"auto","aspectRatio":"1","linkDestination":"custom","align":"left"} -->
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: election
 Slug: texas-general-election-2014
 Status: published
+Wp-url: https://teamsiems.com/2014/11/texas-general-election-2014/
 
 The General Election in Texas is November 4, 2014. Early voting runs October 20-31, 2014. From the [Primary Election](http://teamsiems.com/2014/02/the-2014-primary-election-in-texas/) in March to the General Election in November, the candidates have been chosen. See [who/what is on the ballot](http://votetexas.gov/voting/what) or [table of candidates](http://www.sos.state.tx.us/elections/candidates/general/2014-gen-sbs.shtml).
 

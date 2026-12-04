@@ -5,6 +5,7 @@ Category: Personal
 Tags: fraps, fsx, su_youtube
 Slug: boeing-737-takeoff
 Status: published
+Wp-url: https://teamsiems.com/2011/06/boeing-737-takeoff/
 
 This is a cross-post from <http://aif.teamsiems.com/>
 

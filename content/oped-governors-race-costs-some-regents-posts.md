@@ -5,6 +5,7 @@ Category: Politics
 Tags: Hutchison, Perry, Politics
 Slug: oped-governors-race-costs-some-regents-posts
 Status: published
+Wp-url: https://teamsiems.com/2009/09/oped-governors-race-costs-some-regents-posts/
 
 Here is more mud from one of Kay's sites: <http://texans.forkay.com/news/9-10-09_ICYMI_Chron_Decries_Perry_Power_Grab>
 

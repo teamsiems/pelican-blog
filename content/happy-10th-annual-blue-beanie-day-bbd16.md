@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: BBD16, standards, web
 Slug: happy-10th-annual-blue-beanie-day-bbd16
 Status: published
+Wp-url: https://teamsiems.com/2016/11/happy-10th-annual-blue-beanie-day-bbd16/
 
 <!-- wp:paragraph -->
 

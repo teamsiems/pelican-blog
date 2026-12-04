@@ -128,3 +128,8 @@ You don't need to reinstall Pelican after ordinary source-code changes because t
 
 One important distinction: Your virtual environment is not shared between computers. Each computer gets its own .venv, but both can use the same GitHub-hosted Pelican fork.
 ------------
+
+11:25 AM 12/4/2026
+pelican-import --wpfile -o content -m markdown --dir-page teamsiems.WordPress.2026-12-04.xml
+pelican content
+pelican -l -r

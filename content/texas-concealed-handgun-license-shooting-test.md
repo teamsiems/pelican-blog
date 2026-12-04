@@ -5,6 +5,7 @@ Category: Personal
 Tags: CCW, CHL, guns
 Slug: texas-concealed-handgun-license-shooting-test
 Status: published
+Wp-url: https://teamsiems.com/2015/10/texas-concealed-handgun-license-shooting-test/
 
 ## [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585935562/NTCSilhouetteTargetB-271/NTCSilhouetteTargetB-271.jpg?_i=AA" class="alignleft size-thumbnail wp-image-4421" width="150" height="150" alt="NTCSilhouetteTargetB-27[1]" />](http://teamsiems.com/wp-content/uploads/2015/09/NTCSilhouetteTargetB-271.jpg)Handgun CHL Requirements
 

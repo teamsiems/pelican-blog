@@ -5,6 +5,7 @@ Category: Personal, Religion
 Tags: 2012, apocalypse, Mayan, Nostradamus
 Slug: end-of-days
 Status: published
+Wp-url: https://teamsiems.com/2009/09/end-of-days/
 
 <!-- wp:paragraph -->
 

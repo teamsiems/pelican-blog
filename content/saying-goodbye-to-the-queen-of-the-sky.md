@@ -5,6 +5,7 @@ Category: Economics, History
 Tags: airlines, Boeing
 Slug: saying-goodbye-to-the-queen-of-the-sky
 Status: published
+Wp-url: https://teamsiems.com/2022/12/saying-goodbye-to-the-queen-of-the-sky/
 
 <!-- wp:paragraph -->
 

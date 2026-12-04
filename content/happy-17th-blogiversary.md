@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: happy-17th-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2022/02/happy-17th-blogiversary/
 
 <!-- wp:paragraph -->
 

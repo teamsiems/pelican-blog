@@ -5,6 +5,7 @@ Category: Personal
 Tags: aunt, dad, mom, siems
 Slug: siems-obituaries
 Status: published
+Wp-url: https://teamsiems.com/2010/07/siems-obituaries/
 
 I don't mean to be morbid, but I wanted to keep these online as part of my memories. Werner and Dianne were my dad and mom. Ruth was Werner's sister, my aunt.
 

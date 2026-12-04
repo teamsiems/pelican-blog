@@ -5,6 +5,7 @@ Category: Economics, Personal
 Tags: cigarette, insurance, smoking, tax
 Slug: smokers-hit-with-fees-on-health-insurance
 Status: published
+Wp-url: https://teamsiems.com/2010/10/smokers-hit-with-fees-on-health-insurance/
 
 > A survey done by Hewitt Associates reveals that the trend is growing. Nearly half of 600 large U.S. employers around the country either do, or plan to penalize employees who engage in unhealthy behavior.
 >

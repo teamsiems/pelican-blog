@@ -5,6 +5,7 @@ Category: Europe, History, Politics
 Tags: royal
 Slug: queen-elizabeth-ii-has-died
 Status: published
+Wp-url: https://teamsiems.com/2022/09/queen-elizabeth-ii-has-died/
 
 <!-- wp:paragraph -->
 

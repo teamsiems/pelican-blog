@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, primary
 Slug: the-2012-primary-and-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2012/05/the-2012-primary-and-election-in-texas/
 
 ## Primary and Election
 

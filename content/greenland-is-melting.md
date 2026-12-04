@@ -5,6 +5,7 @@ Category: Environment
 Tags: climate, glaciers
 Slug: greenland-is-melting
 Status: published
+Wp-url: https://teamsiems.com/2019/08/greenland-is-melting/
 
 <!-- wp:paragraph -->
 

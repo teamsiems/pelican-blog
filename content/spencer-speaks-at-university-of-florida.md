@@ -5,6 +5,7 @@ Category: Odd, Politics
 Tags: alt-right
 Slug: spencer-speaks-at-university-of-florida
 Status: published
+Wp-url: https://teamsiems.com/2017/10/spencer-speaks-at-university-of-florida/
 
 Full disclosure, I graduated from the University of Florida in 1995.
 

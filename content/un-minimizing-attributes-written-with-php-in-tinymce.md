@@ -5,6 +5,7 @@ Category: Technology
 Tags: Cascade, code, php, tinymce
 Slug: un-minimizing-attributes-written-with-php-in-tinymce
 Status: published
+Wp-url: https://teamsiems.com/2011/08/un-minimizing-attributes-written-with-php-in-tinymce/
 
 I think this is a "feature" of HH implementation of TinyMCE, but I noticed that the editor would "correct" my attributes when I wrote them properly in an PHP echo statement.
 

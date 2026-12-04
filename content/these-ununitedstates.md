@@ -4,6 +4,7 @@ Author: chris
 Category: Personal
 Slug: these-ununitedstates
 Status: published
+Wp-url: https://teamsiems.com/2022/07/these-ununitedstates/
 
 <!-- wp:paragraph -->
 

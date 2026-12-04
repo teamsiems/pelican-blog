@@ -5,6 +5,7 @@ Category: Europe
 Tags: vacation
 Slug: decide-to-go-to-europe-and-start-planning
 Status: published
+Wp-url: https://teamsiems.com/2008/06/decide-to-go-to-europe-and-start-planning/
 
 This trip came together in a hurry. I made a conscious decision to go to Europe around the first of June. So then reality set in and I thought of all the things I had to do to prepare. It's not like you can walk into an airport these days and say - I'd like to take the next flight to Europe - you have to get ready well in advance. First, I had to get a new passport because my old one was 25 years old. "Great!" I thought, "this is going to be like pulling teeth after 9/11."
 

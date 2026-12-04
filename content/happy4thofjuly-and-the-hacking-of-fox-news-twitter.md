@@ -5,6 +5,7 @@ Category: Social Media, Technology
 Tags: FOX
 Slug: happy4thofjuly-and-the-hacking-of-fox-news-twitter
 Status: published
+Wp-url: https://teamsiems.com/2011/07/happy4thofjuly-and-the-hacking-of-fox-news-twitter/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_300,h_106,c_scale/v1585984291/fox-twitter-hacked/fox-twitter-hacked.png?_i=AA" title="fox-twitter-hacked" class="size-medium wp-image-3132 alignleft" width="300" height="106" />](http://teamsiems.com/wp-content/uploads/2011/07/fox-twitter-hacked.png)Happy July 4th. I woke up and checked Twitter and what's the first thing I see? [A tweet](http://twitter.com/#!/ijohnpederson/statuses/87877454814912512) from someone I trust:
 

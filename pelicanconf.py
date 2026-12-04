@@ -57,4 +57,23 @@ MARKDOWN = {
 }
 
 # Added by chris
-DISPLAY_PAGES_ON_MENU = True
+DISPLAY_PAGES_ON_MENU = False
+
+# Menu items for the site navigation
+MENUITEMS = [
+    ('Portfolio', '/portfolio.html'),
+    ('Profile', '/profile.html'),
+    ('Projects', '/projects.html'),
+    ('Blog', '/blog/'),
+]
+
+# Blog articles
+ARTICLE_URL = "blog/{slug}.html"
+ARTICLE_SAVE_AS = "blog/{slug}.html"
+
+# Static pages
+PAGE_URL = "{slug}.html"
+PAGE_SAVE_AS = "{slug}.html"
+
+# Blog listing (instead of the root index.html)
+INDEX_SAVE_AS = "blog/index.html"

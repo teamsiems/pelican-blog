@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: guns
 Slug: texans-will-soon-carry-guns-during-disasters
 Status: published
+Wp-url: https://teamsiems.com/2019/05/texans-will-soon-carry-guns-during-disasters/
 
 <!-- wp:paragraph -->
 

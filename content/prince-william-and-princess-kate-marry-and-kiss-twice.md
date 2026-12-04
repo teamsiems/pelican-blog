@@ -5,6 +5,7 @@ Category: Odd
 Tags: Kate, royal, wedding, William
 Slug: prince-william-and-princess-kate-marry-and-kiss-twice
 Status: published
+Wp-url: https://teamsiems.com/2011/04/prince-william-and-princess-kate-marry-and-kiss-twice/
 
 <p>
 

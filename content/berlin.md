@@ -5,6 +5,7 @@ Category: Europe
 Tags: Berlin, Germany
 Slug: berlin
 Status: published
+Wp-url: https://teamsiems.com/2008/07/berlin/
 
 Weather in Berlin was berely cooperating, but I was able to get a few photos.
 

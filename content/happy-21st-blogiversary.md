@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: happy-21st-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2026/02/happy-21st-blogiversary/
 
 <!-- wp:paragraph -->
 

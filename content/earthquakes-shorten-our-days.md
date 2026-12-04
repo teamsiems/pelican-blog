@@ -5,6 +5,7 @@ Category: Environment, Odd
 Tags: earthquake, NASA
 Slug: earthquakes-shorten-our-days
 Status: published
+Wp-url: https://teamsiems.com/2010/03/earthquakes-shorten-our-days/
 
 Wow. I never realized that this happened.
 

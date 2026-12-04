@@ -5,6 +5,7 @@ Category: Education
 Tags: cms, heweb09, tnt1
 Slug: using-wordpress-mu-as-a-web-content-management-system
 Status: published
+Wp-url: https://teamsiems.com/2009/10/using-wordpress-mu-as-a-web-content-management-system/
 
 Sarah Barnes  
 Web Developer, West Virginia University

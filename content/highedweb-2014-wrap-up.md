@@ -5,6 +5,7 @@ Category: Education, Personal
 Tags: heweb14
 Slug: highedweb-2014-wrap-up
 Status: published
+Wp-url: https://teamsiems.com/2014/10/highedweb-2014-wrap-up/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585940946/Portland-Old-Town-Sign/Portland-Old-Town-Sign.png?_i=AA" class="alignleft size-thumbnail wp-image-4185" width="150" height="150" alt="Portland-Old-Town-Sign" />](http://teamsiems.com/wp-content/uploads/2014/10/Portland-Old-Town-Sign.png) It's been 3 years since [my last High Ed Web conference](http://teamsiems.com/2011/10/highedweb-2011-wrap-up/), and a lot has changed. This year I attended the 3 events - Welcome Reception: Punch Bowl Social, HighEdWeb AfterDark: Porto Terra, HighEdWeb Big Social Event: World Forestry Center - but I didn't stay long at any of them. I had more face time with Texas A&M employees this year. I was also producing a vlog everyday in October. After the conference Barbie flew in to Portland, and we took a 3 night vacation around northwest Oregon.
 

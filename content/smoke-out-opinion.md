@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: cigarette, smoking
 Slug: smoke-out-opinion
 Status: published
+Wp-url: https://teamsiems.com/2007/06/smoke-out-opinion/
 
 Now that the regular session is done here's a juicy, hot-button topic that could make or break a congressman's</span> campaign.
 

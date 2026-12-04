@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: tropical-storm-isaac
 Status: published
+Wp-url: https://teamsiems.com/2012/08/tropical-storm-isaac/
 
 <p>
 

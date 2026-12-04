@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, flickr, ribs, St. Louis
 Slug: memorial-day-ribs-the-tradition-continues
 Status: published
+Wp-url: https://teamsiems.com/2012/05/memorial-day-ribs-the-tradition-continues/
 
 <!-- wp:paragraph -->
 

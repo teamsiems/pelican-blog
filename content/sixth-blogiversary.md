@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: sixth-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2011/02/sixth-blogiversary/
 
 Happy 6th Blogiversary! I defined [teamsiems zeitgeist](http://teamsiems.com/2005/02/teamsiems-zeitgeist-defined/) in my first post.
 

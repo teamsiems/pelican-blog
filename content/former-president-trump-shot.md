@@ -5,6 +5,7 @@ Category: Politics
 Tags: shooting, Trump
 Slug: former-president-trump-shot
 Status: published
+Wp-url: https://teamsiems.com/2024/07/former-president-trump-shot/
 
 <!-- wp:paragraph -->
 

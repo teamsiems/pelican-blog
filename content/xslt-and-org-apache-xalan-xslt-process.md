@@ -5,6 +5,7 @@ Category: Personal
 Tags: java, xalan, xslt
 Slug: xslt-and-org-apache-xalan-xslt-process
 Status: published
+Wp-url: https://teamsiems.com/2009/07/xslt-and-org-apache-xalan-xslt-process/
 
 <!-- wp:paragraph -->
 

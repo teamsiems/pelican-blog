@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: happy-19th-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2024/02/happy-19th-blogiversary/
 
 <!-- wp:paragraph -->
 

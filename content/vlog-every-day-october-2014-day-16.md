@@ -5,6 +5,7 @@ Category: Personal
 Tags: vedo14, vlogtober, youtube
 Slug: vlog-every-day-october-2014-day-16
 Status: published
+Wp-url: https://teamsiems.com/2014/10/vlog-every-day-october-2014-day-16/
 
 https://www.youtube.com/watch?v=JWZxrIUut3A
 

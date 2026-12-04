@@ -5,6 +5,7 @@ Category: Politics
 Tags: Obama
 Slug: ap-impact-campaigns-take-cash-seek-details-later
 Status: published
+Wp-url: https://teamsiems.com/2008/08/ap-impact-campaigns-take-cash-seek-details-later/
 
 WASHINGTON -- Neither Barack Obama nor John McCain has consistently followed the government's instructions for keeping prohibited foreign money out of their presidential campaigns, and some of that banned money has slipped into Obama's campaign.
 

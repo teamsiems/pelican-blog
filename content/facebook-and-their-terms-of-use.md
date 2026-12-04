@@ -5,6 +5,7 @@ Category: Social Media
 Tags: facebook
 Slug: facebook-and-their-terms-of-use
 Status: published
+Wp-url: https://teamsiems.com/2009/02/facebook-and-their-terms-of-use/
 
 <div class="post-body">
 

@@ -5,6 +5,7 @@ Category: Economics, Politics
 Tags: brexit
 Slug: brexit-schmexit
 Status: published
+Wp-url: https://teamsiems.com/2020/01/brexit-schmexit/
 
 <!-- wp:paragraph -->
 

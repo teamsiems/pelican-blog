@@ -5,6 +5,7 @@ Category: Politics
 Tags: Edwards, election, Flores
 Slug: bill-flores-holds-double-digit-lead-over-chet-edwards
 Status: published
+Wp-url: https://teamsiems.com/2010/10/bill-flores-holds-double-digit-lead-over-chet-edwards/
 
 [A poll](http://thehill.com/house-polls/thehill-poll-week-4/125977-district-by-district-texas) conducted by the Penn Schoen Berland firm for The Hill newspaper out of Washington shows Republican Bill Flores holds a 12-point lead over incumbent Democrat Chet Edwards in the race to represent the 17th District of Texas in the U.S. House of Representatives. Polls done for the publication show potentially huge gains for the Republican Party come next Tuesday's election. Source: KBTX.com [Poll: Flores Holds Double Digit Lead Over Edwards](http://www.kbtx.com/home/headlines/Poll_Flores_Holds_Double_Digit_Lead_Over_Edwards_105857318.html).
 

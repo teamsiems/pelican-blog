@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, oven baked, ribs, spare ribs
 Slug: memorial-day-ribs-2014
 Status: published
+Wp-url: https://teamsiems.com/2014/05/memorial-day-ribs-2014/
 
 <!-- wp:paragraph -->
 

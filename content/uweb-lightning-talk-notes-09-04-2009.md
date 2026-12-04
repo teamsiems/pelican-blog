@@ -5,6 +5,7 @@ Category: Education
 Tags: svg, tamu, ui, ux, wordpress
 Slug: uweb-lightning-talk-notes-09-04-2009
 Status: published
+Wp-url: https://teamsiems.com/2009/09/uweb-lightning-talk-notes-09-04-2009/
 
 What little I wrote down is here. There is a couple good links.
 

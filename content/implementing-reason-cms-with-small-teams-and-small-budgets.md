@@ -5,6 +5,7 @@ Category: Education
 Tags: aps3, cms, heweb09
 Slug: implementing-reason-cms-with-small-teams-and-small-budgets
 Status: published
+Wp-url: https://teamsiems.com/2009/10/implementing-reason-cms-with-small-teams-and-small-budgets/
 
 Nathan White  
 Web Application Developer, Carleton College

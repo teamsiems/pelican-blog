@@ -5,6 +5,7 @@ Category: Personal
 Tags: earthquakes, fracking, oil
 Slug: texas-earthquakes
 Status: published
+Wp-url: https://teamsiems.com/2015/05/texas-earthquakes/
 
 Have you heard? We have earthquakes in Texas. The USGS thinks its because of oil drilling technique know as fracking. The oil and gas companies are silent about the earthquakes. This is a growing problem. It'll will take several deaths and property damage before it goes to court.
 

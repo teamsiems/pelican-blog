@@ -5,6 +5,7 @@ Category: Personal, Social Media, Technology
 Tags: #MBteamS, dallas, Super Bowl, twitter
 Slug: mercedes-benz-tweet-race-to-super-bowl-xlv-with-mbteams
 Status: published
+Wp-url: https://teamsiems.com/2011/01/mercedes-benz-tweet-race-to-super-bowl-xlv-with-mbteams/
 
 **Guide to \#MBteamS Victory**  
 Full text available at <http://mbteams.com/participate/>

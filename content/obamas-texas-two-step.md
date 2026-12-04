@@ -5,6 +5,7 @@ Category: Politics
 Tags: Obama
 Slug: obamas-texas-two-step
 Status: published
+Wp-url: https://teamsiems.com/2008/02/obamas-texas-two-step/
 
 A man, a plan, Texas. He's reaching out in a big way.
 

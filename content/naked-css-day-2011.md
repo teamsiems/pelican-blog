@@ -5,6 +5,7 @@ Category: Technology
 Tags: CSS, naked
 Slug: naked-css-day-2011
 Status: published
+Wp-url: https://teamsiems.com/2011/04/naked-css-day-2011/
 
 Show off your \<body\> on April 9, 2011. This year they're calling it [Naked CSS Day](http://naked.threepixeldrift.com/) and there's more plugins, tools, and code than ever before to help web designers strip their sites of CSS - down to bare HTML.
 

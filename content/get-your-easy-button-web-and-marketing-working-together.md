@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, marketing, tnt6
 Slug: get-your-easy-button-web-and-marketing-working-together
 Status: published
+Wp-url: https://teamsiems.com/2009/10/get-your-easy-button-web-and-marketing-working-together/
 
 Kevin Lavelle  
 Coordinator of Web Services, Xavier University

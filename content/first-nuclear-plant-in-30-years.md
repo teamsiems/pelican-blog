@@ -5,6 +5,7 @@ Category: Personal
 Tags: nuclear power
 Slug: first-nuclear-plant-in-30-years
 Status: published
+Wp-url: https://teamsiems.com/2010/02/first-nuclear-plant-in-30-years/
 
 This is great news. I'm glad we finally got a power plant. I've been out of the nuclear game for 12 years, but I have always wanted more nuclear power in the United States.
 

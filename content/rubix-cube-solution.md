@@ -5,6 +5,7 @@ Category: Personal
 Tags: cube, rubix
 Slug: rubix-cube-solution
 Status: published
+Wp-url: https://teamsiems.com/2011/04/rubix-cube-solution/
 
 <!-- wp:paragraph -->
 

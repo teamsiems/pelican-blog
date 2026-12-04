@@ -5,6 +5,7 @@ Category: Europe
 Tags: vacation
 Slug: now-what
 Status: published
+Wp-url: https://teamsiems.com/2008/07/now-what/
 
 So I got my airplane ticket and my EuRail ticket and made a couple reservations at hotels in Amsterdam and Munich...now what.
 

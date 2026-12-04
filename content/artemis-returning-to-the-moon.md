@@ -5,6 +5,7 @@ Category: Science, Technology
 Tags: space
 Slug: artemis-returning-to-the-moon
 Status: published
+Wp-url: https://teamsiems.com/2026/04/artemis-returning-to-the-moon/
 
 <!-- wp:paragraph -->
 

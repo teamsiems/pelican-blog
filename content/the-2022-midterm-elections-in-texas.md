@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, Texas
 Slug: the-2022-midterm-elections-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2022/10/the-2022-midterm-elections-in-texas/
 
 <!-- wp:paragraph -->
 

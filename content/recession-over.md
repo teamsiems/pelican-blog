@@ -4,6 +4,7 @@ Author: chris
 Category: Politics
 Slug: recession-over
 Status: published
+Wp-url: https://teamsiems.com/2009/08/recession-over/
 
 Don't you just hate it when you see something on morning news and it hasn't made it to their website. This morning The Early Show said recession over - sortof - but I can't find the story anywhere. Everyone else (pessimistic bloggers) is keeping it in perspective. The [Daily Finance Blog](http://www.dailyfinance.com/2009/07/26/is-the-recession-over/) and [Newsweek's letters to editor](http://www.newsweek.com/id/209933) are not declaring the recession over. [President Obama doesn't want us to get too excited yet](http://www.reuters.com/article/topNews/idUSTRE5700R620090801) probably because he wants to see how much he can raise taxes without collapsing the fragile economy.
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: war
 Slug: war-what-is-it-good-for
 Status: published
+Wp-url: https://teamsiems.com/2011/08/war-what-is-it-good-for/
 
 OK [enough is enough](http://www.youtube.com/watch?v=bX7V6FAoTLc)! An acquaintance from high school wrote this on his Facebook. (Obviously he's in the military.)
 

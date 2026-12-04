@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, primary
 Slug: the-2026-primary-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2026/02/the-2026-primary-election-in-texas/
 
 <!-- wp:paragraph -->
 

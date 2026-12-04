@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: freedom, NDAA, Obama, S.1867, senate
 Slug: national-defense-authorization-act-ndaa-s-1867
 Status: published
+Wp-url: https://teamsiems.com/2011/12/national-defense-authorization-act-ndaa-s-1867/
 
 Like [SOPA](http://teamsiems.com/2011/11/stop-sopa-and-the-protect-ip-act/), people are going nuts over what they think this bill means to their freedoms - or loss of freedoms. I had to react. They think [S.1867](http://www.gpo.gov/fdsys/pkg/BILLS-112s1867es/pdf/BILLS-112s1867es.pdf) (PDF) will give the government the power to lock you away forever, without trial. I beg to differ. Read it for yourself *then* you can complain to your congressman. I've re-printed the most controversial section below, Sec. 1031, for your perusal:
 

@@ -5,6 +5,7 @@ Category: Social Media
 Tags: geolocation, sxsw10, twitter
 Slug: buzzwords-for-sxswi-2010-geolocation-check-in
 Status: published
+Wp-url: https://teamsiems.com/2010/03/buzzwords-for-sxswi-2010-geolocation-check-in/
 
 I wont be at SXSW this year, but I'll be able to find my tweeple there. Two companies, [Foursquare](http://foursquare.com/) and [Gowalla](http://gowalla.com/), plan to push geolocation at this year's [SXSW Interactive Festival](http://sxsw.com/interactive).
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: documentation, navigation, schema, theory
 Slug: web-site-navigation-schema-proof
 Status: published
+Wp-url: https://teamsiems.com/2009/07/web-site-navigation-schema-proof/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Technology
 Tags: connected, facebook, sharing, twitter
 Slug: how-to-connect-youtube-with-other-accounts
 Status: published
+Wp-url: https://teamsiems.com/2011/12/how-to-connect-youtube-with-other-accounts/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585939048/youtube-account-sharing/youtube-account-sharing.png?_i=AA" title="youtube-account-sharing" class="alignleft size-thumbnail wp-image-3455" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2011/12/youtube-account-sharing.png)With the new YouTube interface, some of the screens/options have changed.
 

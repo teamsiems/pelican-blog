@@ -5,6 +5,7 @@ Category: Politics
 Tags: budget, Texas
 Slug: extra-1-2b-found-for-texas-budget
 Status: published
+Wp-url: https://teamsiems.com/2011/05/extra-1-2b-found-for-texas-budget/
 
 No surprises - yet - but hearing that education is the highest expense is not good news for a college town.
 

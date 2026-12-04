@@ -5,6 +5,7 @@ Category: Social Media
 Tags: Kanye West, socialnomics, twitter
 Slug: twitter-in-the-news-again-and-not-in-a-good-way
 Status: published
+Wp-url: https://teamsiems.com/2009/10/twitter-in-the-news-again-and-not-in-a-good-way/
 
 Is it just me or is it a slow news day? When the top trend on Twitter is about a dispelled rumor it's time to take the day off. The top trend has been 'RIP Kanye West' for the past 24 hours. It was disputed more than 12 hours ago, but it has a life of it's own now. Worst of all it (the Twitter trending topic) made national news.
 

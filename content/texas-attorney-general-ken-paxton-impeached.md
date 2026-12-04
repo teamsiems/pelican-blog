@@ -5,6 +5,7 @@ Category: Politics
 Tags: Paxton
 Slug: texas-attorney-general-ken-paxton-impeached
 Status: published
+Wp-url: https://teamsiems.com/2023/09/texas-attorney-general-ken-paxton-impeached/
 
 <!-- wp:paragraph -->
 

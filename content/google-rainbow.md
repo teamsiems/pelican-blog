@@ -5,6 +5,7 @@ Category: Personal
 Tags: Google, new york
 Slug: google-rainbow
 Status: published
+Wp-url: https://teamsiems.com/2009/07/google-rainbow/
 
 <p>
 

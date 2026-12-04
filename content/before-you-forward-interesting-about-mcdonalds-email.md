@@ -5,6 +5,7 @@ Category: Personal
 Tags: chain letter, David Forrest, email, Forrest, spam, warning
 Slug: before-you-forward-interesting-about-mcdonalds-email
 Status: published
+Wp-url: https://teamsiems.com/2009/08/before-you-forward-interesting-about-mcdonalds-email/
 
 It might take a while, but chain letters eventually touch enough people. It's been a while since I was fooled by one, but this one got me - for about an hour. Before you boycott Mc Donald's read this.
 

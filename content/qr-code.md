@@ -5,6 +5,7 @@ Category: Odd, Technology
 Tags: meme
 Slug: qr-code
 Status: published
+Wp-url: https://teamsiems.com/2023/04/qr-code/
 
 <!-- wp:paragraph -->
 

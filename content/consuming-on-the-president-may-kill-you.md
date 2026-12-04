@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: Obama, plate
 Slug: consuming-on-the-president-may-kill-you
 Status: published
+Wp-url: https://teamsiems.com/2009/01/consuming-on-the-president-may-kill-you/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/01/obama-plate-7407091-150x150.gif" title="obama-plate" class="alignleft size-thumbnail wp-image-2036" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/01/obama-plate-7407091.gif)Capitalizing off of the presidency is nothing new, but read the fine print.  
 "Made in China" and "Don't eat off plate" WTF?  

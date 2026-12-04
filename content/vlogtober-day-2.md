@@ -5,6 +5,7 @@ Category: Personal
 Tags: su_youtube, vedo14, vlogtober
 Slug: vlogtober-day-2
 Status: published
+Wp-url: https://teamsiems.com/2014/10/vlogtober-day-2/
 
 \[su_youtube url="https://www.youtube.com/watch?v=py8zpy72jUY" responsive="yes"\]
 

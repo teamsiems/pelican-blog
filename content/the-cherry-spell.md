@@ -5,6 +5,7 @@ Category: Personal
 Tags: AI
 Slug: the-cherry-spell
 Status: published
+Wp-url: https://teamsiems.com/2026/10/the-cherry-spell/
 
 <!-- wp:paragraph -->
 

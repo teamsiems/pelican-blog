@@ -5,6 +5,7 @@ Category: Food, Personal
 Tags: bcstx, Italian, restaurant
 Slug: luigis-not-so-much
 Status: published
+Wp-url: https://teamsiems.com/2011/04/luigis-not-so-much/
 
 Here is the review I posted on <a href="http://opentable.com/" target="_blank">OpenTable.com</a> about <a href="http://luigispatioristorante.com/" target="_blank">Luigi's Patio Ristorante</a>:
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: CHL, concealed carry
 Slug: texas-bills-related-to-concealed-carry
 Status: published
+Wp-url: https://teamsiems.com/2015/01/texas-bills-related-to-concealed-carry/
 
 There are currently [~~29~~ 34 bills filed for consideration](http://www.legis.state.tx.us/Reports/Report.aspx?ID=subject&LegSess=84R&code=S0241) in the Texas House and Senate. Let's see how this year plays out.
 

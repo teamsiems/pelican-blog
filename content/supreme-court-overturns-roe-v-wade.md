@@ -5,6 +5,7 @@ Category: Politics, Religion
 Tags: abortion, Supreme Court
 Slug: supreme-court-overturns-roe-v-wade
 Status: published
+Wp-url: https://teamsiems.com/2022/06/supreme-court-overturns-roe-v-wade/
 
 <!-- wp:paragraph -->
 

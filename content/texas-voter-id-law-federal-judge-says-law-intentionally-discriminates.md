@@ -5,6 +5,7 @@ Category: Politics
 Tags: votes
 Slug: texas-voter-id-law-federal-judge-says-law-intentionally-discriminates
 Status: published
+Wp-url: https://teamsiems.com/2017/04/texas-voter-id-law-federal-judge-says-law-intentionally-discriminates/
 
 Remember, this fight is far from over:
 

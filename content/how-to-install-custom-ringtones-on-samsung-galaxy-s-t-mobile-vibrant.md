@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: galaxy, heweb10, samsung, SGH-T959, t-mobile, vibrant
 Slug: how-to-install-custom-ringtones-on-samsung-galaxy-s-t-mobile-vibrant
 Status: published
+Wp-url: https://teamsiems.com/2010/10/how-to-install-custom-ringtones-on-samsung-galaxy-s-t-mobile-vibrant/
 
 If you have a T-Mobile Vibrant you can add your own MP3 ringtones to your phone using these simple steps.
 

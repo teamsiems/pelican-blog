@@ -5,6 +5,7 @@ Category: Economics, Technology
 Tags: Microsoft, security
 Slug: the-day-computers-stopped
 Status: published
+Wp-url: https://teamsiems.com/2024/07/the-day-computers-stopped/
 
 <!-- wp:paragraph -->
 

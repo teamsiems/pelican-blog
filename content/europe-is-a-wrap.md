@@ -5,6 +5,7 @@ Category: Europe
 Tags: Frankfort
 Slug: europe-is-a-wrap
 Status: published
+Wp-url: https://teamsiems.com/2008/07/europe-is-a-wrap/
 
 From Frankfurt I go back to Amsterdam and back home. I'm at an Internet cafe for the last time.
 

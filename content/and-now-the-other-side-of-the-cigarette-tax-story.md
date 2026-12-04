@@ -5,6 +5,7 @@ Category: Politics
 Tags: cigarette, tax
 Slug: and-now-the-other-side-of-the-cigarette-tax-story
 Status: published
+Wp-url: https://teamsiems.com/2007/08/and-now-the-other-side-of-the-cigarette-tax-story/
 
 ## Family income rule costs some Texans insurance coverage
 

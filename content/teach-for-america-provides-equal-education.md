@@ -5,6 +5,7 @@ Category: Education, Politics
 Tags: tamu
 Slug: teach-for-america-provides-equal-education
 Status: published
+Wp-url: https://teamsiems.com/2008/10/teach-for-america-provides-equal-education/
 
 Here is the noble idea...
 

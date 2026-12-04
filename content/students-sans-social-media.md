@@ -5,6 +5,7 @@ Category: Education, Social Media
 Tags: addiction, college, students
 Slug: students-sans-social-media
 Status: published
+Wp-url: https://teamsiems.com/2010/05/students-sans-social-media/
 
 > According to a new ICMPA study, most college students  are not just unwilling, but functionally unable to be without their media links to the world. Source: [A Day Without Media](http://withoutmedia.wordpress.com/) \| http://withoutmedia.wordpress.com.
 

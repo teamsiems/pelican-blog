@@ -5,6 +5,7 @@ Category: Social Media
 Tags: Ashton Kutcher, Oprah, twitter
 Slug: are-oprah-ashton-kutcher-taking-the-geek-out-of-twitter
 Status: published
+Wp-url: https://teamsiems.com/2009/04/are-oprah-ashton-kutcher-taking-the-geek-out-of-twitter/
 
 For those that where under the proverbial rock:
 

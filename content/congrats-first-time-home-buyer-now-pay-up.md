@@ -4,6 +4,7 @@ Author: chris
 Category: Personal
 Slug: congrats-first-time-home-buyer-now-pay-up
 Status: published
+Wp-url: https://teamsiems.com/2009/07/congrats-first-time-home-buyer-now-pay-up/
 
 It was bound to happen. One of the ripple effects of a recession coupled with higher minimum wages are tax hikes. Even though \$0.13 isn't terrible, we will feel it come January 2010 and beyond. Source: <http://www.theeagle.com/schools/Bryan-trustees-grapple-with--2-4-million-shortfall>
 

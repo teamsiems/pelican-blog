@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: life-v-art
 Status: published
+Wp-url: https://teamsiems.com/2006/01/life-v-art/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/andrea_yates1-150x150.jpg" title="andrea_yates" class="alignleft size-thumbnail wp-image-1814" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/andrea_yates1.jpg)[CNN.com - Yates: Not guilty by reason of insanity - Jan 9, 2006](http://www.cnn.com/2006/LAW/01/09/andrea.yeates.ap/index.html?section=cnn_topstories).
 

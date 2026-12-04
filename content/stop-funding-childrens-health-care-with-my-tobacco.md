@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: CHIP, cigarette, tax
 Slug: stop-funding-childrens-health-care-with-my-tobacco
 Status: published
+Wp-url: https://teamsiems.com/2009/01/stop-funding-childrens-health-care-with-my-tobacco/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/01/fet-7844201-150x150.gif" title="fet-784420[1]" class="alignleft size-thumbnail wp-image-2038" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/01/fet-7844201.gif)Congress is at it again. They want to increase the <span id="SPELLING_ERROR_0" class="blsp-spelling-error">FET</span> on tobacco. Go to Stop the <span id="SPELLING_ERROR_1" class="blsp-spelling-error">FET</span> increase.com and send a letter to your representatives:
 

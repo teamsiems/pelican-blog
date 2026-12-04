@@ -5,6 +5,7 @@ Category: Politics
 Tags: election
 Slug: the-2025-general-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2025/10/the-2025-general-election-in-texas/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: white castle
 Slug: worst-lunch-ever
 Status: published
+Wp-url: https://teamsiems.com/2011/01/worst-lunch-ever/
 
 Did you ever have one of those days when nothing went right? Maybe the stars were misaligned or something, but I just had the worst lunch ever.
 

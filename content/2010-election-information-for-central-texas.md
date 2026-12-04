@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, Texas
 Slug: 2010-election-information-for-central-texas
 Status: published
+Wp-url: https://teamsiems.com/2010/02/2010-election-information-for-central-texas/
 
 Since today, February 15, is the start of early voting in the Texas Primary, I thought I would list the candidates so I know who is running and who to vote for. The following is the most current information I could find as of January 30, 2010.
 

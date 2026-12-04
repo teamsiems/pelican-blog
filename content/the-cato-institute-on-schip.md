@@ -5,6 +5,7 @@ Category: Politics
 Tags: CHIP
 Slug: the-cato-institute-on-schip
 Status: published
+Wp-url: https://teamsiems.com/2007/10/the-cato-institute-on-schip/
 
 ### [Cato Scholar Comments on the Revised SCHIP Plan](http://www.cato.org/homepage_item.php?id=704)
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: Abbott, blm, riots, tamu, Trump
 Slug: all-the-makings-of-a-shitstorm
 Status: published
+Wp-url: https://teamsiems.com/2020/06/all-the-makings-of-a-shitstorm/
 
 <!-- wp:paragraph -->
 

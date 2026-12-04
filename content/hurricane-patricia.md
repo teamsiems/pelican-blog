@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-patricia
 Status: published
+Wp-url: https://teamsiems.com/2015/10/hurricane-patricia/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2015/10/wpid-151023060912-hurricane-patricia-friday-530-a-m-satellite-image-exlarge-169.jpg" class="aligncenter" width="780" height="438" alt="Hurricane Patrica" />](http://teamsiems.com/wp-content/uploads/2015/10/wpid-151023060912-hurricane-patricia-friday-530-a-m-satellite-image-exlarge-169.jpg)
 

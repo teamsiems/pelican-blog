@@ -5,6 +5,7 @@ Category: Personal, Social Media
 Tags: twitter, Twitterversary
 Slug: birth-certificate-for-teamsiems
 Status: published
+Wp-url: https://teamsiems.com/2011/10/birth-certificate-for-teamsiems/
 
 It's my [3rd Twitterversary](http://twitter.com/#!/teamsiems/status/964384591). Now they have <a href="http://twbirthday.com/teamsiems/" target="_blank" rel="noopener noreferrer">TwBirthday</a> Birth Certificates:
 

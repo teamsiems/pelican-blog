@@ -5,6 +5,7 @@ Category: Environment
 Tags: drought, summer, Texas
 Slug: texas-drought-worsens
 Status: published
+Wp-url: https://teamsiems.com/2009/07/texas-drought-worsens/
 
 How bad is it? With triple-digit temperatures for the past 45+ days and only a trace of rain in the same time period, it feels like we are baking in the Texas heat. But, when we step back and look at historical drought percentages, it doesn't appear all that bad. It's not as bad as 2006-2007.
 

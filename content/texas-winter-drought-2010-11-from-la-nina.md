@@ -5,6 +5,7 @@ Category: Environment
 Tags: drought, Texas, winter
 Slug: texas-winter-drought-2010-11-from-la-nina
 Status: published
+Wp-url: https://teamsiems.com/2010/12/texas-winter-drought-2010-11-from-la-nina/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/12/tx_dm-150x150.png" title="Texas Drought Monitor" class="alignleft size-thumbnail wp-image-2652" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/12/tx_dm.png)Back in [July of 2009](http://teamsiems.com/2009/07/texas-drought-worsens/) I wrote about how one of the worst droughts in Texas was worsening.
 

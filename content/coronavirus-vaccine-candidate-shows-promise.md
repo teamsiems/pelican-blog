@@ -5,6 +5,7 @@ Category: Health
 Tags: covid, disease, pandemic
 Slug: coronavirus-vaccine-candidate-shows-promise
 Status: published
+Wp-url: https://teamsiems.com/2020/05/coronavirus-vaccine-candidate-shows-promise/
 
 <!-- wp:paragraph -->
 

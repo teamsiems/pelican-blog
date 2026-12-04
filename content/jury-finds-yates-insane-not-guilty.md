@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: jury-finds-yates-insane-not-guilty
 Status: published
+Wp-url: https://teamsiems.com/2006/07/jury-finds-yates-insane-not-guilty/
 
 From three seperate articles in the [Houston Chronicle](http://www.chron.com/):  
 <span style="font-size: 85%;">(Copyright 2006 Houston Chronicle)</span>

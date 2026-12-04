@@ -5,6 +5,7 @@ Category: Social Media
 Tags: Social Media, socialnomics
 Slug: newspaper-circulation-drop-accelerates
 Status: published
+Wp-url: https://teamsiems.com/2009/10/newspaper-circulation-drop-accelerates/
 
 > It's the largest drop recorded so far during the past decade's steady decline in paid readership â€” a span that has coincided with an explosion of online news sources that don't charge readers for access. Many newspapers also have been reducing delivery to far-flung locales and increasing prices to get more money out of their remaining sales. Source: [Newspaper circulation drop accelerates April-Sept - Yahoo! News](http://news.yahoo.com/s/ap/20091026/ap_on_bi_ge/us_newspaper_circulation).
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: CCW, CHL, guns
 Slug: ten-commandments-of-concealed-carry
 Status: published
+Wp-url: https://teamsiems.com/2014/10/ten-commandments-of-concealed-carry/
 
 This is a republication of the article by Massad Ayoob found at [tactical-life.com](http://www.tactical-life.com/tactics/10-commandments-of-concealed-carry/)
 

@@ -5,6 +5,7 @@ Category: Environment
 Tags: drought, fires, heat, Texas
 Slug: texas-faces-worst-dry-spell-since-1895
 Status: published
+Wp-url: https://teamsiems.com/2011/09/texas-faces-worst-dry-spell-since-1895/
 
 <p>
 

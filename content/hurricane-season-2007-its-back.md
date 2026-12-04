@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-season-2007-its-back
 Status: published
+Wp-url: https://teamsiems.com/2007/08/hurricane-season-2007-its-back/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/TS-Erin-20070816-7666051-150x120.jpg" title="TS-Erin-20070816" class="alignleft size-thumbnail wp-image-1726" width="150" height="120" />](http://teamsiems.com/wp-content/uploads/2010/04/TS-Erin-20070816-7666051.jpg)Not quite in full force yet, but there's activity on the radar. Tropical Storm Erin, now a tropical depression, is the first to sweep into the Lonestar state. She arrived 5:00 AM CDT this morning and by 7:00 AM she was downgraded.
 

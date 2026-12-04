@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes
 Slug: the-2026-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2026/04/the-2026-hurricane-season/
 
 <!-- wp:paragraph {"anchor":"topofpage"} -->
 

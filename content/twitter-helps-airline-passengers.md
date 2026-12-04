@@ -5,6 +5,7 @@ Category: Social Media, Technology
 Tags: airlines, twitter
 Slug: twitter-helps-airline-passengers
 Status: published
+Wp-url: https://teamsiems.com/2011/06/twitter-helps-airline-passengers/
 
 Airlines are quickly learning that social media tools, particularly Twitter, can act as an excellent customer service channel. Source: [Twitter is handy tool for airline passengers - CNN.com](http://www.cnn.com/2011/TRAVEL/06/27/airlines.twitter.service/index.html?hpt=hp_c2).
 

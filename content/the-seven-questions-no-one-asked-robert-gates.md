@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: Gates
 Slug: the-seven-questions-no-one-asked-robert-gates
 Status: published
+Wp-url: https://teamsiems.com/2006/12/the-seven-questions-no-one-asked-robert-gates/
 
 <span style="font-style: italic;">Washington Dispatch: Is the Senate holding a confirmation on Bush's pick to replace Rumsfeld - or a ritual blessing?</span>
 

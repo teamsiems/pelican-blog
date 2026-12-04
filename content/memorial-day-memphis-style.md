@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, Memphis, ribs, su_youtube
 Slug: memorial-day-memphis-style
 Status: published
+Wp-url: https://teamsiems.com/2010/05/memorial-day-memphis-style/
 
 <!-- wp:paragraph -->
 

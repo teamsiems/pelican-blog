@@ -5,6 +5,7 @@ Category: Politics
 Tags: Biden, election, primary, Trump
 Slug: the-2020-primary-election-in-texas
 Status: published
+Wp-url: https://teamsiems.com/2020/02/the-2020-primary-election-in-texas/
 
 <!-- wp:paragraph -->
 

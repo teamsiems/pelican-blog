@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: seo
 Slug: teamsiems-com-tagline
 Status: published
+Wp-url: https://teamsiems.com/2010/02/teamsiems-com-tagline/
 
 I don't write about myself or this site too often, but I had a small epiphany about the tagline of teamsiems.com. Like every other story I can remember this story starts off with, "I was surfing around the web and...." I happened upon the [Google's Webmaster Tools](https://www.google.com/webmasters/tools/) website. This site lists, among other things, a ranking of your site's pages in the Google search engine. It made me realize that visitors were coming to my site for some odd topics, and furthermore the tagline was basically lying or misrepresenting the content of teamsiems.com. After that revelation I wanted to fix it and make it more search engine friendly.
 

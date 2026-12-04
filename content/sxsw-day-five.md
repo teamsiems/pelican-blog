@@ -5,6 +5,7 @@ Category: Education
 Tags: sxsw09
 Slug: sxsw-day-five
 Status: published
+Wp-url: https://teamsiems.com/2009/03/sxsw-day-five/
 
 ## Cloud Computing Defending the Undefinable
 

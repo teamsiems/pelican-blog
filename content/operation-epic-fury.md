@@ -5,6 +5,7 @@ Category: Politics
 Tags: Iran, war
 Slug: operation-epic-fury
 Status: published
+Wp-url: https://teamsiems.com/2026/03/operation-epic-fury/
 
 <!-- wp:paragraph -->
 

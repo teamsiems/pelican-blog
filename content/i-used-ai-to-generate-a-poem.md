@@ -5,6 +5,7 @@ Category: Technology
 Tags: bard, chatgpt, open ai, poetry
 Slug: i-used-ai-to-generate-a-poem
 Status: published
+Wp-url: https://teamsiems.com/2023/05/i-used-ai-to-generate-a-poem/
 
 <!-- wp:paragraph -->
 

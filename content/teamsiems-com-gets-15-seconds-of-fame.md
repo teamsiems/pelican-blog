@@ -5,6 +5,7 @@ Category: Personal
 Tags: A-Fest, dallas, Hyatt Regency, reunion
 Slug: teamsiems-com-gets-15-seconds-of-fame
 Status: published
+Wp-url: https://teamsiems.com/2009/01/teamsiems-com-gets-15-seconds-of-fame/
 
 [<img src="http://farm4.static.flickr.com/3089/2811886751_843e7daf05_m.jpg" class="alignleft" width="240" height="180" />](http://www.flickr.com/photos/teamsiems/2811886751/ "photo sharing")[Elevated](http://www.flickr.com/photos/teamsiems/2811886751/)  
 Originally uploaded by [teamsiems](http://www.flickr.com/people/teamsiems/)

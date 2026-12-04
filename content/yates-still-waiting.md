@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: yates-still-waiting
 Status: published
+Wp-url: https://teamsiems.com/2006/04/yates-still-waiting/
 
 <div style="text-align: left;">
 

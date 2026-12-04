@@ -5,6 +5,7 @@ Category: Europe
 Tags: Germany, Heidelburg
 Slug: castle-needs-work-heidelburg-in-scaffold
 Status: published
+Wp-url: https://teamsiems.com/2008/07/castle-needs-work-heidelburg-in-scaffold/
 
 Remember I left this leg up to chance. Well, France was out because of the EuRail pass restrictions so I picked one place in Germany that was (sort of) between Munich and Fankfort - Heidelburg.
 

@@ -5,6 +5,7 @@ Category: Education
 Tags: accessibility, css3, heweb11, html5, mobile, scvngr
 Slug: highedweb-2011-wrap-up
 Status: published
+Wp-url: https://teamsiems.com/2011/10/highedweb-2011-wrap-up/
 
 Every year I go to HighEdWeb I write a pre- and post-conference blog detailing what I want to see, and what I actually saw. I wrote a pre-conference blog back on October 2, 2011 - [Looking Forward to HighEdWeb 2011](http://teamsiems.com/2011/10/looking-forward-to-highedweb-2011/). Let's start with a review of last year.
 

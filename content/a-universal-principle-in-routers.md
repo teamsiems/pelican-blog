@@ -5,6 +5,7 @@ Category: Personal
 Tags: documentation, theory
 Slug: a-universal-principle-in-routers
 Status: published
+Wp-url: https://teamsiems.com/2009/07/a-universal-principle-in-routers/
 
 <!-- wp:paragraph -->
 

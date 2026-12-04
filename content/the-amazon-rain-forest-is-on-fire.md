@@ -5,6 +5,7 @@ Category: Environment
 Tags: amazon, climate
 Slug: the-amazon-rain-forest-is-on-fire
 Status: published
+Wp-url: https://teamsiems.com/2019/08/the-amazon-rain-forest-is-on-fire/
 
 <!-- wp:quote -->
 

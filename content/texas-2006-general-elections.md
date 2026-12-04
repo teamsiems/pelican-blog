@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, Texas
 Slug: texas-2006-general-elections
 Status: published
+Wp-url: https://teamsiems.com/2006/10/texas-2006-general-elections/
 
 Texas General & Special Elections  
 November 7, 2006

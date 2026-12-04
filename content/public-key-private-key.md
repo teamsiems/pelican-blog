@@ -5,6 +5,7 @@ Category: Technology
 Tags: code, dsa, keygen, reference, rsa, ssh
 Slug: public-key-private-key
 Status: published
+Wp-url: https://teamsiems.com/2013/04/public-key-private-key/
 
 If you use ssh (Secure Shell) with public/private keys, here is a quick reference. The private key stays on the computer you will connect/send from. The public key goes on the computer(s) you will connect/send to. You can think of the private and public keys as a signature of the sending computer, and they are used to validate/authenticate the sender. (Keys are also affiliated with the user account that creates them.)
 

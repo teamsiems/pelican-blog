@@ -5,6 +5,7 @@ Category: Politics, Religion
 Tags: cartoon, muslims
 Slug: how-world-war-three-almost-started-over-a-cartoon
 Status: published
+Wp-url: https://teamsiems.com/2006/02/how-world-war-three-almost-started-over-a-cartoon/
 
 Here's a story that didn't fall between the cracks - it's still going; no hidding this one in the forest.
 

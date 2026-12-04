@@ -5,6 +5,7 @@ Category: Politics
 Tags: Biden, McCain, Obama, Palin
 Slug: the-lots-have-been-cast-let-the-battle-begin
 Status: published
+Wp-url: https://teamsiems.com/2008/09/the-lots-have-been-cast-let-the-battle-begin/
 
 <!-- wp:image {"align":"left","id":6546,"sizeSlug":"thumbnail","linkDestination":"custom"} -->
 

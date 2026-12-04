@@ -5,6 +5,7 @@ Category: Technology
 Tags: apocalypse, conspiracy, Louisiana, spam, Texas
 Slug: texas-tremors-beginning-of-methane-mega-disaster
 Status: published
+Wp-url: https://teamsiems.com/2012/12/texas-tremors-beginning-of-methane-mega-disaster/
 
 Have you seen this spam email? It has circulated at least once (Typos in the last paragraph.) As wacky as it is, it is a good read.
 

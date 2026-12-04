@@ -5,6 +5,7 @@ Category: Personal
 Tags: GMC, su_youtube, Yukon
 Slug: replacing-the-instrument-panel-cluster-ipc-on-a-2005-gmc-yukon
 Status: published
+Wp-url: https://teamsiems.com/2013/08/replacing-the-instrument-panel-cluster-ipc-on-a-2005-gmc-yukon/
 
 <!-- wp:shortcode -->  
 \[su_youtube url="https://www.youtube.com/watch?v=m_1uxNSLB3A" responsive="yes"\]  

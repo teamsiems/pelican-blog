@@ -5,6 +5,7 @@ Category: Education, Technology
 Tags: heweb10, usability
 Slug: general-session-with-steve-krug-and-notes-on-dont-make-me-think
 Status: published
+Wp-url: https://teamsiems.com/2010/10/general-session-with-steve-krug-and-notes-on-dont-make-me-think/
 
 **Keynote at HighEdWeb 2010**
 

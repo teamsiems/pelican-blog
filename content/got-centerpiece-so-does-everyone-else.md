@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10, TNT10
 Slug: got-centerpiece-so-does-everyone-else
 Status: published
+Wp-url: https://teamsiems.com/2010/10/got-centerpiece-so-does-everyone-else/
 
 [TNT10](http://2010.highedweb.org/EventDetail.aspx?guid=01f845de-5661-4730-a4ea-2caa3d4efec0)
 

@@ -5,6 +5,7 @@ Category: Odd
 Tags: NASA, Nowak
 Slug: wacky-astronaut-lady-is-back
 Status: published
+Wp-url: https://teamsiems.com/2007/08/wacky-astronaut-lady-is-back/
 
 Her rival for another astronaut, Colleen Shipman, also testifies as Nowak tries to get ankle monitor removed.  
 Sarah Lundy and Walter Pacheco, Sentinel Staff Writers  

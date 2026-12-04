@@ -5,6 +5,7 @@ Category: Technology
 Tags: meme
 Slug: hi-i-like-that-youre-the-kind-of-person-who-scans-codes-on-peoples-shirts
 Status: published
+Wp-url: https://teamsiems.com/2010/12/hi-i-like-that-youre-the-kind-of-person-who-scans-codes-on-peoples-shirts/
 
 From [xkcd store](http://store.xkcd.com/products/qr-code) : QR Code Shirt
 

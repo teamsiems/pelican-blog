@@ -5,6 +5,7 @@ Category: Personal
 Tags: Bryan, events, game break, Texas
 Slug: game-break-is-a-bust
 Status: published
+Wp-url: https://teamsiems.com/2010/05/game-break-is-a-bust/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/05/game-break-busted-150x150.png" title="game-break-busted" class="alignleft size-thumbnail wp-image-2140" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/05/game-break-busted.png)Well, it looks like [Texas Game Break](http://www.facebook.com/pages/Texas-Game-Break/301738882250) is a bust. Their Facebook was last updated on March 1 and today is supposed to be the second day of the Break - and nothing.
 

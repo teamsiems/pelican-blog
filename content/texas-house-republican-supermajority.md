@@ -5,6 +5,7 @@ Category: Economics, Politics
 Tags: GOP, Peña, Ritter, Texas
 Slug: texas-house-republican-supermajority
 Status: published
+Wp-url: https://teamsiems.com/2010/12/texas-house-republican-supermajority/
 
 The Republicans will have a "supermajority" in the Texas House when the new session starts January 11, 2011 (01/11/11).
 

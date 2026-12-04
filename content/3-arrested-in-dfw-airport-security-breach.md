@@ -5,6 +5,7 @@ Category: OIT
 Tags: DFW, security
 Slug: 3-arrested-in-dfw-airport-security-breach
 Status: published
+Wp-url: https://teamsiems.com/2006/12/3-arrested-in-dfw-airport-security-breach/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/DFW-Car-Chase-7788431-150x150.gif" title="DFW-Car-Chase" class="alignleft size-thumbnail wp-image-1985" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/DFW-Car-Chase-7788431.gif)05:18 AM CST on Wednesday, November 1, 2006
 

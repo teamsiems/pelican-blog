@@ -5,6 +5,7 @@ Category: Personal
 Tags: phish, spam, warning
 Slug: phish-warning-police-dept-225-225osagecity-com
 Status: published
+Wp-url: https://teamsiems.com/2011/05/phish-warning-police-dept-225-225osagecity-com/
 
 By the looks of it this phish email has been around for years. I Googled it and found it back in 2005. **Don't click on any links you see in this email if you get it**. The link that says CLICKINGHERE points to www.flourishpainted.com/msind.php (I've disabled it here.)
 

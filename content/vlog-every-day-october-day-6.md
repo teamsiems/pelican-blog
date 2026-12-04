@@ -5,6 +5,7 @@ Category: Personal
 Tags: su_youtube, vedo14, vlogtober
 Slug: vlog-every-day-october-day-6
 Status: published
+Wp-url: https://teamsiems.com/2014/10/vlog-every-day-october-day-6/
 
 \[su_youtube url="https://www.youtube.com/watch?v=mGUrLOju4Cc" responsive="yes"\]
 

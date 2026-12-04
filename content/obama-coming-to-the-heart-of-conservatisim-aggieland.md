@@ -5,6 +5,7 @@ Category: Politics
 Tags: Obama, Politics, tea party
 Slug: obama-coming-to-the-heart-of-conservatisim-aggieland
 Status: published
+Wp-url: https://teamsiems.com/2009/10/obama-coming-to-the-heart-of-conservatisim-aggieland/
 
 [Hundreds expected to demonstrate Friday at A&M during presidential forum](http://www.statesman.com/news/content/news/stories/local/2009/10/16//1016protest.html).
 

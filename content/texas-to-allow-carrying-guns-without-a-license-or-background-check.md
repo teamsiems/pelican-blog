@@ -5,6 +5,7 @@ Category: OIT
 Tags: guns, law
 Slug: texas-to-allow-carrying-guns-without-a-license-or-background-check
 Status: published
+Wp-url: https://teamsiems.com/2021/05/texas-to-allow-carrying-guns-without-a-license-or-background-check/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: CHL, guns
 Slug: open-carry-in-texas-one-step-closer
 Status: published
+Wp-url: https://teamsiems.com/2015/04/open-carry-in-texas-one-step-closer/
 
 > After turning back last-minute attempts to let city voters opt out, the Texas House gave final approval Monday to legislation allowing gun owners with concealed weapons licenses to carry their side arms openly.
 >

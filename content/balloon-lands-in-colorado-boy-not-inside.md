@@ -5,6 +5,7 @@ Category: Social Media
 Tags: balloonboy, twitter
 Slug: balloon-lands-in-colorado-boy-not-inside
 Status: published
+Wp-url: https://teamsiems.com/2009/10/balloon-lands-in-colorado-boy-not-inside/
 
 By Keith Coffman
 

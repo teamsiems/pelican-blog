@@ -5,6 +5,7 @@ Category: Politics
 Tags: Obama, super tuesday
 Slug: stuper-tuesday
 Status: published
+Wp-url: https://teamsiems.com/2008/02/stuper-tuesday/
 
 This year Super Tuesday is February 5th. Some folks are celebrating the distillation of a canidate others are just celebrating.  
 There are a butt-load of delegates at stake today:

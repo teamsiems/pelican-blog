@@ -5,6 +5,7 @@ Category: Food
 Tags: bbq, brisket, Texas
 Slug: texas-brisket-on-independence-day
 Status: published
+Wp-url: https://teamsiems.com/2009/07/texas-brisket-on-independence-day/
 
 ## In Search of the Wabba Wabba
 

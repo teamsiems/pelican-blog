@@ -5,6 +5,7 @@ Category: Politics
 Tags: censorship, internet, SOPA
 Slug: stop-sopa-and-the-protect-ip-act
 Status: published
+Wp-url: https://teamsiems.com/2011/11/stop-sopa-and-the-protect-ip-act/
 
 Here's a copy of the letter I sent from <http://fightforthefuture.org/pipa/>
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: seventh-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2012/02/seventh-blogiversary/
 
 On this day in 2005 I posted my first blog entry and defined the direction of this website: [Zeitgeist Defined](http://teamsiems.com/2005/02/teamsiems-zeitgeist-defined/). Happy 7th Blogiversary!
 

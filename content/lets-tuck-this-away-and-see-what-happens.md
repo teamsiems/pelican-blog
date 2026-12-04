@@ -5,6 +5,7 @@ Category: Politics
 Tags: Clinton
 Slug: lets-tuck-this-away-and-see-what-happens
 Status: published
+Wp-url: https://teamsiems.com/2007/07/lets-tuck-this-away-and-see-what-happens/
 
 Since this has a historic context of prognostication I thought it would be fun to see if it comes true come November. Here is the text of the article:  
 [BeyondChron: San Francisco's Alternative Online Daily News » The United States Under President Hillary Clinton](http://www.beyondchron.org/articles/The_United_States_Under_President_Hillary_Clinton_4766.html)

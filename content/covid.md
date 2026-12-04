@@ -5,6 +5,7 @@ Category: Health
 Tags: covid
 Slug: covid
 Status: published
+Wp-url: https://teamsiems.com/2020/07/covid/
 
 <!-- wp:paragraph -->
 

@@ -5,6 +5,7 @@ Category: Personal
 Tags: Cascade, cms
 Slug: my-notes-of-the-cascade-7-webinar
 Status: published
+Wp-url: https://teamsiems.com/2012/06/my-notes-of-the-cascade-7-webinar/
 
 <!-- wp:paragraph -->
 

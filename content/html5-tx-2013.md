@@ -5,6 +5,7 @@ Category: Technology
 Tags: Austin, css3, html5, javascript, Texas
 Slug: html5-tx-2013
 Status: published
+Wp-url: https://teamsiems.com/2013/02/html5-tx-2013/
 
 I attended HTML5.tx in Austin, Texas, February 1-3. Friday, February 1, was 8 hours of CSS3. Saturday was a series of 7, 1 hour-long talks. Sunday was 5 hours of JavaScript. Here is a brain-dump of my notes.
 

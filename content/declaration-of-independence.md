@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: July 4th
 Slug: declaration-of-independence
 Status: published
+Wp-url: https://teamsiems.com/2016/07/declaration-of-independence/
 
 This 4th of July, as you're munching on hot dogs and drinking ice-cold beer, take a moment to remember the reason for the season.
 

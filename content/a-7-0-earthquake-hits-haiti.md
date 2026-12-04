@@ -5,6 +5,7 @@ Category: Environment
 Tags: earthquake, Haiti
 Slug: a-7-0-earthquake-hits-haiti
 Status: published
+Wp-url: https://teamsiems.com/2010/01/a-7-0-earthquake-hits-haiti/
 
 January 12, 2010
 

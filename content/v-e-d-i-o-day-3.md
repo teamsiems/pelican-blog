@@ -5,6 +5,7 @@ Category: Personal
 Tags: su_youtube, vedo14, vlogtober
 Slug: v-e-d-i-o-day-3
 Status: published
+Wp-url: https://teamsiems.com/2014/10/v-e-d-i-o-day-3/
 
 \[su_youtube url="https://www.youtube.com/watch?v=sGh9Mmb4b1w" responsive="yes"\]
 

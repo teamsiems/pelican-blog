@@ -5,6 +5,7 @@ Category: Social Media
 Tags: twitter
 Slug: the-shorty-awards
 Status: published
+Wp-url: https://teamsiems.com/2010/01/the-shorty-awards/
 
 This is what the social media is for: an award show for people that are online writing about being online.
 

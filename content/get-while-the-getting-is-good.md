@@ -5,6 +5,7 @@ Category: Politics
 Tags: Murano, tamu
 Slug: get-while-the-getting-is-good
 Status: published
+Wp-url: https://teamsiems.com/2009/06/get-while-the-getting-is-good/
 
 Even if you quit a university president's position, it's all good because there's always the golden parachute.  
 From theeagle.com: [Severance details released](https://www.theeagle.com/news/local/details-about-murano-s-departure-released/article_03a0afd8-6e4a-5975-88d3-cdf5ef7306b4.html)

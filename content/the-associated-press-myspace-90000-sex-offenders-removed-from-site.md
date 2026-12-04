@@ -5,6 +5,7 @@ Category: Social Media
 Tags: myspace
 Slug: the-associated-press-myspace-90000-sex-offenders-removed-from-site
 Status: published
+Wp-url: https://teamsiems.com/2009/02/the-associated-press-myspace-90000-sex-offenders-removed-from-site/
 
 [](http://www.google.com/hostednews/ap/article/ALeqM5hQO9I5JWIt6izbZ955ohEyKuAKXAD964FOGO0)
 

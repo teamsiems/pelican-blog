@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: the-2025-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2025/04/the-2025-hurricane-season/
 
 <!-- wp:paragraph {"anchor":"topp"} -->
 

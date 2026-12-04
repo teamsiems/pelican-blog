@@ -5,6 +5,7 @@ Category: Health
 Tags: covid, new year, new york, pandemic
 Slug: happy-pandemic-new-year
 Status: published
+Wp-url: https://teamsiems.com/2021/01/happy-pandemic-new-year/
 
 <!-- wp:paragraph -->
 

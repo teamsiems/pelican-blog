@@ -5,6 +5,7 @@ Category: Personal
 Tags: firefox
 Slug: default-firefox-font-settings
 Status: published
+Wp-url: https://teamsiems.com/2009/07/default-firefox-font-settings/
 
 I needed these because there is no reset to default on the options. If you play with them for web site development - I highly recommend it - then you'll want to reset them at some point.
 

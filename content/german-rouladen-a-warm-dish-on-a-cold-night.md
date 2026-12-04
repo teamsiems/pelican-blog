@@ -5,6 +5,7 @@ Category: Food, Personal
 Tags: cooking, German, Kartoffelkloesse, recipe
 Slug: german-rouladen-a-warm-dish-on-a-cold-night
 Status: published
+Wp-url: https://teamsiems.com/2009/12/german-rouladen-a-warm-dish-on-a-cold-night/
 
 <!-- wp:image {"align":"left","id":6538,"sizeSlug":"thumbnail","linkDestination":"media","className":"is-style-default"} -->
 

@@ -5,6 +5,7 @@ Category: Environment
 Tags: earthquake, Japan, nuclear power, tidal wave
 Slug: japan-crisis-continues
 Status: published
+Wp-url: https://teamsiems.com/2011/03/japan-crisis-continues/
 
 <p>
 

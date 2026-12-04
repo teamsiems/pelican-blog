@@ -5,6 +5,7 @@ Category: Politics
 Tags: Treasury
 Slug: treasury-nominee-geithner-admits-tax-errors
 Status: published
+Wp-url: https://teamsiems.com/2009/01/treasury-nominee-geithner-admits-tax-errors/
 
 This could be a sign of things to come...
 

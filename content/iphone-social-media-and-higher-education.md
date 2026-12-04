@@ -5,6 +5,7 @@ Category: Education, Social Media
 Tags: heweb09, iPhone, Social Media
 Slug: iphone-social-media-and-higher-education
 Status: published
+Wp-url: https://teamsiems.com/2009/08/iphone-social-media-and-higher-education/
 
 A possible friend/kindred spirit from the HighEdWeb conference posed the question on twitter today:
 

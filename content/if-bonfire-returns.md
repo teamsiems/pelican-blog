@@ -5,6 +5,7 @@ Category: OIT, Personal
 Tags: Bonfire, Burka
 Slug: if-bonfire-returns
 Status: published
+Wp-url: https://teamsiems.com/2009/09/if-bonfire-returns/
 
 On this, the [8th anniversary of the "9/11"](http://www.google.com/hostednews/afp/article/ALeqM5jqtqoBKvdem3UQItBOYuO4M6kQHA) terror attack and collapse of the Twin Towers, are Aggies seriously considering bringing back Bonfire to the Texas A&M campus in College Station?
 

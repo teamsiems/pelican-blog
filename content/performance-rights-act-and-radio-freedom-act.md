@@ -5,6 +5,7 @@ Category: Politics
 Tags: radio, tax
 Slug: performance-rights-act-and-radio-freedom-act
 Status: published
+Wp-url: https://teamsiems.com/2010/02/performance-rights-act-and-radio-freedom-act/
 
 I heard about this today. From the http://www.noperformancetax.org/ website:
 

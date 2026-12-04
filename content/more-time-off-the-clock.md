@@ -5,6 +5,7 @@ Category: Environment, Odd
 Tags: earthquake, NASA
 Slug: more-time-off-the-clock
 Status: published
+Wp-url: https://teamsiems.com/2011/03/more-time-off-the-clock/
 
 Now it seems with every major earthquake, (in theory) our days are [getting shorter](http://teamsiems.com/2010/03/earthquakes-shorten-our-days/).
 

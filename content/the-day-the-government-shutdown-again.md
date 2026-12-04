@@ -5,6 +5,7 @@ Category: Politics
 Tags: shutdown
 Slug: the-day-the-government-shutdown-again
 Status: published
+Wp-url: https://teamsiems.com/2013/10/the-day-the-government-shutdown-again/
 
 It's bad enough that Congress hasn't passed a budget in 4 years (Obama signed FY 2010 in March 2010, 5 months after it was due) - but on October 1, 2013, the money ran out, again, and 800,000 government employees were furloughed, forcing the government to shutdown.
 

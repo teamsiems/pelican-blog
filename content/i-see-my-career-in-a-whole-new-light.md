@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: apache, LAMP, linux, mysql, php
 Slug: i-see-my-career-in-a-whole-new-light
 Status: published
+Wp-url: https://teamsiems.com/2009/02/i-see-my-career-in-a-whole-new-light/
 
 From [LAMP (software bundle) - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/LAMP_%28software_bundle%29)
 

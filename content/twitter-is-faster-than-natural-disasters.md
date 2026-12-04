@@ -5,6 +5,7 @@ Category: Social Media
 Tags: earthquakes, Mashable, Mexico, twitter
 Slug: twitter-is-faster-than-natural-disasters
 Status: published
+Wp-url: https://teamsiems.com/2010/04/twitter-is-faster-than-natural-disasters/
 
 The comic strip,  [xkcd: Seismic Waves](http://xkcd.com/723/), echoes what was buzzing around Twitter on Easter Sunday, April 4, 2010. Tweets from people in/near the epicenter where arriving at places before the shaking began. Now that is powerful communication.
 

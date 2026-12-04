@@ -5,6 +5,7 @@ Category: Europe
 Tags: Amsterdam
 Slug: amsterdam-venice-of-the-north-nord-in-dutch
 Status: published
+Wp-url: https://teamsiems.com/2008/07/amsterdam-venice-of-the-north-nord-in-dutch/
 
 Check-in to Hotel was easy; prices are high. I think I'm paying \$200/night.
 

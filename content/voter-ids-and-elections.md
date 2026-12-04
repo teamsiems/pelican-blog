@@ -5,6 +5,7 @@ Category: Politics
 Tags: election, votes
 Slug: voter-ids-and-elections
 Status: published
+Wp-url: https://teamsiems.com/2015/08/voter-ids-and-elections/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585975352/8-6-8-12-forcast/8-6-8-12-forcast.jpg?_i=AA" class="alignleft size-thumbnail wp-image-4389" width="150" height="150" alt="8-6--8-12-forcast" />](http://teamsiems.com/wp-content/uploads/2015/08/8-6-8-12-forcast.jpg)As we enter the hottest days of of the year - the forecast calls for at least 7 days of 100+ F temperatures - the arguments of last year's election and the Texas Voter ID law is starting to heat up too.
 

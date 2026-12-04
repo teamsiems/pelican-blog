@@ -5,6 +5,7 @@ Category: Economics
 Tags: gas
 Slug: a-sign-of-the-times
 Status: published
+Wp-url: https://teamsiems.com/2008/05/a-sign-of-the-times/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2009/11/image011-7163931-150x150.jpg" title="gas-guage" class="alignleft size-thumbnail wp-image-1471" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2009/11/image011-7163931.jpg)This cartoon is a sign of the times. It hit me yesterday when I spent \$68 for about 17.5 gallons of gas! Then there's this story, reprinted for 1 month by permission from AP.
 

@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, OWL, semantics, tpr9
 Slug: an-argument-for-semantics%e2%80%94why-developers-should-give-a-hoot-about-owl
 Status: published
+Wp-url: https://teamsiems.com/2009/10/an-argument-for-semantics%e2%80%94why-developers-should-give-a-hoot-about-owl/
 
 Brian Panulla  
 Director, Extreme Events Laboratory, Pennsylvania State University

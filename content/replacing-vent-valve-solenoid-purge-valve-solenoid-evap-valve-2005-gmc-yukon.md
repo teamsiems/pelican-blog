@@ -5,6 +5,7 @@ Category: Personal
 Tags: GMC, su_youtube, Yukon
 Slug: replacing-vent-valve-solenoid-purge-valve-solenoid-evap-valve-2005-gmc-yukon
 Status: published
+Wp-url: https://teamsiems.com/2013/08/replacing-vent-valve-solenoid-purge-valve-solenoid-evap-valve-2005-gmc-yukon/
 
 <!-- wp:shortcode -->  
 \[su_youtube url="https://www.youtube.com/watch?v=o_kxHJkzF-I" responsive="yes"\]  

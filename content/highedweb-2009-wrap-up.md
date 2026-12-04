@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09
 Slug: highedweb-2009-wrap-up
 Status: published
+Wp-url: https://teamsiems.com/2009/10/highedweb-2009-wrap-up/
 
 **UPDATE**:  
 Links from the conference

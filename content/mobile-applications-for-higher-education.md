@@ -5,6 +5,7 @@ Category: Education
 Tags: APS7, heweb10
 Slug: mobile-applications-for-higher-education
 Status: published
+Wp-url: https://teamsiems.com/2010/10/mobile-applications-for-higher-education/
 
 [APS7](http://2010.highedweb.org/EventDetail.aspx?guid=4312375f-cced-45ae-9b13-f69632e25e8c)
 

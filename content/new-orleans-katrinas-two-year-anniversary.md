@@ -5,6 +5,7 @@ Category: Politics
 Tags: Bush, Katrina
 Slug: new-orleans-katrinas-two-year-anniversary
 Status: published
+Wp-url: https://teamsiems.com/2007/08/new-orleans-katrinas-two-year-anniversary/
 
 **Bush Sees "Better Days" For New Orleans\**
 President Tells Storm-Ravaged City "We're Still Paying Attention" On Katrina's Two-Year Anniversary (CBS/AP)  

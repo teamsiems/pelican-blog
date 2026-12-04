@@ -5,6 +5,7 @@ Category: Technology
 Tags: internet, www
 Slug: the-world-wide-web-turns-20-years-old
 Status: published
+Wp-url: https://teamsiems.com/2011/08/the-world-wide-web-turns-20-years-old/
 
 > It was August 6, 1991, at a CERN facility in the Swiss Alps, when 36-year-old physicist Tim Berners-Lee published the first-ever website. It was, not surprisingly, a pretty basic one... Source: [20 Years Ago Today: The First Website Is Published - Wired.com](http://www.wired.com/geekdad/2011/08/world-wide-web-20-years/).
 

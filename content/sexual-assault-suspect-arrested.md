@@ -5,6 +5,7 @@ Category: Personal
 Tags: crime, sex
 Slug: sexual-assault-suspect-arrested
 Status: published
+Wp-url: https://teamsiems.com/2006/11/sexual-assault-suspect-arrested/
 
 <span style="font-style: italic;">[<img src="http://teamsiems.com/wp-content/uploads/2010/04/Callaway-Villas-Suspect-7722211-150x120.jpg" title="Callaway-Villas-Suspect-[1]" class="alignleft size-thumbnail wp-image-2021" width="150" height="120" />](http://teamsiems.com/wp-content/uploads/2010/04/Callaway-Villas-Suspect-7722211.jpg)Sexual Assault Suspect Arrested  
 November 4, 2006  

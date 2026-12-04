@@ -5,6 +5,7 @@ Category: Personal
 Tags: bugs, Los Nortenos, restaurant
 Slug: la-cucaracha-de-los-nortenos
 Status: published
+Wp-url: https://teamsiems.com/2009/03/la-cucaracha-de-los-nortenos/
 
 Los Nortenos Mexican Cafe [was shut down Tuesday](http://www.kbtx.com/local/headlines/41780702.html) after health inspectors discovered live roaches.
 

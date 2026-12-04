@@ -5,6 +5,7 @@ Category: Personal
 Tags: events, festival, kolaches
 Slug: 25th-annual-kolache-festival
 Status: published
+Wp-url: https://teamsiems.com/2009/09/25th-annual-kolache-festival/
 
 Repost from <http://www.burlesoncountytx.com/Kolache%20Pages/Kolache%20Festival.html>
 

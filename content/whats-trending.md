@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb10
 Slug: whats-trending
 Status: published
+Wp-url: https://teamsiems.com/2010/09/whats-trending/
 
 [*Debra Goldentyer*](http://highedweb2010.ning.com/profile/DebraGoldentyer) *asked the following question on the* [*HighEdWeb Ning site*](http://highedweb2010.ning.com/forum/topics/whats-the-big-buzz-this-year?xgs=1&xg_source=msg_share_url)*: "What's the big buzz this year? mobile? apps? social media? CMS revisited?"*
 

@@ -4,6 +4,7 @@ Author: chris
 Category: Personal
 Slug: santas-wonderland
 Status: published
+Wp-url: https://teamsiems.com/2010/12/santas-wonderland/
 
 <img src="http://teamsiems.com/wp-content/uploads/2010/12/5233090619_dee629063c_m1-150x150.jpg" title="Santa&#39;s Wonderland" class="alignleft size-thumbnail wp-image-2635" width="150" height="150" />Well we took the whole famn damily to Santa's Wonderland tonight about 6:30 PM. This year they started parking people in the Jockey Lot across the highway and busing them over. It aint Disney but I guess it worked for them.
 

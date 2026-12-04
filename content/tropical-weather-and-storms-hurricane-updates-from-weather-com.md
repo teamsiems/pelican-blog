@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms, weather
 Slug: tropical-weather-and-storms-hurricane-updates-from-weather-com
 Status: published
+Wp-url: https://teamsiems.com/2008/09/tropical-weather-and-storms-hurricane-updates-from-weather-com/
 
 [<img src="http://teamsiems.com/wp-content/uploads/2010/04/hurricane-ike-20080912-7609671-150x150.gif" title="hurricane-ike-20080912" class="alignleft size-thumbnail wp-image-1564" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2010/04/hurricane-ike-20080912-7609671.gif)[Tropical Weather and Storms - Hurricane Updates from weather.com](http://www.weather.com/newscenter/hurricanecentral/update/index.html?from=hp_news): "On its current track, Ike should make landfall along the central Texas coast early (late) Friday night as a major hurricane. Models are honing in on a landfall location very close to Freeport, Texas. However it is very important to emphasize that tropical storm and hurricane conditions will be felt well before Ike's center of circulation makes landfall. Conditions will deteriorate along the Texas coast well before that point."
 

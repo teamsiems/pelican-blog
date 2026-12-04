@@ -5,6 +5,7 @@ Category: Politics
 Tags: Clinton, election, irony, Obama
 Slug: remember-this-from-2007-time-capsule-of-irony
 Status: published
+Wp-url: https://teamsiems.com/2014/07/remember-this-from-2007-time-capsule-of-irony/
 
 Remember this post from 2007: [Let’s tuck this away and see what happens](http://teamsiems.com/2007/07/lets-tuck-this-away-and-see-what-happens/). I knew this day would come. Seven years ago today I wrote that post. I can't help but laugh and think to myself, "Isn't it ironic?"
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: Yates
 Slug: just-sane-enough
 Status: published
+Wp-url: https://teamsiems.com/2006/07/just-sane-enough/
 
 > Defense attorneys are trying to convince a jury that Yates was insane when she killed the children.
 >

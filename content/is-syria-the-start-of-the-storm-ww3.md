@@ -5,6 +5,7 @@ Category: Politics
 Tags: cbts, Russia, Syria, Trump, ww3
 Slug: is-syria-the-start-of-the-storm-ww3
 Status: published
+Wp-url: https://teamsiems.com/2018/04/is-syria-the-start-of-the-storm-ww3/
 
 <!-- wp:paragraph -->
 

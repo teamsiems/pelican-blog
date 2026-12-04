@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, weather
 Slug: prediction-for-2021-hurricane-season
 Status: published
+Wp-url: https://teamsiems.com/2021/04/prediction-for-2021-hurricane-season/
 
 <!-- wp:paragraph -->
 

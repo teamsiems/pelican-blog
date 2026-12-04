@@ -5,6 +5,7 @@ Category: Politics
 Tags: Democrats, Republicans, Sen, U.S. Congress
 Slug: quick-review-of-113th-congress
 Status: published
+Wp-url: https://teamsiems.com/2013/10/quick-review-of-113th-congress/
 
 On October 17, 2013, we narrowly avoided defaulting on the national debt when Congress voted to fund the government for another 4 months and raise the debt ceiling for 5 months.
 

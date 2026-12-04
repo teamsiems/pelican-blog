@@ -5,6 +5,7 @@ Category: Politics
 Tags: Gates
 Slug: gates-confirmed
 Status: published
+Wp-url: https://teamsiems.com/2006/12/gates-confirmed/
 
 <p>
 

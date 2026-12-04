@@ -5,6 +5,7 @@ Category: Politics
 Tags: Politics, protest
 Slug: tax-day-brings-out-tea-party-protesters
 Status: published
+Wp-url: https://teamsiems.com/2009/04/tax-day-brings-out-tea-party-protesters/
 
 [](http://www.cbsnews.com/stories/2009/04/15/politics/main4946264.shtml)
 

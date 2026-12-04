@@ -5,6 +5,7 @@ Category: Technology
 Tags: Cascade, code, hack, html5, php
 Slug: tinymce-hack-to-shoehorn-paul-irish-conditional-statements-into-cascade-server
 Status: published
+Wp-url: https://teamsiems.com/2013/03/tinymce-hack-to-shoehorn-paul-irish-conditional-statements-into-cascade-server/
 
 Here is some code to shoehorn [Paul Irish's conditional statements for Internet Explorer](http://paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/) into Hannon Hill's Cascade Server using PHP's ob_start() function. This is a mashup from [a few people](https://gist.github.com/seedprod/422679) on the [Cascade help forum](http://help.hannonhill.com/discussions/how-do-i/414-html5-html5boilerplate-conditional-comments). Really, it's a TinyMCE (Cascade's WYSIWYG editor) hack to get conditional code, i.e. comments, around the HTML tag. I know it's a very specific use case, but if you are trying to make your web site responsive using HTML5 Boilerplate in Cascade you'll want this. (Irony: WordPress's WYSIWYG editor won't save the code correctly so I took a screen shot.)
 

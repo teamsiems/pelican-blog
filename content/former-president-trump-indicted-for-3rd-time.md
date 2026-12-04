@@ -5,6 +5,7 @@ Category: Politics
 Tags: Trump
 Slug: former-president-trump-indicted-for-3rd-time
 Status: published
+Wp-url: https://teamsiems.com/2023/08/former-president-trump-indicted-for-3rd-time/
 
 <!-- wp:paragraph -->
 

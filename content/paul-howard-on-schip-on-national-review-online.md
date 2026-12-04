@@ -5,6 +5,7 @@ Category: Politics
 Tags: CHIP, tax
 Slug: paul-howard-on-schip-on-national-review-online
 Status: published
+Wp-url: https://teamsiems.com/2007/08/paul-howard-on-schip-on-national-review-online/
 
 ## Congress Is Full of SCHIP
 

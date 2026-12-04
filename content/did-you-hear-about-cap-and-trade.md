@@ -5,6 +5,7 @@ Category: Politics
 Tags: coal, energy, nuclear, tax
 Slug: did-you-hear-about-cap-and-trade
 Status: published
+Wp-url: https://teamsiems.com/2009/08/did-you-hear-about-cap-and-trade/
 
 In case you missed this one - I almost did - it sounds like the tree huggers tried to slip a fast one through congress: [Senators Spend Recess Fine-Tuning Messages on Cap and Trade - NYTimes.com](http://www.nytimes.com/cwire/2009/08/28/28climatewire-senators-spend-recess-fine-tuning-messages-o-26073.html).
 

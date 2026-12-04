@@ -5,6 +5,7 @@ Category: Personal
 Tags: CHS, facebook, reunion
 Slug: clearwater-high-school-20-year-class-reunion
 Status: published
+Wp-url: https://teamsiems.com/2010/07/clearwater-high-school-20-year-class-reunion/
 
 <p>
 

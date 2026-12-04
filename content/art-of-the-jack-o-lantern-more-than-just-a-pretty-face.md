@@ -5,6 +5,7 @@ Category: Personal
 Tags: halloween, jack
 Slug: art-of-the-jack-o-lantern-more-than-just-a-pretty-face
 Status: published
+Wp-url: https://teamsiems.com/2008/10/art-of-the-jack-o-lantern-more-than-just-a-pretty-face/
 
 <div class="post-body">
 

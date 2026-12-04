@@ -5,6 +5,7 @@ Category: Education
 Tags: heweb09, tpr11
 Slug: show-me-the-data-usability-driven-web-design
 Status: published
+Wp-url: https://teamsiems.com/2009/10/show-me-the-data-usability-driven-web-design/
 
 Jason Alley  
 Instructional Technologist, Lafayette College

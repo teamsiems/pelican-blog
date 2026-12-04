@@ -5,6 +5,7 @@ Category: Personal
 Tags: new decade, new year
 Slug: welcome-to-the-not-so-roaring-20s
 Status: published
+Wp-url: https://teamsiems.com/2019/12/welcome-to-the-not-so-roaring-20s/
 
 <!-- wp:paragraph -->
 

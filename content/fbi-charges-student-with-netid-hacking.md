@@ -5,6 +5,7 @@ Category: Personal
 Tags: hackers, tamu
 Slug: fbi-charges-student-with-netid-hacking
 Status: published
+Wp-url: https://teamsiems.com/2007/09/fbi-charges-student-with-netid-hacking/
 
 Source: [The Battalion](http://www.thebatt.com/2.8485/fbi-charges-student-with-netid-hacking-1.1189695), College Station, Texas  
 Steven Romo  

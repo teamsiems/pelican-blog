@@ -5,6 +5,7 @@ Category: OIT, Politics
 Tags: Microsoft, Vista
 Slug: budget-rider-would-bid-hasta-la-vista-to-windows-vista
 Status: published
+Wp-url: https://teamsiems.com/2009/04/budget-rider-would-bid-hasta-la-vista-to-windows-vista/
 
 > AUSTIN - It could be "Hasta la vista, baby" to state agency purchases of Microsoft's Windows Vista information technology under [a proposed state budget provision](http://www.mysanantonio.com/news/politics/Budget_rider_would_bid_Hasta_la_vista_to_Windows_Vista.html).
 >

@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: gun, law, shooting
 Slug: in-the-absence-of-reason-the-pause-for-safety-act
 Status: published
+Wp-url: https://teamsiems.com/2014/06/in-the-absence-of-reason-the-pause-for-safety-act/
 
 Some background, [The Pause for Safety Act](http://www.boxer.senate.gov/en/press/releases/053014.cfm), introduced by US Senator Barbara Boxer (D-CA), will "...give families and associates who fear someone close to them could commit violence new tools to help prevent these tragedies."
 

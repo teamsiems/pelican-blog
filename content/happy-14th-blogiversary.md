@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: happy-14th-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2019/02/happy-14th-blogiversary/
 
 <!-- wp:paragraph -->
 

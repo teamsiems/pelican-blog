@@ -5,6 +5,7 @@ Category: Personal
 Tags: mwf
 Slug: my-notes-from-the-2012-mwf-conference
 Status: published
+Wp-url: https://teamsiems.com/2012/09/my-notes-from-the-2012-mwf-conference/
 
 These are my raw notes from the webinar sessions of the 2012 MWF Conference that I attended.
 

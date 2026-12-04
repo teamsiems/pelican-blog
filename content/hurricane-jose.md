@@ -5,6 +5,7 @@ Category: Environment
 Tags: hurricanes, storms
 Slug: hurricane-jose
 Status: published
+Wp-url: https://teamsiems.com/2017/09/hurricane-jose/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/w_150,h_150,c_fill,g_auto/v1585939729/Hurricane-Jose-20170916/Hurricane-Jose-20170916.png?_i=AA" class="alignleft size-thumbnail wp-image-4716" width="150" height="150" />](http://teamsiems.com/wp-content/uploads/2017/09/Hurricane-Jose-20170916.png)The tenacious Hurricane Jose is back after a break from the triumvirate of tumultuous storms, [Hurricanes Irma, Jose, and Katia](http://teamsiems.com/2017/09/hurricanes-irma-jose-katia/). Jose has been spinning in circles in the western Atlantic since I last reported on him September 12. On September 14, he weakened to Tropical Storm Jose. On September 15, he strengthened to a hurricane once again. Jose is not forecast to severally affect the U.S.
 

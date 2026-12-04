@@ -5,6 +5,7 @@ Category: Economics, Education, Politics
 Tags: budget, Texas
 Slug: sad-days-for-texas-education-public-services
 Status: published
+Wp-url: https://teamsiems.com/2011/07/sad-days-for-texas-education-public-services/
 
 This practice is reverberating around the country. As good as  Texas is, as well as it weathered the recession, public services are not immune to budget cuts.
 

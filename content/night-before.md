@@ -5,6 +5,7 @@ Category: Europe
 Tags: vacation
 Slug: night-before
 Status: published
+Wp-url: https://teamsiems.com/2008/07/night-before/
 
 So, it's the night before I leave, and I'm checking everything twice. I'm writing down important numbers. I'm making copies of Traveler's Checks.
 

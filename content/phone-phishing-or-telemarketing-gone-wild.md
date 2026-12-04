@@ -5,6 +5,7 @@ Category: Personal
 Tags: phish, phone, warning
 Slug: phone-phishing-or-telemarketing-gone-wild
 Status: published
+Wp-url: https://teamsiems.com/2008/09/phone-phishing-or-telemarketing-gone-wild/
 
 This is a serious problem folks! I'm getting 2 and 3 calls per day on my cell phone from some unknown telemarketing "company". Apparently, the [national do not call list](https://www.donotcall.gov/) doesn't apply to these folks - or maybe the law doesn't apply.
 

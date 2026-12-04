@@ -5,6 +5,7 @@ Category: Education
 Tags: analytics, heweb09, mmp8
 Slug: actionable-web-analytics-for-higher-education
 Status: published
+Wp-url: https://teamsiems.com/2009/10/actionable-web-analytics-for-higher-education/
 
 Joshua Ellis  
 E-Marketing Manager, Penn State Outreach

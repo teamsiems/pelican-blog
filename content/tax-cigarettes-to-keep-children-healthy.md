@@ -5,6 +5,7 @@ Category: Personal, Politics
 Tags: CHIP, cigarette, tax
 Slug: tax-cigarettes-to-keep-children-healthy
 Status: published
+Wp-url: https://teamsiems.com/2007/08/tax-cigarettes-to-keep-children-healthy/
 
 ## Administration Fights Cigarette Tax Hike
 

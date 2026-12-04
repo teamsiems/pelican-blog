@@ -5,6 +5,7 @@ Category: Personal
 Tags: blogiversary, Zeitgeist
 Slug: happy-10th-blogiversary
 Status: published
+Wp-url: https://teamsiems.com/2015/02/happy-10th-blogiversary/
 
 I started this blog on this day in 2005. Happy 10th Blogiversary!
 

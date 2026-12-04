@@ -5,6 +5,7 @@ Category: Politics
 Tags: Trump
 Slug: former-president-trump-indicted-for-2nd-time
 Status: published
+Wp-url: https://teamsiems.com/2023/06/former-president-trump-indicted-for-2nd-time/
 
 <!-- wp:paragraph -->
 

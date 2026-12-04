@@ -5,6 +5,7 @@ Category: Personal
 Tags: preppers
 Slug: preppers-schmeppers
 Status: published
+Wp-url: https://teamsiems.com/2014/03/preppers-schmeppers/
 
 [<img src="https://res.cloudinary.com/teamsiems/images/v1585946699/preppers1/preppers1.png?_i=AA" class="aligncenter size-full wp-image-4020" width="644" height="307" alt="preppers" />](https://res.cloudinary.com/teamsiems/images/v1585946699/preppers1/preppers1.png?_i=AA)
 

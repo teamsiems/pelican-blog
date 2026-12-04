@@ -5,6 +5,7 @@ Category: Personal, Technology
 Tags: movie maker, Windows, xp sp3
 Slug: windows-movie-maker-for-windows-xp-sp3
 Status: published
+Wp-url: https://teamsiems.com/2010/09/windows-movie-maker-for-windows-xp-sp3/
 
 I put this here for future reference. I had to dig the interwebs to find the filename of the movie maker after I couldn't find it on my computer. It was not located in the Accessories group (from Start Menu) like it was supposed to be.
 

@@ -5,6 +5,7 @@ Category: Politics
 Tags: bin Laden, Osama, Usama
 Slug: al-qaedas-leader-osama-bin-laden-dead
 Status: published
+Wp-url: https://teamsiems.com/2011/05/al-qaedas-leader-osama-bin-laden-dead/
 
 The al-Qaeda leader was killed in a ground operation in a mansion outside Islamabad in an operation based on US intelligence, reports said.
 
