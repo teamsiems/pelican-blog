@@ -64,7 +64,7 @@ MENUITEMS = [
     ('Portfolio', '/portfolio.html'),
     ('Profile', '/profile.html'),
     ('Projects', '/projects.html'),
-    ('Blog', '/blog/'),
+    ('Blog', '/blog/index.html'),
 ]
 
 # Blog articles
