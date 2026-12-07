@@ -61,10 +61,10 @@ DISPLAY_PAGES_ON_MENU = False
 
 # Menu items for the site navigation
 MENUITEMS = [
-    ('Portfolio', '/portfolio.html'),
-    ('Profile', '/profile.html'),
-    ('Projects', '/projects.html'),
-    ('Blog', '/blog/index.html'),
+    ('Portfolio', '/pelican-blog/docs/portfolio.html'),
+    ('Profile', '/pelican-blog/docs/profile.html'),
+    ('Projects', '/pelican-blog/docs/projects.html'),
+    ('Blog', '/pelican-blog/docs/blog/index.html'),
 ]
 
 # Blog articles
